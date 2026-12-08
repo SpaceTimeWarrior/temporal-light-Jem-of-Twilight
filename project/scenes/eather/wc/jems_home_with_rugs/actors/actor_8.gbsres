@@ -1,12 +1,13 @@
 {
   "_resourceType": "actor",
-  "id": "ca00761e-eafa-4744-923b-631269bf1e27",
-  "_index": 9,
-  "symbol": "actor_67",
+  "id": "080b34c3-c54a-4952-9a14-cd832662ca99",
+  "_index": 8,
+  "symbol": "actor_75",
   "prefabId": "",
   "name": "",
-  "x": 20,
-  "y": 13,
+  "coordinateType": "tiles",
+  "x": 30,
+  "y": 21,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
@@ -17,25 +18,33 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "f5b90fc6-9cd2-42d1-b42d-28479177c49a"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "3952ccbf-aba2-40d4-972e-ade36615da3c"
+      "id": "7d9d6f6a-cccf-436a-994c-dd826697fded"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Jem:\nMy trusty gaming\nchair"
+          "Jem:\nthe outdoor\nlight looks great"
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "b75ee7cb-8162-4ab7-a82b-2a795fdf6bd5"
+      "id": "a5ca9a53-3a20-4643-af89-5ae8b0e94558"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -43,10 +52,25 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "d774790a-5b90-41d4-b573-65d46b82abbe"
+      "id": "c22f86e9-c2c6-4937-992e-5c3f9edf59f2"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "91c3af02-bd78-4a6a-9611-7d47e246960f"
     }
   ],
-  "startScript": [],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "5b17b511-4af8-45d2-93e4-f0653d095910"
+    }
+  ],
   "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],

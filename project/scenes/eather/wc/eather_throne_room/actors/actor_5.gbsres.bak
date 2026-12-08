@@ -1,0 +1,101 @@
+{
+  "_resourceType": "actor",
+  "id": "db13594b-ee4c-4b74-9c83-0c05ace09ef7",
+  "_index": 6,
+  "symbol": "actor_247",
+  "prefabId": "",
+  "name": "",
+  "coordinateType": "tiles",
+  "x": 4,
+  "y": 8,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "1dc6d6f5-7c05-4833-bbcb-14305c151964",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "c3bb68d3-b6e7-4ed5-9231-5188999e7abf"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 255
+      },
+      "id": "174ed48e-307c-4081-82ec-9642a24080b7"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Jem:\nMom's throne"
+        ],
+        "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+      },
+      "id": "b05fb1b5-5b4b-4f14-b908-dbb8f880d1a1"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 15
+      },
+      "id": "c0bbc742-4bc0-40b4-af6d-cc19dd9576d0"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "54881e72-118d-4c60-ae4e-09a5eefbf330"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "7b3c8597-aae5-4a59-82d5-d2ff9d4e3dd1"
+    },
+    {
+      "command": "EVENT_IF_FLAGS_COMPARE",
+      "args": {
+        "variable": "23",
+        "flag": 12,
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "a770c82c-76d3-48fb-9b96-ab03ecb43e9c"
+          }
+        ],
+        "false": []
+      },
+      "id": "8a1cafe3-744a-4fa8-8840-e0832c33bf95"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

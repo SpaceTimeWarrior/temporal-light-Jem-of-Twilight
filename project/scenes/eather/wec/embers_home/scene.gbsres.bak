@@ -21,11 +21,38 @@
       "id": "1d4e8c91-7f0c-48a9-976a-7919e471fb85"
     },
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "7f5bce78-a133-4a67-8a30-8ad7cb923bb9"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "065bcb3e-8547-4d6c-914e-23b1908e88f5"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 7
+              }
+            },
+            "id": "b020e9e3-b701-409b-9dfa-18d2e39d6412"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "d0739f30-5dfa-4828-8f32-aa7b918543fc"
+          }
+        ]
+      },
+      "id": "dfbe5d80-5913-4eb8-8d83-35238b515432"
     }
   ],
   "playerHit1Script": [],

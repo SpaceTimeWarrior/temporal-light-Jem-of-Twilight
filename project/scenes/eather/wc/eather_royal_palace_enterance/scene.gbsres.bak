@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "943d1d14-a3e9-4cc9-8760-0df47240544c",
   "_index": 41,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "eather/wc/eather royal palace enterance",
   "symbol": "scene_42",
   "x": 1512.2285156249995,
@@ -11,7 +11,17 @@
   "height": 48,
   "backgroundId": "6ed0c31d-9f79-4937-a3c8-28728dd9927e",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
-  "paletteIds": [],
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
   "spritePaletteIds": [
     "default-ui",
     "90eafb53-1bf7-4fb9-9caf-512159ebb8c0",
@@ -39,11 +49,48 @@
       "id": "5fd37816-0ace-4347-9f84-8c4fa316a386"
     },
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "3d4a4064-afce-4a9b-9b60-62b6a8f3636f"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "90ed24c3-f6e5-4fdb-bb2f-ace6b5cf79f5"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 14
+              }
+            },
+            "id": "68fd2fb2-8727-43e2-a488-02ab65f315f9"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "ed82c513-4771-48c5-aa4e-fdb5064b442e"
+          }
+        ]
+      },
+      "id": "c9f529a4-119a-4c9e-81e0-4275b233718a"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "true"
+        }
+      },
+      "id": "1a38dae2-46d7-4b4a-881e-3778557a5815"
     }
   ],
   "playerHit1Script": [],

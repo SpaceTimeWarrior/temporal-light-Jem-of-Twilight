@@ -1,0 +1,85 @@
+{
+  "_resourceType": "trigger",
+  "id": "9b28d7a7-51ca-4062-9112-6fe969f8f0a9",
+  "name": "",
+  "prefabId": "",
+  "x": 45,
+  "y": 55,
+  "symbol": "trigger_527",
+  "prefabScriptOverrides": {},
+  "width": 4,
+  "height": 4,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+                  "args": {
+                    "actorId": "player",
+                    "speed": 255
+                  },
+                  "id": "78d07ce9-5b73-454b-9225-0b96cd4c50db"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Rug store^\nMagic school^\nspaceport*"
+                    ],
+                    "avatarId": ""
+                  },
+                  "id": "71af9b6d-7c0f-4856-a12f-8666548f323b"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+                  "args": {
+                    "actorId": "player",
+                    "speed": 15
+                  },
+                  "id": "1b31cb0a-d983-4818-9995-53793b038d51"
+                }
+              ]
+            },
+            "id": "f2310039-18ce-4f26-9d44-265fc27544bc"
+          }
+        ]
+      },
+      "id": "41bd8275-740c-477f-8479-0897ea8b2508"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ]
+      },
+      "id": "2d23194f-0fd2-49c5-8436-45b18d183728"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
+      },
+      "id": "2ab2c878-e5f1-44ef-ba41-ebb4c626c60d"
+    }
+  ],
+  "_index": 9
+}

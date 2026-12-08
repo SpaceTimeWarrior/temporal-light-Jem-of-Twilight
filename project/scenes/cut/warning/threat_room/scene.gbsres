@@ -5,12 +5,13 @@
   "type": "TOPDOWN",
   "name": "cut/warning/threat room",
   "symbol": "scene_82",
-  "x": 3120,
-  "y": 1904,
+  "x": 3272,
+  "y": 1872,
   "width": 20,
   "height": 18,
   "backgroundId": "fd0f9900-5651-4ccd-9d27-659df634efa0",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "",
@@ -23,6 +24,13 @@
   "autoFadeSpeed": 1,
   "playerSpriteSheetId": "16231584-cfbd-4d69-b7b0-5b85bc70c7c2",
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "81afbde5-230c-44d2-9cf4-33f48401abee"
+    },
     {
       "command": "EVENT_GROUP",
       "args": {

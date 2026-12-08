@@ -5,8 +5,9 @@
   "symbol": "actor_520",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 15,
-  "y": 9,
+  "y": 11,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "589a4060-7210-4f3a-8f39-a078f10475d3",
@@ -17,6 +18,9 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
@@ -72,6 +76,13 @@
       "id": "84a99499-96db-4cd4-8312-bc29bb447e73"
     },
     {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "1274bcb8-367e-43e9-8df6-afc518fc2329"
+    },
+    {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
@@ -83,10 +94,23 @@
       "id": "3dfa0db7-6797-477b-ac17-a014aaa0bee8"
     },
     {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "005b9475-a862-40c0-9f4a-db8f0a765791"
+    },
+    {
       "command": "EVENT_WAIT",
       "args": {
-        "time": 0.5,
-        "frames": 30
+        "time": {
+          "type": "number",
+          "value": 0.5
+        },
+        "frames": {
+          "type": "number",
+          "value": 30
+        }
       },
       "id": "d4d8994a-1508-4bc5-b7ed-fa2bc67e2d3f"
     },

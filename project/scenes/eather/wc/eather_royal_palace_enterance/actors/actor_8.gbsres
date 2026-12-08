@@ -1,41 +1,148 @@
 {
   "_resourceType": "actor",
-  "id": "479844fe-94bf-42d6-9227-225acc22e71d",
-  "_index": 9,
-  "symbol": "actor_135",
-  "prefabId": "",
+  "id": "1d898517-d9ba-4a04-a342-27b0e4740ffc",
   "name": "",
-  "x": 18,
-  "y": 41,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "6ccbb461-2b3f-41d6-9570-00d07e7132af",
-  "paletteId": "",
+  "spriteSheetId": "aac0f085-d37b-4dc4-9403-363a5acbb7fa",
+  "prefabId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
+  "paletteId": "",
   "isPinned": false,
   "persistent": false,
-  "collisionGroup": "2",
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
+  "symbol": "actor_190",
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "6ebec4a9-6267-44f1-b71c-73d73f40d120"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "ede1ec15-93f2-48ad-a407-9ac6c9deeaf7"
+      "id": "38027679-ab8c-4614-b165-5fc8b61983c6"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "area unavailable \nin gb/gbc"
+          "   the Eatherian \n      crest",
+          "(planet Eather's\ngovernment seal)"
         ],
         "avatarId": ""
       },
-      "id": "5672e881-27ab-4aca-87e0-3156d7758c28"
+      "id": "8ad9ddc4-a2d3-4dc8-96b9-b3d5a8e294af"
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {
+        "__comment": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_MENU",
+            "args": {
+              "variable": "L0",
+              "items": 2,
+              "option1": "add flag 12",
+              "option2": "rem flag 12",
+              "option3": "",
+              "option4": "",
+              "option5": "",
+              "option6": "",
+              "option7": "",
+              "option8": "",
+              "cancelOnB": true,
+              "layout": "dialogue",
+              "cancelOnLastOption": true
+            },
+            "id": "e57f6012-5263-4f0a-9b12-f4e62e179852"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_CLEAR_FLAGS",
+                  "args": {
+                    "variable": "23",
+                    "flag1": false,
+                    "flag2": false,
+                    "flag3": false,
+                    "flag4": false,
+                    "flag5": false,
+                    "flag6": false,
+                    "flag7": false,
+                    "flag8": false,
+                    "flag9": false,
+                    "flag10": false,
+                    "flag11": false,
+                    "flag12": true,
+                    "flag13": false,
+                    "flag14": false,
+                    "flag15": false,
+                    "flag16": false
+                  },
+                  "id": "cb41362b-d2da-461b-9390-3e8f05228fda"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_ADD_FLAGS",
+                  "args": {
+                    "variable": "23",
+                    "flag1": false,
+                    "flag2": false,
+                    "flag3": false,
+                    "flag4": false,
+                    "flag5": false,
+                    "flag6": false,
+                    "flag7": false,
+                    "flag8": false,
+                    "flag9": false,
+                    "flag10": false,
+                    "flag11": false,
+                    "flag12": true,
+                    "flag13": false,
+                    "flag14": false,
+                    "flag15": false,
+                    "flag16": false,
+                    "__collapse": true
+                  },
+                  "id": "f4dbb738-f419-4f74-9dde-165c3cead414"
+                }
+              ]
+            },
+            "id": "ea63c1cd-fe61-4904-9cc8-c6bc85540d6c"
+          }
+        ]
+      },
+      "id": "e03d3eb3-368d-41e0-8baf-bbf1608128a7"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -43,20 +150,23 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "dcbb01c1-1a18-4529-bc9c-7185e94fb749"
+      "id": "4c4824b5-1970-419d-aadc-071b4bc3c528"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "b2134d7b-5bf0-41b3-be8d-293a767d96bd"
     }
   ],
   "startScript": [],
   "updateScript": [],
   "hit1Script": [],
-  "hit2Script": [
-    {
-      "command": "EVENT_ACTOR_DEACTIVATE",
-      "args": {
-        "actorId": "$self$"
-      },
-      "id": "6748cad0-f120-40ac-8ef2-dbf038640bd4"
-    }
-  ],
-  "hit3Script": []
+  "hit2Script": [],
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 35,
+  "y": 9,
+  "_index": 8
 }

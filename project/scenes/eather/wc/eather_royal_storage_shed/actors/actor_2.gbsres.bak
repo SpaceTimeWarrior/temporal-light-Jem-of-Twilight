@@ -1,150 +1,131 @@
 {
   "_resourceType": "actor",
-  "id": "e34b01ff-e720-4d4b-bce7-7fe1d50fd394",
-  "_index": 3,
-  "symbol": "actor_57",
+  "id": "1b95bd56-a871-4e5e-a012-bf84e9ffc08f",
+  "_index": 2,
+  "symbol": "actor_58",
   "prefabId": "",
   "name": "",
-  "x": 0,
-  "y": 3,
+  "coordinateType": "tiles",
+  "x": 20,
+  "y": 8,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+  "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "isPinned": true,
-  "persistent": true,
+  "isPinned": false,
+  "persistent": false,
   "collisionGroup": "",
-  "prefabScriptOverrides": {},
-  "script": [],
-  "startScript": [
-    {
-      "command": "EVENT_ACTOR_SET_STATE",
-      "args": {
-        "actorId": "$self$",
-        "spriteStateId": "UI"
-      },
-      "id": "23720297-b2f0-42cd-a323-374cb2495e33"
-    }
+  "collisionExtraFlags": [
+    "solid"
   ],
-  "updateScript": [
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "971ec9dc-d5e9-4621-b10a-a9c43ad1fea0"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 255
+      },
+      "id": "7c064c0c-8303-4a4b-a8d9-c94dc2b3c867"
+    },
+    {
+      "command": "EVENT_MENU",
+      "args": {
+        "variable": "L0",
+        "items": 2,
+        "option1": "dig through trash",
+        "option2": "don't",
+        "option3": "",
+        "option4": "",
+        "option5": "",
+        "option6": "",
+        "option7": "",
+        "option8": "",
+        "cancelOnB": true,
+        "layout": "dialogue",
+        "cancelOnLastOption": true
+      },
+      "id": "b253ce85-7123-4259-9ea6-79b65ccd25ba"
+    },
     {
       "command": "EVENT_IF",
       "args": {
-        "variable": "17",
-        "operator": "==",
-        "comparator": "0",
-        "__collapseElse": false,
         "condition": {
           "type": "eq",
           "valueA": {
             "type": "variable",
-            "value": "17"
+            "value": "L0"
           },
           "valueB": {
             "type": "number",
-            "value": 0
+            "value": 1
           }
-        }
+        },
+        "__collapseElse": true
       },
       "children": {
         "true": [
           {
-            "command": "EVENT_ACTOR_SET_SPRITE",
+            "command": "EVENT_TEXT",
             "args": {
-              "actorId": "$self$",
-              "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77"
+              "text": [
+                "Jem:\nSadly no switch\non bottom"
+              ],
+              "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
             },
-            "id": "02667b9a-bb62-4640-92e6-b273793cc043"
+            "id": "bbfd0418-44bb-4d0b-a7e3-baac049644bd"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "the stench harmed\nyour nose",
+                "(you are\ndigging through\ntrash after all)"
+              ],
+              "avatarId": ""
+            },
+            "id": "0787ce1b-f76b-4502-88f8-84c658153b82"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "be5c3d4c-567f-4b11-8fee-9bae8fc5a08f"
+            },
+            "id": "39994c64-96d5-4c49-87e6-e057f2466fed"
           }
         ],
-        "false": [
-          {
-            "command": "EVENT_IF",
-            "args": {
-              "variable": "17",
-              "operator": "==",
-              "comparator": 1,
-              "__collapseElse": false,
-              "__collapse": false,
-              "condition": {
-                "type": "eq",
-                "valueA": {
-                  "type": "variable",
-                  "value": "17"
-                },
-                "valueB": {
-                  "type": "number",
-                  "value": 1
-                }
-              }
-            },
-            "children": {
-              "true": [
-                {
-                  "command": "EVENT_ACTOR_SET_SPRITE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020"
-                  },
-                  "id": "4b718b94-59d6-41aa-b0bf-ca20d96b1bd4"
-                }
-              ],
-              "false": [
-                {
-                  "command": "EVENT_IF",
-                  "args": {
-                    "variable": "17",
-                    "operator": "==",
-                    "comparator": 2,
-                    "__collapseElse": false,
-                    "condition": {
-                      "type": "eq",
-                      "valueA": {
-                        "type": "variable",
-                        "value": "17"
-                      },
-                      "valueB": {
-                        "type": "number",
-                        "value": 2
-                      }
-                    }
-                  },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "e0df9648-963b-4a74-aa3e-b10b0a0e6d05"
-                        },
-                        "id": "840477cd-5915-4b3b-81da-1241a09d550c"
-                      }
-                    ],
-                    "false": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "46d001e2-75f4-4bfc-b3a1-426edcc97aa6"
-                        },
-                        "id": "edc11853-cb79-4aa7-bf89-907f10a3e48b"
-                      }
-                    ]
-                  },
-                  "id": "0fc47ead-4e3d-4d30-a189-6fdc3f197fc6"
-                }
-              ]
-            },
-            "id": "93a90c62-c028-4b69-b6cd-ebb92f81a394"
-          }
-        ]
+        "false": []
       },
-      "id": "ee255e10-82e4-4116-a7c8-9c2eee2164c8"
+      "id": "3df4e3a9-d6a2-40a8-b6b2-4f3211f2aa47"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 15
+      },
+      "id": "07f3cd1c-5969-47cd-b2aa-60b4c7b8ec6b"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "f649f42e-62bd-4e28-9976-dcdfeae0455b"
     }
   ],
+  "startScript": [],
+  "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
   "hit3Script": []

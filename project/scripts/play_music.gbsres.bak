@@ -44,39 +44,87 @@
               "variable": "65",
               "choices": 6,
               "__collapseCase0": true,
-              "value0": 1,
+              "value0": {
+                "type": "number",
+                "value": 1
+              },
               "__collapseCase1": false,
-              "value1": 2,
+              "value1": {
+                "type": "number",
+                "value": 2
+              },
               "__collapseCase2": false,
-              "value2": 3,
+              "value2": {
+                "type": "number",
+                "value": 3
+              },
               "__collapseCase3": false,
-              "value3": 4,
+              "value3": {
+                "type": "number",
+                "value": 4
+              },
               "__collapseCase4": false,
-              "value4": 5,
+              "value4": {
+                "type": "number",
+                "value": 5
+              },
               "__collapseCase5": false,
-              "value5": 6,
+              "value5": {
+                "type": "number",
+                "value": 6
+              },
               "__collapseCase6": false,
-              "value6": 7,
+              "value6": {
+                "type": "number",
+                "value": 7
+              },
               "__collapseCase7": false,
-              "value7": 8,
+              "value7": {
+                "type": "number",
+                "value": 8
+              },
               "__collapseCase8": false,
-              "value8": 9,
+              "value8": {
+                "type": "number",
+                "value": 9
+              },
               "__collapseCase9": false,
-              "value9": 10,
+              "value9": {
+                "type": "number",
+                "value": 10
+              },
               "__collapseCase10": false,
-              "value10": 11,
+              "value10": {
+                "type": "number",
+                "value": 11
+              },
               "__collapseCase11": false,
-              "value11": 12,
+              "value11": {
+                "type": "number",
+                "value": 12
+              },
               "__collapseCase12": false,
-              "value12": 13,
+              "value12": {
+                "type": "number",
+                "value": 13
+              },
               "__collapseCase13": false,
-              "value13": 14,
+              "value13": {
+                "type": "number",
+                "value": 14
+              },
               "__collapseCase14": false,
-              "value14": 15,
+              "value14": {
+                "type": "number",
+                "value": 15
+              },
               "__collapseCase15": false,
-              "value15": 16,
+              "value15": {
+                "type": "number",
+                "value": 16
+              },
               "__collapseElse": false,
-              "__collapse": true
+              "__collapse": false
             },
             "children": {
               "true0": [
@@ -168,37 +216,85 @@
               "variable": "V0",
               "choices": 16,
               "__collapseCase0": false,
-              "value0": 1,
+              "value0": {
+                "type": "number",
+                "value": 1
+              },
               "__collapseCase1": false,
-              "value1": 2,
+              "value1": {
+                "type": "number",
+                "value": 2
+              },
               "__collapseCase2": false,
-              "value2": 3,
+              "value2": {
+                "type": "number",
+                "value": 3
+              },
               "__collapseCase3": false,
-              "value3": 4,
+              "value3": {
+                "type": "number",
+                "value": 4
+              },
               "__collapseCase4": false,
-              "value4": 5,
+              "value4": {
+                "type": "number",
+                "value": 5
+              },
               "__collapseCase5": false,
-              "value5": 6,
+              "value5": {
+                "type": "number",
+                "value": 6
+              },
               "__collapseCase6": false,
-              "value6": 7,
+              "value6": {
+                "type": "number",
+                "value": 7
+              },
               "__collapseCase7": false,
-              "value7": 8,
+              "value7": {
+                "type": "number",
+                "value": 8
+              },
               "__collapseCase8": false,
-              "value8": 9,
+              "value8": {
+                "type": "number",
+                "value": 9
+              },
               "__collapseCase9": false,
-              "value9": 10,
+              "value9": {
+                "type": "number",
+                "value": 10
+              },
               "__collapseCase10": false,
-              "value10": 11,
+              "value10": {
+                "type": "number",
+                "value": 11
+              },
               "__collapseCase11": false,
-              "value11": 12,
+              "value11": {
+                "type": "number",
+                "value": 12
+              },
               "__collapseCase12": false,
-              "value12": 13,
+              "value12": {
+                "type": "number",
+                "value": 13
+              },
               "__collapseCase13": false,
-              "value13": 14,
+              "value13": {
+                "type": "number",
+                "value": 14
+              },
               "__collapseCase14": false,
-              "value14": 15,
+              "value14": {
+                "type": "number",
+                "value": 15
+              },
               "__collapseCase15": false,
-              "value15": 16,
+              "value15": {
+                "type": "number",
+                "value": 16
+              },
               "__collapseElse": false,
               "__collapse": false
             },
@@ -350,6 +446,422 @@
               "false": []
             },
             "id": "d9287eb9-564a-4101-b689-7917dc448aa6"
+          },
+          {
+            "command": "EVENT_IF_FLAGS_COMPARE",
+            "args": {
+              "variable": "71",
+              "flag": 0,
+              "__collapseElse": false,
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_MUTE_CHANNEL",
+                  "args": {},
+                  "id": "63740b30-975e-4998-95a1-9199e19df683"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF_FLAGS_COMPARE",
+                  "args": {
+                    "variable": "71",
+                    "flag": 1,
+                    "__collapseElse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_IF_FLAGS_COMPARE",
+                        "args": {
+                          "variable": "71",
+                          "flag": 2,
+                          "__collapseElse": false,
+                          "__collapse": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_IF_FLAGS_COMPARE",
+                              "args": {
+                                "variable": "71",
+                                "flag": 3,
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_IF_FLAGS_COMPARE",
+                                    "args": {
+                                      "variable": "71",
+                                      "flag": 4,
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {},
+                                          "id": "a9bc7742-9f8a-4f6c-b361-95ad9754604c"
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              3
+                                            ]
+                                          },
+                                          "id": "cf831e07-6b40-4cf1-8466-94781e7873ae"
+                                        }
+                                      ]
+                                    },
+                                    "id": "6f956d17-4e06-4b1c-9e0f-ee759ad64f39"
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "command": "EVENT_IF_FLAGS_COMPARE",
+                                    "args": {
+                                      "variable": "71",
+                                      "flag": 4,
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              2
+                                            ]
+                                          },
+                                          "id": "8a05d5a4-787d-47cc-838e-b1712f180861"
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              3,
+                                              2
+                                            ]
+                                          },
+                                          "id": "1f29161a-bc09-4b71-b8e9-04b42dc6dda9"
+                                        }
+                                      ]
+                                    },
+                                    "id": "f716c691-aa98-486d-9047-6d56f897674b"
+                                  }
+                                ]
+                              },
+                              "id": "4bb0ec2d-bb7f-4e9e-82cb-fb6b44f676ac"
+                            }
+                          ],
+                          "false": [
+                            {
+                              "command": "EVENT_IF_FLAGS_COMPARE",
+                              "args": {
+                                "variable": "71",
+                                "flag": 3,
+                                "__collapseElse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_IF_FLAGS_COMPARE",
+                                    "args": {
+                                      "variable": "71",
+                                      "flag": 4,
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              1
+                                            ]
+                                          },
+                                          "id": "88b71aa4-1a61-458b-8581-5a0247d28082"
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              3,
+                                              1
+                                            ]
+                                          },
+                                          "id": "13849b8c-07f2-4fd3-be49-98d7136cb570"
+                                        }
+                                      ]
+                                    },
+                                    "id": "d60b5363-d283-4f9a-913d-ac02bae0d7ce"
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "command": "EVENT_IF_FLAGS_COMPARE",
+                                    "args": {
+                                      "variable": "71",
+                                      "flag": 4,
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              2,
+                                              1
+                                            ]
+                                          },
+                                          "id": "b08e2f9b-5f29-4298-b7d8-fb6594356946"
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              3,
+                                              2,
+                                              1
+                                            ]
+                                          },
+                                          "id": "39d66af0-1bce-41d0-9223-1e7dac8e5d87"
+                                        }
+                                      ]
+                                    },
+                                    "id": "c12848d2-2cfe-44f3-9db3-dc1df783087c"
+                                  }
+                                ]
+                              },
+                              "id": "3545c710-67e9-46f8-a48d-de9496dc5e41"
+                            }
+                          ]
+                        },
+                        "id": "5e53a75b-02f7-453a-8ebb-13ed7288ed8c"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_IF_FLAGS_COMPARE",
+                        "args": {
+                          "variable": "71",
+                          "flag": 2,
+                          "__collapseElse": false,
+                          "__collapse": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_IF_FLAGS_COMPARE",
+                              "args": {
+                                "variable": "71",
+                                "flag": 3,
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_IF_FLAGS_COMPARE",
+                                    "args": {
+                                      "variable": "71",
+                                      "flag": 4,
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              0
+                                            ]
+                                          },
+                                          "id": "0b560f92-9121-4adc-9016-f847d4bc5c2a"
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              3,
+                                              0
+                                            ]
+                                          },
+                                          "id": "9eb5d62a-c0ad-460c-aaa4-19afa553f56e"
+                                        }
+                                      ]
+                                    },
+                                    "id": "7518fec1-282c-4e3e-ab52-f01dbdfeeb93"
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "command": "EVENT_IF_FLAGS_COMPARE",
+                                    "args": {
+                                      "variable": "71",
+                                      "flag": 4,
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              2,
+                                              0
+                                            ]
+                                          },
+                                          "id": "8f3f148d-4392-4bf0-afbf-8ef705fcee81"
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              3,
+                                              2,
+                                              0
+                                            ]
+                                          },
+                                          "id": "af482f47-e2b6-42fd-b938-3d6ed48aca61"
+                                        }
+                                      ]
+                                    },
+                                    "id": "2fbcd85e-d286-4446-987e-2808b299e085"
+                                  }
+                                ]
+                              },
+                              "id": "5e13c2bb-50ad-4057-a9ce-f54ef353be28"
+                            }
+                          ],
+                          "false": [
+                            {
+                              "command": "EVENT_IF_FLAGS_COMPARE",
+                              "args": {
+                                "variable": "71",
+                                "flag": 3,
+                                "__collapseElse": false,
+                                "__collapse": false
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_IF_FLAGS_COMPARE",
+                                    "args": {
+                                      "variable": "71",
+                                      "flag": 4,
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              0,
+                                              1
+                                            ]
+                                          },
+                                          "id": "ded37251-0654-4897-b311-979651b2ef60"
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              3,
+                                              0,
+                                              1
+                                            ]
+                                          },
+                                          "id": "d8ba5368-e048-4a12-9395-4fb90e51ab10"
+                                        }
+                                      ]
+                                    },
+                                    "id": "2cc9e960-efe0-4e2b-8a6a-9955b6b72e5b"
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "command": "EVENT_IF_FLAGS_COMPARE",
+                                    "args": {
+                                      "variable": "71",
+                                      "flag": 4,
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              0,
+                                              1,
+                                              2
+                                            ]
+                                          },
+                                          "id": "3e98f9d6-b630-41be-bc6d-218a6c7e3d0f"
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_MUTE_CHANNEL",
+                                          "args": {
+                                            "channels": [
+                                              3,
+                                              0,
+                                              1,
+                                              2
+                                            ]
+                                          },
+                                          "id": "81bfff17-5d25-41a0-b2ef-256e7887dffb"
+                                        }
+                                      ]
+                                    },
+                                    "id": "1edf8046-36e0-4aed-8fda-2ce76de37870"
+                                  }
+                                ]
+                              },
+                              "id": "e8d44fe4-769e-4a1d-8bcc-e701321f550e"
+                            }
+                          ]
+                        },
+                        "id": "24a5b3b8-5ab7-4a77-b867-31c2863ea99c"
+                      }
+                    ]
+                  },
+                  "id": "a901e477-2003-4f97-a4a7-7fcaca59b669"
+                }
+              ]
+            },
+            "id": "a6f5b2cb-5a77-4262-b124-64d2e2bbf72c"
           }
         ]
       },
@@ -361,37 +873,85 @@
         "variable": "36",
         "choices": 3,
         "__collapseCase0": false,
-        "value0": 0,
+        "value0": {
+          "type": "number",
+          "value": 0
+        },
         "__collapseCase1": false,
-        "value1": 1,
+        "value1": {
+          "type": "number",
+          "value": 1
+        },
         "__collapseCase2": false,
-        "value2": 2,
+        "value2": {
+          "type": "number",
+          "value": 2
+        },
         "__collapseCase3": false,
-        "value3": 4,
+        "value3": {
+          "type": "number",
+          "value": 4
+        },
         "__collapseCase4": false,
-        "value4": 5,
+        "value4": {
+          "type": "number",
+          "value": 5
+        },
         "__collapseCase5": false,
-        "value5": 6,
+        "value5": {
+          "type": "number",
+          "value": 6
+        },
         "__collapseCase6": false,
-        "value6": 7,
+        "value6": {
+          "type": "number",
+          "value": 7
+        },
         "__collapseCase7": false,
-        "value7": 8,
+        "value7": {
+          "type": "number",
+          "value": 8
+        },
         "__collapseCase8": false,
-        "value8": 9,
+        "value8": {
+          "type": "number",
+          "value": 9
+        },
         "__collapseCase9": false,
-        "value9": 10,
+        "value9": {
+          "type": "number",
+          "value": 10
+        },
         "__collapseCase10": false,
-        "value10": 11,
+        "value10": {
+          "type": "number",
+          "value": 11
+        },
         "__collapseCase11": false,
-        "value11": 12,
+        "value11": {
+          "type": "number",
+          "value": 12
+        },
         "__collapseCase12": false,
-        "value12": 13,
+        "value12": {
+          "type": "number",
+          "value": 13
+        },
         "__collapseCase13": false,
-        "value13": 14,
+        "value13": {
+          "type": "number",
+          "value": 14
+        },
         "__collapseCase14": false,
-        "value14": 15,
+        "value14": {
+          "type": "number",
+          "value": 15
+        },
         "__collapseCase15": false,
-        "value15": 16,
+        "value15": {
+          "type": "number",
+          "value": 16
+        },
         "__collapseElse": false,
         "__comment": true
       },
@@ -404,37 +964,85 @@
               "variable": "V0",
               "choices": 16,
               "__collapseCase0": false,
-              "value0": 1,
+              "value0": {
+                "type": "number",
+                "value": 1
+              },
               "__collapseCase1": false,
-              "value1": 2,
+              "value1": {
+                "type": "number",
+                "value": 2
+              },
               "__collapseCase2": false,
-              "value2": 3,
+              "value2": {
+                "type": "number",
+                "value": 3
+              },
               "__collapseCase3": false,
-              "value3": 4,
+              "value3": {
+                "type": "number",
+                "value": 4
+              },
               "__collapseCase4": false,
-              "value4": 5,
+              "value4": {
+                "type": "number",
+                "value": 5
+              },
               "__collapseCase5": false,
-              "value5": 6,
+              "value5": {
+                "type": "number",
+                "value": 6
+              },
               "__collapseCase6": false,
-              "value6": 7,
+              "value6": {
+                "type": "number",
+                "value": 7
+              },
               "__collapseCase7": false,
-              "value7": 8,
+              "value7": {
+                "type": "number",
+                "value": 8
+              },
               "__collapseCase8": false,
-              "value8": 9,
+              "value8": {
+                "type": "number",
+                "value": 9
+              },
               "__collapseCase9": false,
-              "value9": 10,
+              "value9": {
+                "type": "number",
+                "value": 10
+              },
               "__collapseCase10": false,
-              "value10": 11,
+              "value10": {
+                "type": "number",
+                "value": 11
+              },
               "__collapseCase11": false,
-              "value11": 12,
+              "value11": {
+                "type": "number",
+                "value": 12
+              },
               "__collapseCase12": false,
-              "value12": 13,
+              "value12": {
+                "type": "number",
+                "value": 13
+              },
               "__collapseCase13": false,
-              "value13": 14,
+              "value13": {
+                "type": "number",
+                "value": 14
+              },
               "__collapseCase14": false,
-              "value14": 15,
+              "value14": {
+                "type": "number",
+                "value": 15
+              },
               "__collapseCase15": false,
-              "value15": 16,
+              "value15": {
+                "type": "number",
+                "value": 16
+              },
               "__collapseElse": false,
               "__collapse": false,
               "__comment": true
@@ -601,37 +1209,85 @@
               "variable": "V0",
               "choices": 16,
               "__collapseCase0": false,
-              "value0": 1,
+              "value0": {
+                "type": "number",
+                "value": 1
+              },
               "__collapseCase1": false,
-              "value1": 2,
+              "value1": {
+                "type": "number",
+                "value": 2
+              },
               "__collapseCase2": false,
-              "value2": 3,
+              "value2": {
+                "type": "number",
+                "value": 3
+              },
               "__collapseCase3": false,
-              "value3": 4,
+              "value3": {
+                "type": "number",
+                "value": 4
+              },
               "__collapseCase4": false,
-              "value4": 5,
+              "value4": {
+                "type": "number",
+                "value": 5
+              },
               "__collapseCase5": false,
-              "value5": 6,
+              "value5": {
+                "type": "number",
+                "value": 6
+              },
               "__collapseCase6": false,
-              "value6": 7,
+              "value6": {
+                "type": "number",
+                "value": 7
+              },
               "__collapseCase7": false,
-              "value7": 8,
+              "value7": {
+                "type": "number",
+                "value": 8
+              },
               "__collapseCase8": false,
-              "value8": 9,
+              "value8": {
+                "type": "number",
+                "value": 9
+              },
               "__collapseCase9": false,
-              "value9": 10,
+              "value9": {
+                "type": "number",
+                "value": 10
+              },
               "__collapseCase10": false,
-              "value10": 11,
+              "value10": {
+                "type": "number",
+                "value": 11
+              },
               "__collapseCase11": false,
-              "value11": 12,
+              "value11": {
+                "type": "number",
+                "value": 12
+              },
               "__collapseCase12": false,
-              "value12": 13,
+              "value12": {
+                "type": "number",
+                "value": 13
+              },
               "__collapseCase13": false,
-              "value13": 14,
+              "value13": {
+                "type": "number",
+                "value": 14
+              },
               "__collapseCase14": false,
-              "value14": 15,
+              "value14": {
+                "type": "number",
+                "value": 15
+              },
               "__collapseCase15": false,
-              "value15": 16,
+              "value15": {
+                "type": "number",
+                "value": 16
+              },
               "__collapseElse": false,
               "__collapse": true
             },
@@ -799,37 +1455,85 @@
               "variable": "V0",
               "choices": 16,
               "__collapseCase0": false,
-              "value0": 1,
+              "value0": {
+                "type": "number",
+                "value": 1
+              },
               "__collapseCase1": false,
-              "value1": 2,
+              "value1": {
+                "type": "number",
+                "value": 2
+              },
               "__collapseCase2": false,
-              "value2": 3,
+              "value2": {
+                "type": "number",
+                "value": 3
+              },
               "__collapseCase3": false,
-              "value3": 4,
+              "value3": {
+                "type": "number",
+                "value": 4
+              },
               "__collapseCase4": false,
-              "value4": 5,
+              "value4": {
+                "type": "number",
+                "value": 5
+              },
               "__collapseCase5": false,
-              "value5": 6,
+              "value5": {
+                "type": "number",
+                "value": 6
+              },
               "__collapseCase6": false,
-              "value6": 7,
+              "value6": {
+                "type": "number",
+                "value": 7
+              },
               "__collapseCase7": false,
-              "value7": 8,
+              "value7": {
+                "type": "number",
+                "value": 8
+              },
               "__collapseCase8": false,
-              "value8": 9,
+              "value8": {
+                "type": "number",
+                "value": 9
+              },
               "__collapseCase9": false,
-              "value9": 10,
+              "value9": {
+                "type": "number",
+                "value": 10
+              },
               "__collapseCase10": false,
-              "value10": 11,
+              "value10": {
+                "type": "number",
+                "value": 11
+              },
               "__collapseCase11": false,
-              "value11": 12,
+              "value11": {
+                "type": "number",
+                "value": 12
+              },
               "__collapseCase12": false,
-              "value12": 13,
+              "value12": {
+                "type": "number",
+                "value": 13
+              },
               "__collapseCase13": false,
-              "value13": 14,
+              "value13": {
+                "type": "number",
+                "value": 14
+              },
               "__collapseCase14": false,
-              "value14": 15,
+              "value14": {
+                "type": "number",
+                "value": 15
+              },
               "__collapseCase15": false,
-              "value15": 16,
+              "value15": {
+                "type": "number",
+                "value": 16
+              },
               "__collapseElse": false,
               "__collapse": true
             },
@@ -1010,37 +1714,85 @@
               "variable": "V0",
               "choices": 16,
               "__collapseCase0": false,
-              "value0": 1,
+              "value0": {
+                "type": "number",
+                "value": 1
+              },
               "__collapseCase1": false,
-              "value1": 2,
+              "value1": {
+                "type": "number",
+                "value": 2
+              },
               "__collapseCase2": false,
-              "value2": 3,
+              "value2": {
+                "type": "number",
+                "value": 3
+              },
               "__collapseCase3": false,
-              "value3": 4,
+              "value3": {
+                "type": "number",
+                "value": 4
+              },
               "__collapseCase4": false,
-              "value4": 5,
+              "value4": {
+                "type": "number",
+                "value": 5
+              },
               "__collapseCase5": false,
-              "value5": 6,
+              "value5": {
+                "type": "number",
+                "value": 6
+              },
               "__collapseCase6": false,
-              "value6": 7,
+              "value6": {
+                "type": "number",
+                "value": 7
+              },
               "__collapseCase7": false,
-              "value7": 8,
+              "value7": {
+                "type": "number",
+                "value": 8
+              },
               "__collapseCase8": false,
-              "value8": 9,
+              "value8": {
+                "type": "number",
+                "value": 9
+              },
               "__collapseCase9": false,
-              "value9": 10,
+              "value9": {
+                "type": "number",
+                "value": 10
+              },
               "__collapseCase10": false,
-              "value10": 11,
+              "value10": {
+                "type": "number",
+                "value": 11
+              },
               "__collapseCase11": false,
-              "value11": 12,
+              "value11": {
+                "type": "number",
+                "value": 12
+              },
               "__collapseCase12": false,
-              "value12": 13,
+              "value12": {
+                "type": "number",
+                "value": 13
+              },
               "__collapseCase13": false,
-              "value13": 14,
+              "value13": {
+                "type": "number",
+                "value": 14
+              },
               "__collapseCase14": false,
-              "value14": 15,
+              "value14": {
+                "type": "number",
+                "value": 15
+              },
               "__collapseCase15": false,
-              "value15": 16,
+              "value15": {
+                "type": "number",
+                "value": 16
+              },
               "__collapseElse": false,
               "__collapse": true
             },

@@ -12,11 +12,19 @@
   "prefabScriptOverrides": {},
   "script": [
     {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "03ff2b58-29f9-46b1-89ad-51e5b020253a"
+    },
+    {
       "command": "EVENT_IF_FLAGS_COMPARE",
       "args": {
         "variable": "23",
         "flag": 3,
-        "__collapseElse": false
+        "__collapseElse": false,
+        "__collapse": false
       },
       "children": {
         "true": [
@@ -33,6 +41,27 @@
         ],
         "false": [
           {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "__section": "movement",
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 21
+              },
+              "y": {
+                "type": "number",
+                "value": 21
+              },
+              "collideWith": [
+                "walls"
+              ],
+              "lockDirection": [],
+              "moveType": "horizontal"
+            },
+            "id": "60232b8e-bb6f-49f7-88a8-0173dd10b197"
+          },
+          {
             "command": "EVENT_ACTOR_SET_DIRECTION",
             "args": {
               "actorId": "$self$",
@@ -48,23 +77,16 @@
             "command": "EVENT_TEXT",
             "args": {
               "text": [
-                "today's lecture is\non rocketry and\nRemote AI systems"
+                "sadly I have to do\nthe full lecture\nA a$%^$% with long\ngreen ears",
+                "annoyed the \nsuperintendent to\nadd these lectures\ntoday.anyways...",
+                "today's lecture is\non rocketry and\nRemote AI systems",
+                "you drift off to\nsleep soon after",
+                "2 hours later"
               ],
               "avatarId": "",
               "__collapse": false
             },
             "id": "68ee4444-86e8-4726-a712-790b54fa22f0"
-          },
-          {
-            "command": "EVENT_CALL_CUSTOM_EVENT",
-            "args": {
-              "customEventId": "37dfa877-2cd9-400a-bc33-73eb38153833",
-              "$variable[V0]$": {
-                "type": "number",
-                "value": 0
-              }
-            },
-            "id": "07cd1771-2660-46a6-8ddb-a0fcac0257f9"
           },
           {
             "command": "EVENT_ACTOR_EMOTE",
@@ -80,7 +102,7 @@
             "args": {
               "text": [
                 "And that concludes\ntoday's lecture.\nJem....Jem wake up",
-                "(I know you \nalready know this\ninformation)"
+                "I know you \nalready know this\ninformation"
               ],
               "avatarId": "",
               "__collapse": false
@@ -194,6 +216,13 @@
         ]
       },
       "id": "a3628003-b8e4-417b-b946-7e393741435f"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "41c45698-1f95-4168-9465-6c07cd1de9ec"
     }
   ],
   "leaveScript": []

@@ -11,6 +11,7 @@
   "height": 36,
   "backgroundId": "0000d64c-881a-4d41-821a-eadec016debe",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "",
@@ -47,7 +48,8 @@
           "value": 15
         },
         "moveType": "vertical",
-        "useCollisions": false
+        "useCollisions": false,
+        "collideWith": []
       },
       "id": "f7e60502-f84c-483f-8776-9d961f778757"
     },
@@ -55,7 +57,7 @@
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "blair:stand next\nto the corner on\nmy side"
+          "blair: stand next\nto the corner on\nmy side"
         ],
         "__section": "text",
         "avatarId": "50351711-ea34-408d-babe-fe4c34ad8912",
@@ -89,7 +91,11 @@
           "value": 6
         },
         "moveType": "diagonal",
-        "useCollisions": true
+        "useCollisions": true,
+        "collideWith": [
+          "walls",
+          "actors"
+        ]
       },
       "id": "7dd7e7e0-c546-440b-a33e-f53ad834484a"
     },
@@ -130,7 +136,7 @@
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "blair:everyone\nface crystal"
+          "blair: everyone\nface crystal"
         ],
         "__section": "text",
         "avatarId": "50351711-ea34-408d-babe-fe4c34ad8912",
@@ -198,8 +204,14 @@
     {
       "command": "EVENT_WAIT",
       "args": {
-        "time": 0.5,
-        "frames": 30
+        "time": {
+          "type": "number",
+          "value": 0.5
+        },
+        "frames": {
+          "type": "number",
+          "value": 30
+        }
       },
       "id": "7660b0a3-d61b-4124-a346-26dd7154764a"
     },
@@ -229,8 +241,14 @@
           {
             "command": "EVENT_WAIT",
             "args": {
-              "time": 0.5,
-              "frames": 30
+              "time": {
+                "type": "number",
+                "value": 0.5
+              },
+              "frames": {
+                "type": "number",
+                "value": 30
+              }
             },
             "id": "79e2f6b4-2a94-4fc1-b3df-f7d0403688f3"
           },
@@ -291,8 +309,14 @@
           {
             "command": "EVENT_WAIT",
             "args": {
-              "time": 0.5,
-              "frames": 30
+              "time": {
+                "type": "number",
+                "value": 0.5
+              },
+              "frames": {
+                "type": "number",
+                "value": 30
+              }
             },
             "id": "7749327a-18aa-479e-af23-b7d84665eb18"
           },

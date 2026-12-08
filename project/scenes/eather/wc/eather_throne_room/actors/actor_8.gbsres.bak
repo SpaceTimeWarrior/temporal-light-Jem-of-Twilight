@@ -1,49 +1,51 @@
 {
   "_resourceType": "actor",
-  "id": "0da4066f-34f0-4907-b02a-94f0ec7debae",
-  "_index": 10,
-  "symbol": "actor_438",
+  "id": "a4f11c80-a9ae-44cd-9a54-39440152644c",
+  "_index": 9,
+  "symbol": "actor_439",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 6,
-  "y": 7,
+  "y": 17,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "6b9c0f17-989c-442f-803e-bd00b38cf860",
+  "spriteSheetId": "9ced86d5-36df-40dd-a65b-998a829e8b32",
   "paletteId": "",
-  "direction": "down",
+  "direction": "up",
   "moveSpeed": 1,
-  "animSpeed": 255,
+  "animSpeed": 15,
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
       "command": "EVENT_PALETTE_SET_UI",
       "args": {
-        "palette": "dmg"
+        "palette": "4d367670-0b09-4db7-952f-9c740dae7427"
       },
-      "id": "db340b81-9273-47b4-9b2d-7941874cc417"
+      "id": "9fd5bc5f-a69b-408e-bc32-0b3f399939c8"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Pearlite \nwispering:I will\nnot let him kill",
-          "you... it is\nbest you try to\npacify him while",
-          "my magic takes\neffect."
+          "Flare: I will \nkeep them busy\nuntil you finish"
         ],
-        "avatarId": "50351711-ea34-408d-babe-fe4c34ad8912"
+        "avatarId": "968ca5fb-698a-47d6-bef8-5aa576122405"
       },
-      "id": "b29b1daa-471a-481f-b828-ecd676a27edd"
+      "id": "ba80c3b0-8e92-450c-b90a-0f39f06b7182"
     },
     {
       "command": "EVENT_PALETTE_SET_UI",
       "args": {
         "palette": ""
       },
-      "id": "3748f778-1c74-4251-a166-d45881e8b2a2"
+      "id": "c6a9b535-b911-4a6f-9356-2280acc4fa8e"
     }
   ],
   "startScript": [
@@ -51,22 +53,36 @@
       "command": "EVENT_IF_FLAGS_COMPARE",
       "args": {
         "variable": "23",
-        "flag": 12,
+        "flag": 15,
         "__collapseElse": false
       },
       "children": {
         "true": [],
         "false": [
           {
-            "command": "EVENT_ACTOR_DEACTIVATE",
+            "command": "EVENT_IF_FLAGS_COMPARE",
             "args": {
-              "actorId": "$self$"
+              "variable": "23",
+              "flag": 12,
+              "__collapseElse": false
             },
-            "id": "5da6b5eb-e55f-4967-bd9f-f9350909d8a2"
+            "children": {
+              "true": [],
+              "false": [
+                {
+                  "command": "EVENT_ACTOR_DEACTIVATE",
+                  "args": {
+                    "actorId": "$self$"
+                  },
+                  "id": "7d4e2ba5-a917-4244-8252-155c533f9856"
+                }
+              ]
+            },
+            "id": "fe3d9c0f-5525-4709-aa9f-9c5c06226c8e"
           }
         ]
       },
-      "id": "ada2d86f-0b92-42c8-b0ae-e351bd9e6877"
+      "id": "57b41e1c-6ac5-4dfb-9fcb-2730e5a58418"
     }
   ],
   "updateScript": [],

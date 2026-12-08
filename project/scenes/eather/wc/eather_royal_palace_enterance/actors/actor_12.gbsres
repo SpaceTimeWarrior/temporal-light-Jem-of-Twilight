@@ -1,6 +1,6 @@
 {
   "_resourceType": "actor",
-  "id": "f4ef9bfc-3c23-4b66-a4b3-0fc9939ec603",
+  "id": "e83876d9-ccf0-44ee-818c-a86abef6f1a0",
   "name": "",
   "frame": 0,
   "animate": false,
@@ -12,30 +12,41 @@
   "paletteId": "",
   "isPinned": false,
   "persistent": false,
-  "collisionGroup": "2",
+  "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "_index": 13,
-  "symbol": "actor_138",
-  "x": 26,
-  "y": 9,
+  "_index": 12,
+  "symbol": "actor_92",
+  "coordinateType": "tiles",
+  "x": 18,
+  "y": 43,
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "c90f052e-eda5-4a94-bd5b-ed900115e1bf"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "e0de8158-ac52-4672-a199-07ebed026fec"
+      "id": "69b0638c-9523-44bd-a717-10fd341056da"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "area unavailable \nin chapter 1+2"
+          "area unavailable \nin gb/gbc"
         ],
         "avatarId": ""
       },
-      "id": "82e3d3b0-14a9-497d-9540-b4859116bbdd"
+      "id": "180072fe-c94f-49cd-a0b8-92fe93b0994f"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -43,32 +54,17 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "b1f09380-5781-458d-912c-84a2f5f86324"
-    }
-  ],
-  "startScript": [
+      "id": "9fba1a5c-826b-4463-854c-9d67166a6933"
+    },
     {
-      "command": "EVENT_IF_FLAGS_COMPARE",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "variable": "51",
-        "flag": 5,
-        "__collapseElse": true
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
       },
-      "children": {
-        "true": [
-          {
-            "command": "EVENT_ACTOR_DEACTIVATE",
-            "args": {
-              "actorId": "$self$"
-            },
-            "id": "ff5d87b0-5296-4f24-8e5c-0ca76058d996"
-          }
-        ],
-        "false": []
-      },
-      "id": "d59c875c-b122-4787-8f3a-67de7d29c04a"
+      "id": "6ab3f4a2-ac65-49ac-89b4-c7d337c2987a"
     }
   ],
+  "startScript": [],
   "updateScript": [],
   "hit1Script": [],
   "hit2Script": [
@@ -77,7 +73,7 @@
       "args": {
         "actorId": "$self$"
       },
-      "id": "1fac0df9-7e64-4bce-b195-b513bca84023"
+      "id": "b2dbf9c0-bb94-4504-985d-6d7049c2c0e7"
     }
   ],
   "hit3Script": []

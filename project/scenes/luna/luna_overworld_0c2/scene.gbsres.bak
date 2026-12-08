@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "ea2a337e-e3a4-4ffa-8cf5-e2761055c06b",
   "_index": 72,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "luna/luna overworld 0C2",
   "symbol": "scene_73",
   "x": 5583.6573660714275,
@@ -11,6 +11,7 @@
   "height": 72,
   "backgroundId": "86b9a1ac-4852-4f57-bafa-be2f2e6b5e65",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [],
   "autoFadeSpeed": 1,
@@ -104,11 +105,38 @@
       "id": "85177c49-7cfe-47ed-90e2-9c3c31732dd5"
     },
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "441424b7-df6d-42fa-8378-efa1ca89f2dc"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "dd7a533e-041d-495f-8112-d3d97caf232b"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            "id": "2ee0e8aa-bb67-4e5a-8c88-b3937a97a662"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "fa6f57bb-3ead-4c80-ad52-e57452ea84d4"
+          }
+        ]
+      },
+      "id": "139e7abe-10fb-4075-8d1b-fde7229d8276"
     }
   ],
   "playerHit1Script": [],

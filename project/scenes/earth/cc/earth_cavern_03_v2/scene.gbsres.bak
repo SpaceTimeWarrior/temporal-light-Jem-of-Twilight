@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "a320f65e-117d-4694-b0db-2cce4c2ac162",
   "_index": 187,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cc/Earth cavern 03 V2",
   "symbol": "scene_138",
   "x": 3096,
@@ -11,6 +11,7 @@
   "height": 40,
   "backgroundId": "38924183-57f9-4a28-85e3-c95fd85222fa",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "6edf6d2c-4c6c-4775-b858-2c466d267f04",
     "e9762a21-0f64-4322-820e-c8c0c53403bd",
@@ -26,9 +27,17 @@
     "bde394b9-4d41-4a96-98a8-4993fdad98e0"
   ],
   "autoFadeSpeed": 1,
-  "script": [],
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
+      },
+      "id": "195d349e-9d17-49cc-89ce-b62396d92952"
+    }
+  ],
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "0f29+0013+0f29+0013+0f29+0013+0f29+0013+0f29+0013+0f29+0013+0f14+006+0ff+00667+0f19+00a+0f33+008+0f34+008+0f34+008+0f34+008+0f34+008+0f1a+"
+  "collisions": "0f29+0013+0f29+0013+0f29+0013+0f29+0013+0f29+0013+0f29+0013+0f14+006+0fe+1a!00667+0f18+19!00a+15!0f31+19!008+15!0f33+008+0f34+008+0f34+008+0f34+008+0f1a+"
 }

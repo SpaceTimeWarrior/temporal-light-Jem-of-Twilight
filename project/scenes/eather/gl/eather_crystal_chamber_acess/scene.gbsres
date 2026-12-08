@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "237c180a-f2d8-4121-98af-e9c2d73c27df",
   "_index": 124,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "eather/gl/Eather Crystal chamber acess",
   "symbol": "scene_125",
   "x": 728,
@@ -11,8 +11,16 @@
   "height": 72,
   "backgroundId": "38bea384-2304-4d95-886a-06ff7b68ff5a",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
-    "7d52f02e-4d6b-4e73-92fc-6ee95e259104"
+    "7d52f02e-4d6b-4e73-92fc-6ee95e259104",
+    "",
+    "",
+    "",
+    "f2514180-91e4-4a0e-b67a-7ab13107f508",
+    "",
+    "",
+    ""
   ],
   "spritePaletteIds": [
     "",
@@ -25,6 +33,23 @@
   ],
   "autoFadeSpeed": 1,
   "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "false"
+        }
+      },
+      "id": "ad72de7e-ba27-4ba5-8680-436aa564da43"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "181d00a5-7bd5-4e31-9354-058eafbf3d97"
+    },
     {
       "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {

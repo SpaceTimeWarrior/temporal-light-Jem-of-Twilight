@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "69a62bbc-69a6-49c6-84f9-87d99d094156",
   "_index": 37,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "eather/wcc/eather overworld 1",
   "symbol": "scene_38",
   "x": 1897.7523484002961,
@@ -11,6 +11,7 @@
   "height": 108,
   "backgroundId": "1e59368b-4594-4288-89b9-e2290b9d5222",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "default-ui",
@@ -78,6 +79,23 @@
         "musicId": "ae3f61af-8ae4-4e4b-8e34-f9744fccfa54"
       },
       "id": "180c83b9-19e4-4ab3-9dc6-5aa505f42fd0"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "true"
+        }
+      },
+      "id": "c8bc79b6-371c-48a2-95e9-e3f3ae5e9ea1"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "e35bb66e-b4ce-47d2-922f-f8203bb3c91c"
     }
   ],
   "playerHit1Script": [

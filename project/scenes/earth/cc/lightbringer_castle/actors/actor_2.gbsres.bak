@@ -38,7 +38,29 @@
       "id": "f97f4177-2a22-40fd-8dd2-b957e5e42867"
     }
   ],
-  "startScript": [],
+  "startScript": [
+    {
+      "command": "EVENT_IF_FLAGS_COMPARE",
+      "args": {
+        "variable": "51",
+        "flag": 5,
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "eb7f52d6-2769-4510-a1eb-fb1923c16b3b"
+          }
+        ]
+      },
+      "id": "5e7a03eb-41f7-4e68-80f6-4997d49226f1"
+    }
+  ],
   "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],

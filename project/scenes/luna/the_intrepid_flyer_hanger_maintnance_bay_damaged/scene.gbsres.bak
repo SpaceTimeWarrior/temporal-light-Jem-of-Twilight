@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "4a33088b-bc4b-404b-994e-6044bfb75ad9",
   "_index": 176,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "luna/the intrepid flyer hanger maintnance bay damaged",
   "symbol": "scene_180",
   "x": 5263.2001953125,
@@ -11,6 +11,7 @@
   "height": 60,
   "backgroundId": "845fd07b-814d-420e-9fa0-7e2f43ceb5bb",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "",
     "",
@@ -123,7 +124,11 @@
                       "value": 17
                     },
                     "moveType": "vertical",
-                    "useCollisions": true
+                    "useCollisions": true,
+                    "collideWith": [
+                      "walls",
+                      "actors"
+                    ]
                   },
                   "id": "70253d35-64cc-43c1-9188-38e66d561d48"
                 },
@@ -140,7 +145,11 @@
                       "value": 33
                     },
                     "moveType": "horizontal",
-                    "useCollisions": true
+                    "useCollisions": true,
+                    "collideWith": [
+                      "walls",
+                      "actors"
+                    ]
                   },
                   "id": "21948c2d-b08d-47d4-9d50-5a7542e2eb6f"
                 },
@@ -186,8 +195,14 @@
                 {
                   "command": "EVENT_WAIT",
                   "args": {
-                    "time": 0.25,
-                    "frames": 30
+                    "time": {
+                      "type": "number",
+                      "value": 0.25
+                    },
+                    "frames": {
+                      "type": "number",
+                      "value": 30
+                    }
                   },
                   "id": "21c0d30f-e400-45f1-8e37-f3ec0c2bc359"
                 },
@@ -324,7 +339,50 @@
                         "id": "fc739bdc-440e-4583-8a4e-33f0d7e69d39"
                       }
                     ],
-                    "false": []
+                    "false": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "you attempt to\nread her mind...\njem blacked out"
+                          ],
+                          "__section": "text",
+                          "avatarId": "",
+                          "minHeight": 4,
+                          "maxHeight": 7,
+                          "textX": 1,
+                          "textY": 1,
+                          "textHeight": 5,
+                          "position": "bottom",
+                          "clearPrevious": true,
+                          "showFrame": "true",
+                          "speedIn": -1,
+                          "speedOut": -1,
+                          "closeWhen": "key",
+                          "closeButton": "a",
+                          "closeDelayTime": 0.5,
+                          "closeDelayFrames": 30
+                        },
+                        "id": "93fc21ce-b95a-48d8-9bf3-73e55f72b4b5"
+                      },
+                      {
+                        "command": "EVENT_SWITCH_SCENE",
+                        "args": {
+                          "sceneId": "ed1ea92d-258a-45da-b13e-3d2ad7499b79",
+                          "x": {
+                            "type": "number",
+                            "value": 9
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 5
+                          },
+                          "direction": "down",
+                          "fadeSpeed": "2"
+                        },
+                        "id": "0b5ac447-12d0-42a4-9a8f-3cff1eb1ab1d"
+                      }
+                    ]
                   },
                   "id": "0f60e6e5-dc44-445d-af14-49827ca66636"
                 }
@@ -341,5 +399,5 @@
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "0f16c+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f54+"
+  "collisions": "0f16c+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+005+15!002+19!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+16!0f2+1a!0017+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f54+"
 }

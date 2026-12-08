@@ -5,8 +5,9 @@
   "symbol": "actor_283",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 46,
-  "y": 35,
+  "y": 39,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
@@ -17,33 +18,61 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
-      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "player",
-        "speed": 255
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
       },
-      "id": "a784bf3b-5256-4bc2-af18-3d5d3ca41e45"
+      "id": "72bb55ff-7853-480a-aa30-1a29ec1d77c2"
     },
     {
-      "command": "EVENT_TEXT",
+      "command": "EVENT_GROUP",
       "args": {
-        "text": [
-          "Rug store^\nMagic school^\nspaceport*"
-        ],
-        "avatarId": ""
+        "__collapse": true
       },
-      "id": "59791d93-b442-40c5-94a9-f78bf1f2ec8e"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 255
+            },
+            "id": "a784bf3b-5256-4bc2-af18-3d5d3ca41e45"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Rug store^\nMagic school^\nspaceport*"
+              ],
+              "avatarId": ""
+            },
+            "id": "59791d93-b442-40c5-94a9-f78bf1f2ec8e"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 15
+            },
+            "id": "ba2541c3-e389-442c-8dc1-2d5288c2f17d"
+          }
+        ]
+      },
+      "id": "0bfdb483-8fcb-412b-bc45-462ec85794ac"
     },
     {
-      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "player",
-        "speed": 15
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
       },
-      "id": "ba2541c3-e389-442c-8dc1-2d5288c2f17d"
+      "id": "02a59258-8a72-4954-8e7b-e642f8548ed9"
     }
   ],
   "startScript": [],

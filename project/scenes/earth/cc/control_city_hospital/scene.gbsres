@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "5b94a8f7-6d3d-410b-9541-2c78dd2c0411",
   "_index": 168,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cc/Control city hospital",
   "symbol": "scene_172",
   "x": 60,
@@ -11,6 +11,7 @@
   "height": 40,
   "backgroundId": "891a9774-852b-42f7-9ea2-dec069ab4da9",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "",
@@ -80,7 +81,11 @@
                 "value": 6
               },
               "moveType": "horizontal",
-              "useCollisions": true
+              "useCollisions": true,
+              "collideWith": [
+                "walls",
+                "actors"
+              ]
             },
             "id": "e98b2d7d-a6b1-4dfd-8cba-e6ccaaec3903"
           },
@@ -109,7 +114,11 @@
                 "value": 7
               },
               "moveType": "vertical",
-              "useCollisions": true
+              "useCollisions": true,
+              "collideWith": [
+                "walls",
+                "actors"
+              ]
             },
             "id": "ba033c4d-4c84-4763-a96b-1fec4ffa0aa3"
           },
@@ -221,7 +230,7 @@
               },
               "y": {
                 "type": "number",
-                "value": 8
+                "value": 10
               },
               "direction": "up",
               "fadeSpeed": "2"

@@ -2,15 +2,16 @@
   "_resourceType": "scene",
   "id": "4589ac54-9289-4662-b97c-121aa4d1c7ae",
   "_index": 193,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cc/Earth cavern 07",
   "symbol": "scene_194",
   "x": 2792,
   "y": 7352,
   "width": 20,
-  "height": 40,
+  "height": 42,
   "backgroundId": "b79de7f6-2f90-4da1-83a8-ee7bfecc03ef",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "6edf6d2c-4c6c-4775-b858-2c466d267f04",
     "e9762a21-0f64-4322-820e-c8c0c53403bd",
@@ -37,10 +38,27 @@
         "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
       },
       "id": "44e6ecc9-7e91-4e8d-b36d-6930574b3b17"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "false"
+        }
+      },
+      "id": "bde22887-af6a-47dd-8026-0dc3d2948d7c"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "450e892c-98b2-41d7-b2b4-9fed856f79c1"
     }
   ],
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "0f3c+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0f4+"
+  "collisions": "0f64+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0fc+008+0f4+"
 }

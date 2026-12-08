@@ -5,6 +5,7 @@
   "symbol": "actor_132",
   "prefabId": "",
   "name": "weapon",
+  "coordinateType": "tiles",
   "x": 14,
   "y": 7,
   "frame": 0,
@@ -17,8 +18,18 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "d2d7a751-d52c-44de-91c0-dca478de09ef"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
@@ -32,7 +43,7 @@
       "args": {
         "text": [
           "Jem:\nA fire sword...\na small plate on",
-          "it says it's name\nis Firefight"
+          "it says it's \nname is \nFirefight"
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e",
         "__collapse": false
@@ -40,16 +51,53 @@
       "id": "09056e90-6bcb-47a9-b94c-ffaafb854f06"
     },
     {
-      "command": "EVENT_TEXT",
+      "command": "EVENT_IF",
       "args": {
-        "text": [
-          "press select to\ntoggle between \nweapons",
-          "and press @ to\nattack\nthis sword can ",
-          "destroy weakened\nstone or thin\nplants, or enemies"
-        ],
-        "avatarId": ""
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "70"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": false
       },
-      "id": "fd941f6f-114b-406f-80a7-9ad6d1d82367"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "press select to\ntoggle between \nweapons",
+                "and press @ to\nattack\nthis sword can ",
+                "destroy weakened\nstone or thin\nplants, or enemies"
+              ],
+              "avatarId": ""
+            },
+            "id": "fd941f6f-114b-406f-80a7-9ad6d1d82367"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "press shift to\ntoggle between \nweapons",
+                "and press z to\nattack\nthis sword can ",
+                "for mobile select\nis used to toggle\nand @ to attack",
+                "destroy weakened\nstone or thin\nplants, or enemies"
+              ],
+              "avatarId": ""
+            },
+            "id": "2118e449-ddac-4a9e-b686-50abee9646cb"
+          }
+        ]
+      },
+      "id": "405cc1b6-154c-4eca-aa3b-e51d72415141"
     },
     {
       "command": "EVENT_ADD_FLAGS",
@@ -93,7 +141,7 @@
       "args": {
         "text": [
           "There is also a \nnote \"Out for a \nconference. We may",
-          "be out for a while\nJem you may use the\nfamily sword.",
+          "be out for a while\nJem you may use \nthe family sword.",
           "This is due to a \nsudden spike in \ncrime.",
           "Make sure your\nsister stays out\nof trouble",
           "and if you find \nlove, make sure it\nis of royal birth.",
@@ -118,12 +166,37 @@
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "F$%~ they ran\noff so I couldn't\ncomplain.",
+          "F$%~ they ran\noff so I \ncouldn't \ncomplain.",
           "I got to\nget to school"
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
       "id": "66973bd0-839d-41d5-b3fc-df8d6ae4149d"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "you hear a very \nfaint voice\nyou are worthy of\nmy presence"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "64afd248-1741-45f1-8987-25e5221c93ee"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -132,6 +205,13 @@
         "speed": 15
       },
       "id": "afda8398-df79-4059-9b16-0913032ca058"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "9fcd42d7-c5f7-4ab4-8b6a-84a7e02b18c5"
     }
   ],
   "startScript": [

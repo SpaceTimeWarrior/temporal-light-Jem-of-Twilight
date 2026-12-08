@@ -1,0 +1,229 @@
+{
+  "_resourceType": "trigger",
+  "id": "c6111a11-5831-42e7-903b-0182f2e55004",
+  "name": "",
+  "prefabId": "",
+  "x": 4,
+  "y": 64,
+  "symbol": "trigger_551",
+  "prefabScriptOverrides": {},
+  "width": 4,
+  "height": 2,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_MOVE_RELATIVE",
+      "args": {
+        "__section": "movement",
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 2
+        },
+        "collideWith": [
+          "walls"
+        ],
+        "lockDirection": [],
+        "moveType": "horizontal",
+        "__comment": true
+      },
+      "id": "3f338719-0bfc-445c-8658-833a26b9c792"
+    },
+    {
+      "command": "EVENT_IF_INPUT",
+      "args": {
+        "input": [
+          "a",
+          "b",
+          "left",
+          "up",
+          "down",
+          "right",
+          "start",
+          "select"
+        ],
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "variable": "14",
+              "operator": "==",
+              "comparator": 1,
+              "__collapseElse": false,
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "14"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "9c7d84df-b335-4352-aa2f-1658505d9ceb",
+                    "x": {
+                      "type": "number",
+                      "value": 21
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 28
+                    },
+                    "direction": "",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "80adafee-1b94-4648-b402-c9bd1b34e248"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "e2f36ac4-e1e9-49f1-aff6-e1277d9f8da5",
+                    "x": {
+                      "type": "number",
+                      "value": 21
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 28
+                    },
+                    "direction": "",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "26252090-07f3-465f-9c3a-51109933f87b"
+                }
+              ]
+            },
+            "id": "b1f6de6b-3e2d-4dfd-b54f-39dee2e4d5a1"
+          }
+        ],
+        "false": []
+      },
+      "id": "1da6ce48-5049-428c-8a0f-d71732cb8dbd"
+    },
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "__section": "movement",
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 65
+        },
+        "collideWith": [
+          "walls"
+        ],
+        "lockDirection": [],
+        "moveType": "horizontal"
+      },
+      "id": "2ff1f497-8879-4906-88c0-0d1caac919e5"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_IF_INPUT",
+      "args": {
+        "input": [
+          "a",
+          "b",
+          "left",
+          "up",
+          "down",
+          "right",
+          "start",
+          "select"
+        ],
+        "__collapseElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "variable": "14",
+              "operator": "==",
+              "comparator": 1,
+              "__collapseElse": false,
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "14"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "9c7d84df-b335-4352-aa2f-1658505d9ceb",
+                    "x": {
+                      "type": "number",
+                      "value": 21
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 28
+                    },
+                    "direction": "",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "82260258-4e3d-45c2-a7a4-434a19131903"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "e2f36ac4-e1e9-49f1-aff6-e1277d9f8da5",
+                    "x": {
+                      "type": "number",
+                      "value": 21
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 28
+                    },
+                    "direction": "",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "7f8403ea-1cf5-46bd-b375-b600214b2ace"
+                }
+              ]
+            },
+            "id": "31a0d99b-f01a-418c-8e9b-befeb51b2726"
+          }
+        ],
+        "false": []
+      },
+      "id": "1ed390c8-abe9-4162-9c9f-d25b7f046133"
+    }
+  ],
+  "_index": 4
+}

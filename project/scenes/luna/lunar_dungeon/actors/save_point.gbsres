@@ -1,10 +1,11 @@
 {
   "_resourceType": "actor",
   "id": "770b26a9-195d-4cb6-90b4-e467c4d2525f",
-  "_index": 10,
+  "_index": 6,
   "symbol": "actor_350",
   "prefabId": "",
   "name": "Save point",
+  "coordinateType": "tiles",
   "x": 5,
   "y": 18,
   "frame": 0,
@@ -17,8 +18,18 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "0ffc243d-351d-4be3-8884-d7cd13025c9c"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
@@ -52,6 +63,13 @@
         "customEventId": "0f86c7d5-dd4c-4dae-9a01-a984c776f373"
       },
       "id": "61f50bf7-2a17-47d8-958b-d1ec5b32fd35"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "3a8ab089-c0de-45d8-a266-141a44ca7043"
     }
   ],
   "startScript": [],

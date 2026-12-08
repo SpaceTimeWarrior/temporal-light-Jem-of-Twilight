@@ -5,11 +5,12 @@
   "symbol": "actor_170",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 18,
-  "y": 21,
+  "y": 23,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
+  "spriteSheetId": "5e62e215-4c65-4a55-aab6-cedab8fc520a",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
@@ -17,6 +18,9 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
@@ -30,11 +34,21 @@
       "id": "0c520e59-01c7-42a2-9a2c-04d4900b2fac"
     },
     {
-      "command": "EVENT_IF_FLAGS_COMPARE",
+      "command": "EVENT_IF",
       "args": {
-        "variable": "51",
-        "flag": 2,
-        "__collapseElse": false
+        "condition": {
+          "type": "gte",
+          "valueA": {
+            "type": "variable",
+            "value": "30"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 2
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
       },
       "children": {
         "true": [
@@ -53,7 +67,8 @@
               "option8": "",
               "cancelOnB": true,
               "layout": "dialogue",
-              "cancelOnLastOption": true
+              "cancelOnLastOption": true,
+              "__collapse": true
             },
             "id": "5d8297f8-5c09-45ba-bbbd-4bc6031d0432"
           }
@@ -74,13 +89,14 @@
               "option8": "",
               "cancelOnB": true,
               "layout": "dialogue",
-              "cancelOnLastOption": true
+              "cancelOnLastOption": true,
+              "__collapse": false
             },
-            "id": "14313e06-365d-4eb6-b378-8f05d196a37b"
+            "id": "86f71762-dfde-4da3-afeb-8cbf831038e9"
           }
         ]
       },
-      "id": "56d30052-db5b-4d97-b5b3-92ab6f5f4e45"
+      "id": "8de83468-8a33-4916-9dbc-83dec61e8bca"
     },
     {
       "command": "EVENT_IF",
@@ -99,7 +115,8 @@
             "type": "number",
             "value": 0
           }
-        }
+        },
+        "__collapse": true
       },
       "children": {
         "true": [],

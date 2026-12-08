@@ -1,32 +1,39 @@
 {
   "_resourceType": "trigger",
-  "id": "37735eef-01b9-46eb-89c6-a47da94134ea",
-  "_index": 22,
-  "symbol": "trigger_444",
-  "prefabId": "",
+  "id": "0bdf7295-caa9-433c-a3cf-59f348a8dbe4",
   "name": "",
-  "x": 16,
-  "y": 107,
-  "width": 16,
-  "height": 1,
+  "prefabId": "",
+  "_index": 22,
+  "symbol": "trigger_140",
+  "x": 38,
+  "y": 34,
+  "width": 6,
+  "height": 3,
   "prefabScriptOverrides": {},
   "script": [
     {
-      "command": "EVENT_SWITCH_SCENE",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "sceneId": "5649bf5a-16db-4562-96a9-6ebe23e2bd32",
-        "x": {
-          "type": "number",
-          "value": 23
-        },
-        "y": {
-          "type": "number",
-          "value": 3
-        },
-        "direction": "",
-        "fadeSpeed": "2"
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
       },
-      "id": "1524e162-6f53-47f1-aa69-6154f78994a2"
+      "id": "38d5d7c5-e451-41c8-8164-90c2d92462ef"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "A shuttle able to\ntravel on land\nand limited\nspace travel"
+        ],
+        "avatarId": ""
+      },
+      "id": "1c547e99-858f-4d4e-953e-ed731aefe35b"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "bfc85d22-5515-464b-90f5-e7b077df7da7"
     }
   ],
   "leaveScript": []

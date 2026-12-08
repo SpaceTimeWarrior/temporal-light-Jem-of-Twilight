@@ -1,158 +1,80 @@
 {
   "_resourceType": "actor",
-  "id": "187f7ddd-8b8f-4442-aefd-fe4dd14cda2b",
+  "id": "7ad0e785-bfa0-4e83-936c-ac81e119e073",
   "_index": 8,
-  "symbol": "actor_123",
-  "prefabId": "288db8e3-3f70-44d7-b719-59b74d347497",
+  "symbol": "actor_99",
+  "prefabId": "",
   "name": "",
-  "x": 0,
-  "y": 3,
+  "coordinateType": "tiles",
+  "x": 9,
+  "y": 6,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+  "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "isPinned": true,
-  "persistent": true,
+  "isPinned": false,
+  "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "script": [],
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "0a260614-92e5-4ca9-b4a3-96d3b75137b1"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 255
+      },
+      "id": "757b49ec-6401-4999-adb2-d049d72b2419"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Robot Guard:\nIdentity Princess \nJem Wolfsbane ",
+          "Audience\nautomatically\ngranted"
+        ],
+        "avatarId": ""
+      },
+      "id": "945deb68-6652-47ba-afb9-ba06f8a91665"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 15
+      },
+      "id": "ca7a0788-2aaf-483d-970a-7b642a68de6c"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "010e9654-0f94-4828-98fc-4a5ba1abb057"
+    }
+  ],
   "startScript": [
     {
-      "command": "EVENT_ACTOR_SET_STATE",
+      "command": "EVENT_ACTOR_HIDE",
       "args": {
-        "actorId": "$self$",
-        "spriteStateId": "UI"
+        "actorId": "$self$"
       },
-      "id": "c628a761-aba4-4e52-be7a-fe4665dbc31f"
+      "id": "2f87aaf5-eb85-469d-97dc-68efa63c3c02"
     }
   ],
-  "updateScript": [
-    {
-      "command": "EVENT_IF",
-      "args": {
-        "variable": "17",
-        "operator": "==",
-        "comparator": "0",
-        "__collapseElse": false,
-        "condition": {
-          "type": "eq",
-          "valueA": {
-            "type": "variable",
-            "value": "17"
-          },
-          "valueB": {
-            "type": "number",
-            "value": 0
-          }
-        }
-      },
-      "children": {
-        "true": [
-          {
-            "command": "EVENT_ACTOR_SET_SPRITE",
-            "args": {
-              "actorId": "$self$",
-              "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77"
-            },
-            "id": "9a2a0c38-5718-4ae1-9588-29428190f997"
-          }
-        ],
-        "false": [
-          {
-            "command": "EVENT_IF",
-            "args": {
-              "variable": "17",
-              "operator": "==",
-              "comparator": 1,
-              "__collapseElse": false,
-              "__collapse": false,
-              "condition": {
-                "type": "eq",
-                "valueA": {
-                  "type": "variable",
-                  "value": "17"
-                },
-                "valueB": {
-                  "type": "number",
-                  "value": 1
-                }
-              }
-            },
-            "children": {
-              "true": [
-                {
-                  "command": "EVENT_ACTOR_SET_SPRITE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020"
-                  },
-                  "id": "82fecf51-8b22-4dab-a6ea-56c3201c380f"
-                },
-                {
-                  "command": "EVENT_ACTOR_SET_STATE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteStateId": "UI"
-                  },
-                  "id": "8d8c3e13-0a52-4ba0-af58-2995bb7801a5"
-                }
-              ],
-              "false": [
-                {
-                  "command": "EVENT_IF",
-                  "args": {
-                    "variable": "17",
-                    "operator": "==",
-                    "comparator": 2,
-                    "__collapseElse": false,
-                    "condition": {
-                      "type": "eq",
-                      "valueA": {
-                        "type": "variable",
-                        "value": "17"
-                      },
-                      "valueB": {
-                        "type": "number",
-                        "value": 2
-                      }
-                    }
-                  },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "a89863c8-1b3c-49ca-96d5-b97394907de6"
-                        },
-                        "id": "cb8e52ac-cf14-45de-bea6-b37acbb0ab0e"
-                      }
-                    ],
-                    "false": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "46d001e2-75f4-4bfc-b3a1-426edcc97aa6"
-                        },
-                        "id": "e0d4087d-7a6a-47bb-baa6-1af7647b6ca5"
-                      }
-                    ]
-                  },
-                  "id": "901e2632-2cf5-43ae-b2d5-f576fc0ed609"
-                }
-              ]
-            },
-            "id": "f81ea596-2b54-4aa6-aa8a-dbfee48c6426"
-          }
-        ]
-      },
-      "id": "7acaa1fb-6c86-47be-97c0-94b30231fb53"
-    }
-  ],
+  "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
   "hit3Script": []

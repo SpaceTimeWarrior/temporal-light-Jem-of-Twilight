@@ -1,10 +1,11 @@
 {
   "_resourceType": "actor",
   "id": "1429b519-1d32-47b0-82c2-5139adcfbcf1",
-  "_index": 5,
+  "_index": 3,
   "symbol": "actor_62",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 20,
   "y": 11,
   "frame": 0,
@@ -17,8 +18,18 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "dfed9fa4-cf43-4b8c-b006-16a7349b9882"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
@@ -40,12 +51,88 @@
       "id": "44ac70fa-3728-44a8-921d-068fa5e65685"
     },
     {
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_MENU",
+            "args": {
+              "variable": "L0",
+              "items": 2,
+              "option1": "start computer",
+              "option2": "no",
+              "option3": "",
+              "option4": "",
+              "option5": "",
+              "option6": "",
+              "option7": "",
+              "option8": "",
+              "cancelOnB": true,
+              "layout": "dialogue",
+              "cancelOnLastOption": true
+            },
+            "id": "539a98df-c067-4e96-817d-f5ece3d50138"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": true,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "8111587c-93d5-49e4-bf0e-10a1210dc0f0",
+                    "x": {
+                      "type": "number",
+                      "value": 8
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 7
+                    },
+                    "direction": "",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "87eecaf5-ff03-4aef-8010-c623564f1b11"
+                }
+              ],
+              "false": []
+            },
+            "id": "8b080efa-7f8b-497e-a8b8-823d3440f2a9"
+          }
+        ]
+      },
+      "id": "596786b9-f0ff-46cd-80a8-441542a4666b"
+    },
+    {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 15
       },
       "id": "d9bdf4ae-21a0-4bbb-8c2a-426b8352e902"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "9b80f7f1-8854-49c0-87b1-8eb4927d9098"
     }
   ],
   "startScript": [],

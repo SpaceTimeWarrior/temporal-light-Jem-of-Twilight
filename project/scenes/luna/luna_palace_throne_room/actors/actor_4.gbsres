@@ -1,33 +1,51 @@
 {
   "_resourceType": "actor",
-  "id": "7380fec5-8a03-44d0-9a7b-69fba8dbc070",
-  "_index": 3,
-  "symbol": "actor_536",
-  "prefabId": "",
+  "id": "cee001dc-c81b-4438-b670-5d3b97545926",
   "name": "",
-  "x": 24,
-  "y": 10,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
-  "paletteId": "",
+  "prefabId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
+  "paletteId": "",
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
+  "_index": 4,
+  "symbol": "actor_16",
+  "coordinateType": "tiles",
+  "x": 16,
+  "y": 10,
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "1fd253dc-e899-42f2-9427-b9c526430c31"
+    },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "my throne"
+          "flare's throne"
         ],
         "avatarId": ""
       },
-      "id": "5aa90cd4-cf80-4cad-98f3-f25e2b1798f4"
+      "id": "c67d5933-4fea-4e22-87ee-b562880b82b1"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "70cadc70-be67-459a-9da0-f2341ec47748"
     }
   ],
   "startScript": [],

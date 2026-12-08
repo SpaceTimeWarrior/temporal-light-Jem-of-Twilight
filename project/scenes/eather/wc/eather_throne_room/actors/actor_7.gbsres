@@ -1,44 +1,65 @@
 {
   "_resourceType": "actor",
-  "id": "6a2b5dc0-9160-4274-b5d2-6f4e5fb91c04",
-  "_index": 9,
-  "symbol": "actor_437",
+  "id": "a4f11c80-a9ae-44cd-9a54-39440152644c",
+  "_index": 8,
+  "symbol": "actor_439",
   "prefabId": "",
   "name": "",
-  "x": 14,
-  "y": 7,
+  "coordinateType": "tiles",
+  "x": 6,
+  "y": 17,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "c9a21619-c6e0-4e79-b5d8-44f21d986a2a",
+  "spriteSheetId": "9ced86d5-36df-40dd-a65b-998a829e8b32",
   "paletteId": "",
-  "direction": "down",
+  "direction": "up",
   "moveSpeed": 1,
-  "animSpeed": 255,
+  "animSpeed": 15,
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "dbd3bedd-1760-46c5-ae68-4256168a76d1"
+    },
+    {
       "command": "EVENT_PALETTE_SET_UI",
       "args": {
-        "palette": "default-sprite"
+        "palette": "4d367670-0b09-4db7-952f-9c740dae7427"
       },
-      "id": "99b62dd5-a77f-4646-bf46-b13d14103b9e"
+      "id": "9fd5bc5f-a69b-408e-bc32-0b3f399939c8"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Garnet: you \nheard what I\nsaid do your",
-          "task or\n(he takes a \nfinger across",
-          "his throat)\nsince you may of\nforgotten.",
-          "the task is to \nbeat the boss in\na simulator in ",
-          "your room"
+          "Flare: I will \nkeep them busy\nuntil you finish"
         ],
-        "avatarId": "6300e3a1-a026-49fa-9f9d-75c2e198bfb9"
+        "avatarId": "968ca5fb-698a-47d6-bef8-5aa576122405"
       },
-      "id": "0625633f-07db-4c27-9d0b-dc661df7dd95"
+      "id": "ba80c3b0-8e92-450c-b90a-0f39f06b7182"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": ""
+      },
+      "id": "c6a9b535-b911-4a6f-9356-2280acc4fa8e"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "53e85e38-4df6-4798-8d4e-eb5410d5d3ab"
     }
   ],
   "startScript": [
@@ -46,22 +67,36 @@
       "command": "EVENT_IF_FLAGS_COMPARE",
       "args": {
         "variable": "23",
-        "flag": 12,
+        "flag": 15,
         "__collapseElse": false
       },
       "children": {
         "true": [],
         "false": [
           {
-            "command": "EVENT_ACTOR_DEACTIVATE",
+            "command": "EVENT_IF_FLAGS_COMPARE",
             "args": {
-              "actorId": "$self$"
+              "variable": "23",
+              "flag": 12,
+              "__collapseElse": false
             },
-            "id": "1456c3d5-069c-41c1-b700-a1d9262e7ec7"
+            "children": {
+              "true": [],
+              "false": [
+                {
+                  "command": "EVENT_ACTOR_DEACTIVATE",
+                  "args": {
+                    "actorId": "$self$"
+                  },
+                  "id": "7d4e2ba5-a917-4244-8252-155c533f9856"
+                }
+              ]
+            },
+            "id": "fe3d9c0f-5525-4709-aa9f-9c5c06226c8e"
           }
         ]
       },
-      "id": "5e3dff21-1762-4093-a990-69f70f0be707"
+      "id": "57b41e1c-6ac5-4dfb-9fcb-2730e5a58418"
     }
   ],
   "updateScript": [],

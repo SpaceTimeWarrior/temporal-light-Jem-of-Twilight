@@ -1,0 +1,85 @@
+{
+  "_resourceType": "trigger",
+  "id": "88ba258b-6dd0-4bb9-8415-0905f583e784",
+  "name": "",
+  "prefabId": "",
+  "x": 33,
+  "y": 0,
+  "symbol": "trigger_522",
+  "prefabScriptOverrides": {},
+  "width": 1,
+  "height": 2,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": true,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 255
+            },
+            "id": "a9d6fdbe-0c7d-4133-95b0-0982a428114b"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Brier's sink.\n"
+              ],
+              "avatarId": ""
+            },
+            "id": "17599a91-677b-4bf5-b6a7-560e9f6490ae"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Jem: maybe I \nshould put food\ncoloring in",
+                "specifically a \ndark red."
+              ],
+              "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+            },
+            "id": "cdaa5db5-0ec9-42e7-b91a-46d2fc372d7a"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 15
+            },
+            "id": "9c497424-6419-4e7c-a9a7-e2d8bf56f196"
+          }
+        ]
+      },
+      "id": "6be503bf-cd81-4114-8098-8acb1c8bcc12"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ]
+      },
+      "id": "632b0c07-c5b8-4490-8b6e-12f97480299d"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
+      },
+      "id": "9120e802-00aa-48fc-a830-b3daa1e22604"
+    }
+  ],
+  "_index": 4
+}

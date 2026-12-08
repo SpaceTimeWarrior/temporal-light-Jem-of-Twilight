@@ -1,0 +1,131 @@
+{
+  "_resourceType": "trigger",
+  "id": "aafaa87e-3ade-4c35-9355-a0a0fc99c680",
+  "name": "",
+  "prefabId": "",
+  "x": 36,
+  "y": 55,
+  "symbol": "trigger_557",
+  "prefabScriptOverrides": {},
+  "width": 2,
+  "height": 1,
+  "script": [
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "2602c55f-a26f-4ed2-b9cf-97c0b3c3c2cc",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2",
+        "__comment": true
+      },
+      "id": "e48db46d-b3ca-41dc-b200-11cf528b03b7"
+    },
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 36
+        },
+        "y": {
+          "type": "number",
+          "value": 55
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "collideWith": []
+      },
+      "id": "2dc953d6-58d9-4c67-a34f-6e0b629dfda8"
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_DIRECTION",
+            "args": {
+              "actorId": "$self$",
+              "direction": {
+                "type": "direction",
+                "value": "up"
+              }
+            },
+            "id": "e9f160ea-cce1-4a34-9234-719824ae219e"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "$self$",
+              "speed": 255
+            },
+            "id": "332b5e09-a9d0-4c1d-bf3e-ae1fbd63d796"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Throne room <\nStorage shed >\nPalace walls ^or*",
+                "There is a newly \npainted segment\nJem's house ^"
+              ],
+              "avatarId": ""
+            },
+            "id": "dfde2f26-d3c0-48e0-a238-b6b9a8a65960"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "$self$",
+              "speed": 15
+            },
+            "id": "921c8259-c373-4117-a10a-baa3eaa0b105"
+          },
+          {
+            "command": "EVENT_WAIT",
+            "args": {
+              "time": {
+                "type": "number",
+                "value": 0.1
+              },
+              "frames": {
+                "type": "number",
+                "value": 30
+              }
+            },
+            "id": "e1846091-0c96-4dd7-bec3-d11e92c5976d"
+          },
+          {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 38
+              },
+              "y": {
+                "type": "number",
+                "value": 55
+              },
+              "moveType": "horizontal",
+              "useCollisions": false,
+              "collideWith": []
+            },
+            "id": "a33ede4b-dee5-4e0d-8212-d69c6fccccaf"
+          }
+        ]
+      },
+      "id": "5b4466b3-d3ea-4bc0-a78c-fbd7aba9a81f"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 9
+}

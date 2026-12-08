@@ -11,10 +11,28 @@
   "height": 36,
   "backgroundId": "27ae4120-8607-4898-99ce-1dde4c8027ee",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [],
   "autoFadeSpeed": 1,
   "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "true"
+        }
+      },
+      "id": "505ca6ba-8b6f-4917-a70a-c9017c482005"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "97e1aba5-f7ca-46e5-a635-c9edb4771646"
+    },
     {
       "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {

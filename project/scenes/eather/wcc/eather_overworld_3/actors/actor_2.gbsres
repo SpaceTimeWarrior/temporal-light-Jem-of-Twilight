@@ -5,6 +5,7 @@
   "symbol": "actor_468",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 26,
   "y": 13,
   "frame": 0,
@@ -17,8 +18,18 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "270f9176-e6d8-4cde-a38f-634d6bb28643"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
@@ -82,6 +93,13 @@
         "false": []
       },
       "id": "a11a6fb8-7c7f-4358-94d5-5aa13dd4031a"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "6238517f-dccb-4f8e-8a05-708b5690d9ab"
     }
   ],
   "startScript": [

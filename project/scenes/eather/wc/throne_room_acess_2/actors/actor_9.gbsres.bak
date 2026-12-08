@@ -1,11 +1,12 @@
 {
   "_resourceType": "actor",
-  "id": "b7887f58-b030-42f9-8395-3560a2f03274",
-  "_index": 10,
-  "symbol": "actor_100",
+  "id": "7ad0e785-bfa0-4e83-936c-ac81e119e073",
+  "_index": 9,
+  "symbol": "actor_99",
   "prefabId": "",
   "name": "",
-  "x": 14,
+  "coordinateType": "tiles",
+  "x": 9,
   "y": 6,
   "frame": 0,
   "animate": false,
@@ -17,26 +18,36 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "0a260614-92e5-4ca9-b4a3-96d3b75137b1"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "a59d78fd-e311-44fe-a451-e68664888dd2"
+      "id": "757b49ec-6401-4999-adb2-d049d72b2419"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
           "Robot Guard:\nIdentity Princess \nJem Wolfsbane ",
-          "Audiance\nautomatically\ngranted"
+          "Audience\nautomatically\ngranted"
         ],
         "avatarId": ""
       },
-      "id": "70845a0a-a3c0-4068-b699-0d7b481eec16"
+      "id": "945deb68-6652-47ba-afb9-ba06f8a91665"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -44,7 +55,14 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "92ba1271-aedc-4799-a2df-68a1064c191c"
+      "id": "ca7a0788-2aaf-483d-970a-7b642a68de6c"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "010e9654-0f94-4828-98fc-4a5ba1abb057"
     }
   ],
   "startScript": [
@@ -53,7 +71,7 @@
       "args": {
         "actorId": "$self$"
       },
-      "id": "91c3b667-d493-4ef0-958f-60ac80d256ba"
+      "id": "2f87aaf5-eb85-469d-97dc-68efa63c3c02"
     }
   ],
   "updateScript": [],

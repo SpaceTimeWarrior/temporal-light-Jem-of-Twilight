@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "b136a007-ee3e-4999-8098-2e04e4259acf",
   "_index": 71,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cc/lightbringer palace throne room access",
   "symbol": "scene_72",
   "x": 74,
@@ -11,6 +11,7 @@
   "height": 48,
   "backgroundId": "4949617e-a860-4641-bde5-25f031a61875",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "",
@@ -25,6 +26,16 @@
   "autoFadeSpeed": 1,
   "script": [
     {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "true"
+        }
+      },
+      "id": "17c25812-d30d-4d5b-8751-cb6ec3f26a97"
+    },
+    {
       "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
         "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
@@ -35,6 +46,17 @@
       "command": "EVENT_MUSIC_STOP",
       "args": {},
       "id": "a10020c9-d162-466c-9ebd-c1b840bc4b5a"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "49",
+        "value": {
+          "type": "number",
+          "value": 202
+        }
+      },
+      "id": "e09f2d1c-5d6e-497d-9630-6b7462273bd7"
     }
   ],
   "playerHit1Script": [],

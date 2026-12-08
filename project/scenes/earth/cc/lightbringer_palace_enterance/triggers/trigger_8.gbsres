@@ -1,0 +1,72 @@
+{
+  "_resourceType": "trigger",
+  "id": "fa2d055b-9679-4fc2-8efc-532ca3912d9e",
+  "name": "",
+  "prefabId": "",
+  "x": 2,
+  "y": 16,
+  "symbol": "trigger_531",
+  "prefabScriptOverrides": {},
+  "width": 8,
+  "height": 7,
+  "script": [
+    {
+      "command": "EVENT_IF_FLAGS_COMPARE",
+      "args": {
+        "variable": "51",
+        "flag": 0,
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [],
+        "false": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "variable": "44",
+              "operator": ">",
+              "comparator": "0",
+              "__collapseElse": false,
+              "condition": {
+                "type": "gt",
+                "valueA": {
+                  "type": "variable",
+                  "value": "44"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              }
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 12
+                    },
+                    "y": {
+                      "type": "property",
+                      "target": "player",
+                      "property": "ypos"
+                    }
+                  },
+                  "id": "31129682-8099-498e-9ffb-8337ab369688"
+                }
+              ],
+              "false": []
+            },
+            "id": "9a8e9eb7-0e1a-43bd-ab2b-81fbd7aac4c8"
+          }
+        ]
+      },
+      "id": "1e249e6d-ca70-4424-8319-5af5c3ba0d33"
+    }
+  ],
+  "leaveScript": [],
+  "_index": 7
+}

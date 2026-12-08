@@ -35,27 +35,42 @@
       "children": {
         "true": [
           {
-            "command": "EVENT_OVERLAY_SHOW",
-            "args": {
-              "color": "black",
-              "x": 0,
-              "y": 0,
-              "__collapse": false
-            },
-            "id": "fbf41434-85bd-43df-a09e-91a46b3cd7cb"
-          },
-          {
-            "command": "EVENT_WAIT",
-            "args": {
-              "time": 5,
-              "frames": 30
-            },
-            "id": "90b935db-1e44-47df-82e4-d3ce8bac2fc8"
-          },
-          {
-            "command": "EVENT_OVERLAY_HIDE",
+            "command": "EVENT_GROUP",
             "args": {},
-            "id": "321e1565-db98-422c-81a6-6f9208b1c25f"
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_OVERLAY_SHOW",
+                  "args": {
+                    "color": "black",
+                    "x": 0,
+                    "y": 0,
+                    "__collapse": false
+                  },
+                  "id": "fbf41434-85bd-43df-a09e-91a46b3cd7cb"
+                },
+                {
+                  "command": "EVENT_WAIT",
+                  "args": {
+                    "time": {
+                      "type": "number",
+                      "value": 5
+                    },
+                    "frames": {
+                      "type": "number",
+                      "value": 30
+                    }
+                  },
+                  "id": "90b935db-1e44-47df-82e4-d3ce8bac2fc8"
+                },
+                {
+                  "command": "EVENT_OVERLAY_HIDE",
+                  "args": {},
+                  "id": "321e1565-db98-422c-81a6-6f9208b1c25f"
+                }
+              ]
+            },
+            "id": "5b6b17b9-fceb-4f45-8c87-af79fc4c3a4d"
           }
         ],
         "false": [
@@ -71,8 +86,14 @@
           {
             "command": "EVENT_WAIT",
             "args": {
-              "time": 5,
-              "frames": 30
+              "time": {
+                "type": "number",
+                "value": 5
+              },
+              "frames": {
+                "type": "number",
+                "value": 30
+              }
             },
             "id": "585b7522-36bc-4ff1-84ed-efe2676c6124"
           },

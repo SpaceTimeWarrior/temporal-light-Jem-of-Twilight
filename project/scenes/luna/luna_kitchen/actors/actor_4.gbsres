@@ -1,15 +1,16 @@
 {
   "_resourceType": "actor",
-  "id": "5601136b-03b8-4b88-9854-326d5505af8d",
-  "_index": 5,
-  "symbol": "actor_452",
+  "id": "e52f134b-4b11-43c8-b3a3-f6d610b446a2",
+  "_index": 4,
+  "symbol": "actor_457",
   "prefabId": "",
   "name": "",
-  "x": 16,
+  "coordinateType": "tiles",
+  "x": 9,
   "y": 5,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
+  "spriteSheetId": "aac0f085-d37b-4dc4-9403-363a5acbb7fa",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
@@ -17,19 +18,34 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "477b5519-d03b-46bc-b430-b3563840ad43"
+    },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Jem:A stovetop\nand oven combo\nweird the upper",
-          "limit on the oven\nis 10000°F..this\ncould be useful",
-          "in not just \ncooking."
+          "Jem:An \nindustrial\nrefrigerator"
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "d4615373-7249-4c86-9b40-adc88cf7553f"
+      "id": "4609a5ba-0bb7-48a5-94c7-2d16e62f5e5a"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "5628025c-862e-4655-a86f-9db129f253e7"
     }
   ],
   "startScript": [],

@@ -1,165 +1,72 @@
 {
   "_resourceType": "actor",
-  "id": "2c45b088-f7ed-4f41-9f46-79ac46360f4b",
+  "id": "ef32da8b-5aff-4038-9588-ad645bb5ccf1",
   "_index": 1,
-  "symbol": "actor_16",
-  "prefabId": "288db8e3-3f70-44d7-b719-59b74d347497",
+  "symbol": "actor_189",
+  "prefabId": "",
   "name": "",
-  "x": 0,
-  "y": 3,
+  "coordinateType": "tiles",
+  "x": 36,
+  "y": 21,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+  "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "isPinned": true,
-  "persistent": true,
+  "isPinned": false,
+  "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "script": [],
-  "startScript": [
+  "script": [
     {
-      "command": "EVENT_ACTOR_SET_STATE",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "$self$",
-        "spriteStateId": "UI"
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
       },
-      "id": "89ab0d63-fcda-4e87-9923-21de7fe2deb0"
+      "id": "1777e1a1-4295-4165-8e5d-a460d3823b0c"
     },
     {
-      "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
-        "actorId": "$self$"
+        "actorId": "player",
+        "speed": 255
       },
-      "id": "ef77180f-708a-4fee-9c20-3bb76bb91229"
-    }
-  ],
-  "updateScript": [
+      "id": "71a06a95-2261-471a-88f3-fa9af4984c8a"
+    },
     {
-      "command": "EVENT_IF",
+      "command": "EVENT_TEXT",
       "args": {
-        "variable": "17",
-        "operator": "==",
-        "comparator": "0",
-        "__collapseElse": false,
-        "condition": {
-          "type": "eq",
-          "valueA": {
-            "type": "variable",
-            "value": "17"
-          },
-          "valueB": {
-            "type": "number",
-            "value": 0
-          }
-        }
-      },
-      "children": {
-        "true": [
-          {
-            "command": "EVENT_ACTOR_SET_SPRITE",
-            "args": {
-              "actorId": "$self$",
-              "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77"
-            },
-            "id": "c6a60077-e851-417b-a8e7-90ffd1889c03"
-          }
+        "text": [
+          "Throne room <\nStorage shed >\nPalace walls ^or*",
+          "There is a newly \npainted segment\nJem's house ^"
         ],
-        "false": [
-          {
-            "command": "EVENT_IF",
-            "args": {
-              "variable": "17",
-              "operator": "==",
-              "comparator": 1,
-              "__collapseElse": false,
-              "__collapse": false,
-              "condition": {
-                "type": "eq",
-                "valueA": {
-                  "type": "variable",
-                  "value": "17"
-                },
-                "valueB": {
-                  "type": "number",
-                  "value": 1
-                }
-              }
-            },
-            "children": {
-              "true": [
-                {
-                  "command": "EVENT_ACTOR_SET_SPRITE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020"
-                  },
-                  "id": "7473b11e-00f0-4037-b92a-9b1329ed4d08"
-                },
-                {
-                  "command": "EVENT_ACTOR_SET_STATE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteStateId": "UI"
-                  },
-                  "id": "c6911253-8793-431f-b519-320c5c20ee9d"
-                }
-              ],
-              "false": [
-                {
-                  "command": "EVENT_IF",
-                  "args": {
-                    "variable": "17",
-                    "operator": "==",
-                    "comparator": 2,
-                    "__collapseElse": false,
-                    "condition": {
-                      "type": "eq",
-                      "valueA": {
-                        "type": "variable",
-                        "value": "17"
-                      },
-                      "valueB": {
-                        "type": "number",
-                        "value": 2
-                      }
-                    }
-                  },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "a89863c8-1b3c-49ca-96d5-b97394907de6"
-                        },
-                        "id": "8d2b4bef-36f8-4f40-ad5d-a76c0bccd102"
-                      }
-                    ],
-                    "false": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "46d001e2-75f4-4bfc-b3a1-426edcc97aa6"
-                        },
-                        "id": "23ef9953-9af4-453d-b938-c8e439e54498"
-                      }
-                    ]
-                  },
-                  "id": "81df5cb2-8751-4e97-a2a8-bb8f7512c33d"
-                }
-              ]
-            },
-            "id": "cd7204fc-88e9-4944-8be7-2181512be0d5"
-          }
-        ]
+        "avatarId": ""
       },
-      "id": "1ae7c50e-33b5-4062-9603-065e63cc223f"
+      "id": "c6672594-1de9-42e2-8126-1aea0f0baf8a"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 15
+      },
+      "id": "2560c4f1-7e53-4608-8847-d9643fd5ef42"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "65dbb1eb-fe9d-4d56-97fc-37136c1acecc"
     }
   ],
+  "startScript": [],
+  "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
   "hit3Script": []

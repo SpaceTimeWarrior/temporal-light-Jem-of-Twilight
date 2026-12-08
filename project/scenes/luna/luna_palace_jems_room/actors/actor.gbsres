@@ -1,10 +1,11 @@
 {
   "_resourceType": "actor",
   "id": "c24025ab-ec14-4086-b4f8-6d458cab0beb",
-  "_index": 4,
+  "_index": 1,
   "symbol": "actor_556",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 13,
   "y": 8,
   "frame": 0,
@@ -17,8 +18,16 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "8356691d-3db8-4b81-ac42-de3f07066d91"
+    },
     {
       "command": "EVENT_TEXT",
       "args": {
@@ -29,6 +38,13 @@
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
       "id": "84d409d0-c6a2-464d-9494-096528d8b2cd"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "ece53acf-7700-404f-89ee-8cd98b4f3fdc"
     }
   ],
   "startScript": [],

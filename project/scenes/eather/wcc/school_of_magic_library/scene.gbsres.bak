@@ -35,11 +35,38 @@
       "id": "f5d6cc1f-17b6-4736-b28c-83676de75e99"
     },
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "5e98accb-e7f7-4a7f-9d5a-4f74bf73ffa7"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "a4004489-3c6b-42bd-9224-18bcc2b14c04"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 3
+              }
+            },
+            "id": "93764173-895c-4898-bb18-bcf8cefeaa77"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "0b608ee7-88cb-4887-9b86-3abd106d52c6"
+          }
+        ]
+      },
+      "id": "e0d71cfd-2771-44e1-aab7-ea855ed4ca5f"
     },
     {
       "command": "EVENT_CALL_CUSTOM_EVENT",

@@ -1,35 +1,72 @@
 {
   "_resourceType": "actor",
-  "id": "5a6b3b9e-8db9-49cc-858f-8a558d4cb6b9",
+  "id": "76e83a9a-2f07-4e37-98a7-484c58b65423",
   "_index": 7,
-  "symbol": "actor_187",
+  "symbol": "actor_30",
   "prefabId": "",
   "name": "",
-  "x": 21,
-  "y": 8,
+  "coordinateType": "tiles",
+  "x": 34,
+  "y": 5,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "17e38083-996a-4816-8ad1-740c5665179c",
+  "spriteSheetId": "5e62e215-4c65-4a55-aab6-cedab8fc520a",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
   "isPinned": false,
   "persistent": false,
-  "collisionGroup": "1",
+  "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "script": [],
-  "startScript": [],
-  "updateScript": [],
-  "hit1Script": [
+  "script": [
     {
-      "command": "EVENT_ACTOR_DEACTIVATE",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "$self$"
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
       },
-      "id": "c397b154-c6d1-489d-974b-6d1f1a1c7059"
+      "id": "af651be9-d6c4-4f10-9705-63f01288899f"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 255
+      },
+      "id": "fde4af85-62d0-43ca-a340-7db5566f1187"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Jem:Its a toilet\ndon't feel like\nusing it"
+        ],
+        "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+      },
+      "id": "3ffe1ad7-1b96-4340-b292-61dd6dfa9060"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 15
+      },
+      "id": "f9af45cd-3b7e-4967-93df-f44972d19403"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "85093650-4c39-46b0-a11b-85aa3db07c47"
     }
   ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
   "hit2Script": [],
   "hit3Script": []
 }

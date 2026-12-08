@@ -5,6 +5,7 @@
   "symbol": "actor_222",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 59,
   "y": 105,
   "frame": 0,
@@ -17,6 +18,9 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
@@ -49,7 +53,7 @@
       "command": "EVENT_IF_FLAGS_COMPARE",
       "args": {
         "variable": "63",
-        "flag": 0,
+        "flag": 1,
         "__collapseElse": true
       },
       "children": {

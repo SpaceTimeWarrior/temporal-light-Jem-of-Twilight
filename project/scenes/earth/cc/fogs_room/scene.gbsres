@@ -2,12 +2,16 @@
   "_resourceType": "scene",
   "id": "dfedb539-c1ba-47b8-9783-07bdee86e862",
   "_index": 190,
+  "type": "TOPDOWN",
   "name": "earth/cc/fog's room",
-  "backgroundId": "5144aee4-496f-4cc6-827f-3a9baa7e021f",
-  "tilesetId": "",
+  "symbol": "scene_191",
+  "x": 2616,
+  "y": 7504,
   "width": 20,
   "height": 20,
-  "type": "TOPDOWN",
+  "backgroundId": "5144aee4-496f-4cc6-827f-3a9baa7e021f",
+  "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "86ee138b-e240-42c9-a7c2-1b4be94dfbe5",
     "default-bg-4",
@@ -15,13 +19,28 @@
     "default-bg-5"
   ],
   "spritePaletteIds": [],
-  "collisions": "0f7a+004+0f6+006+0f4+004+0f3+002+0f!005+0f5+00f+0f5+00f+0f7+00d+0f5+00!0f!00d+0f5+00!0f!00e+0f6+00e+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0fe+006+0fe+006+0f2+",
   "autoFadeSpeed": 1,
-  "symbol": "scene_191",
-  "x": 2616,
-  "y": 7504,
-  "script": [],
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "true"
+        }
+      },
+      "id": "5aaedda4-22b1-4b79-ade7-a2a29295350a"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "dbf789ac-f425-41eb-b332-cf5bf54bebba"
+    }
+  ],
   "playerHit1Script": [],
   "playerHit2Script": [],
-  "playerHit3Script": []
+  "playerHit3Script": [],
+  "collisions": "0f7a+004+0f6+006+0f4+004+0f3+002+0f!005+0f5+00f+0f5+00f+0f7+00d+0f5+00!0f!00d+0f5+00!0f!00e+0f6+00e+0f4+0010+0f4+0010+0f4+0010+0f4+0010+0fe+006+0fe+006+0f2+"
 }

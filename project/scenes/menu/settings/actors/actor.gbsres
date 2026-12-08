@@ -5,6 +5,7 @@
   "symbol": "actor_171",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 17,
   "y": 5,
   "frame": 0,
@@ -17,6 +18,7 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
   "script": [
     {
@@ -91,8 +93,14 @@
           {
             "command": "EVENT_WAIT",
             "args": {
-              "time": 0.1,
-              "frames": 30
+              "time": {
+                "type": "number",
+                "value": 0.1
+              },
+              "frames": {
+                "type": "number",
+                "value": 30
+              }
             },
             "id": "36b02a49-53e0-4139-b92c-9f8269c874a4"
           },
@@ -120,8 +128,8 @@
                 {
                   "command": "EVENT_TEXT_SET_ANIMATION_SPEED",
                   "args": {
-                    "speedIn": 5,
-                    "speedOut": 5,
+                    "speedIn": 4,
+                    "speedOut": 4,
                     "speed": 5,
                     "allowFastForward": true
                   },
@@ -135,37 +143,85 @@
                     "variable": "20",
                     "choices": 3,
                     "__collapseCase0": false,
-                    "value0": 1,
+                    "value0": {
+                      "type": "number",
+                      "value": 1
+                    },
                     "__collapseCase1": false,
-                    "value1": 2,
+                    "value1": {
+                      "type": "number",
+                      "value": 2
+                    },
                     "__collapseCase2": false,
-                    "value2": 3,
+                    "value2": {
+                      "type": "number",
+                      "value": 3
+                    },
                     "__collapseCase3": false,
-                    "value3": 4,
+                    "value3": {
+                      "type": "number",
+                      "value": 4
+                    },
                     "__collapseCase4": false,
-                    "value4": 5,
+                    "value4": {
+                      "type": "number",
+                      "value": 5
+                    },
                     "__collapseCase5": false,
-                    "value5": 6,
+                    "value5": {
+                      "type": "number",
+                      "value": 6
+                    },
                     "__collapseCase6": false,
-                    "value6": 7,
+                    "value6": {
+                      "type": "number",
+                      "value": 7
+                    },
                     "__collapseCase7": false,
-                    "value7": 8,
+                    "value7": {
+                      "type": "number",
+                      "value": 8
+                    },
                     "__collapseCase8": false,
-                    "value8": 9,
+                    "value8": {
+                      "type": "number",
+                      "value": 9
+                    },
                     "__collapseCase9": false,
-                    "value9": 10,
+                    "value9": {
+                      "type": "number",
+                      "value": 10
+                    },
                     "__collapseCase10": false,
-                    "value10": 11,
+                    "value10": {
+                      "type": "number",
+                      "value": 11
+                    },
                     "__collapseCase11": false,
-                    "value11": 12,
+                    "value11": {
+                      "type": "number",
+                      "value": 12
+                    },
                     "__collapseCase12": false,
-                    "value12": 13,
+                    "value12": {
+                      "type": "number",
+                      "value": 13
+                    },
                     "__collapseCase13": false,
-                    "value13": 14,
+                    "value13": {
+                      "type": "number",
+                      "value": 14
+                    },
                     "__collapseCase14": false,
-                    "value14": 15,
+                    "value14": {
+                      "type": "number",
+                      "value": 15
+                    },
                     "__collapseCase15": false,
-                    "value15": 16,
+                    "value15": {
+                      "type": "number",
+                      "value": 16
+                    },
                     "__collapseElse": false
                   },
                   "children": {
@@ -173,8 +229,8 @@
                       {
                         "command": "EVENT_TEXT_SET_ANIMATION_SPEED",
                         "args": {
-                          "speedIn": 0,
-                          "speedOut": 0,
+                          "speedIn": -3,
+                          "speedOut": -3,
                           "speed": 0,
                           "allowFastForward": true
                         },
@@ -185,8 +241,8 @@
                       {
                         "command": "EVENT_TEXT_SET_ANIMATION_SPEED",
                         "args": {
-                          "speedIn": 1,
-                          "speedOut": 1,
+                          "speedIn": 0,
+                          "speedOut": 0,
                           "speed": 1,
                           "allowFastForward": true
                         },
@@ -197,8 +253,8 @@
                       {
                         "command": "EVENT_TEXT_SET_ANIMATION_SPEED",
                         "args": {
-                          "speedIn": 3,
-                          "speedOut": 3,
+                          "speedIn": 2,
+                          "speedOut": 2,
                           "speed": 3,
                           "allowFastForward": true
                         },

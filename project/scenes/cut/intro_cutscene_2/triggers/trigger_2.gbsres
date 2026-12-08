@@ -24,9 +24,88 @@
           "value": 95
         },
         "moveType": "horizontal",
-        "useCollisions": false
+        "useCollisions": false,
+        "collideWith": [],
+        "__comment": true
       },
       "id": "c88b711e-fe7f-454d-b1fd-0deedda44494"
+    },
+    {
+      "command": "EVENT_SET_TIMER_SCRIPT",
+      "args": {
+        "timer": 1,
+        "duration": 0.5,
+        "frames": 0.5,
+        "__scriptTabs": "end",
+        "units": "frames",
+        "__comment": true
+      },
+      "children": {
+        "script": [
+          {
+            "command": "EVENT_SET_TIMER_SCRIPT",
+            "args": {
+              "timer": 1,
+              "duration": 10,
+              "frames": 30,
+              "__scriptTabs": "end"
+            },
+            "children": {
+              "script": [
+                {
+                  "command": "EVENT_ACTOR_MOVE_TO",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 49
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 95
+                    },
+                    "moveType": "horizontal",
+                    "useCollisions": false,
+                    "collideWith": [],
+                    "__comment": false
+                  },
+                  "id": "2d410084-ddfb-4998-983a-fd1424643725"
+                }
+              ]
+            },
+            "id": "87f72f21-6199-42d4-a13d-4ed20574750a"
+          }
+        ]
+      },
+      "id": "8fd65099-950b-42c6-93dc-bfc2fc3ceb97"
+    },
+    {
+      "command": "EVENT_INC_VALUE",
+      "args": {
+        "variable": "L0"
+      },
+      "id": "56fc0e4c-8c7a-45fb-ab4b-1d9408f13ec6"
+    },
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "__section": "movement",
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 18
+        },
+        "y": {
+          "type": "number",
+          "value": 95
+        },
+        "collideWith": [
+          "walls"
+        ],
+        "lockDirection": [],
+        "moveType": "horizontal"
+      },
+      "id": "f2fd6adc-23e4-4346-88ed-08804aef3fd6"
     }
   ],
   "leaveScript": []

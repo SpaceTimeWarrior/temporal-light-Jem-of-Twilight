@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "f7ff2514-a2f7-47e5-ba44-b399fe08210a",
   "_index": 146,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cc/Lightbringer palace airlock",
   "symbol": "scene_150",
   "x": 336,
@@ -11,6 +11,7 @@
   "height": 60,
   "backgroundId": "b4850e5f-371c-49d4-a1b5-ff46cec15ce7",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [],
   "autoFadeSpeed": 1,
@@ -32,6 +33,23 @@
         }
       },
       "id": "93e7af70-d9c2-4f74-8445-ba5a3581e3d5"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "true"
+        }
+      },
+      "id": "381a4188-6a0a-423a-8e28-33b56b083c72"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "fa340002-d6db-4685-b7e1-4cb6ee386b66"
     }
   ],
   "playerHit1Script": [],

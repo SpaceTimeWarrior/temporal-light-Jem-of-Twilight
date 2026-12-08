@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "29e30079-52d4-4202-bcec-32acefa72507",
   "_index": 6,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "eather/wc/eather courtyard 1",
   "symbol": "scene_8",
   "x": 518.0840336134453,
@@ -11,6 +11,7 @@
   "height": 39,
   "backgroundId": "42c49ccf-4d3d-4f9a-bc43-2f351339e8bb",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [
     "",
     "default-bg-6",
@@ -29,6 +30,26 @@
   ],
   "autoFadeSpeed": 1,
   "script": [
+    {
+      "command": "EVENT_OVERLAY_SET_SCANLINE_CUTOFF",
+      "args": {
+        "y": {
+          "type": "number",
+          "value": 16
+        },
+        "units": "pixels"
+      },
+      "id": "4987a200-dd6e-4472-a522-bc36146dc12e"
+    },
+    {
+      "command": "EVENT_OVERLAY_SHOW",
+      "args": {
+        "color": "white",
+        "x": 0,
+        "y": 0
+      },
+      "id": "e1bfa33f-a728-4633-b528-b67c669b4f7f"
+    },
     {
       "command": "EVENT_SET_VALUE",
       "args": {
@@ -150,12 +171,38 @@
       "id": "11fe833a-915e-4705-a466-44b7b35ac278"
     },
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "3d4a4064-afce-4a9b-9b60-62b6a8f3636f",
-        "__collapse": false
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "d4e4adb8-9658-44b5-a5fe-17960aa425a6"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 14
+              }
+            },
+            "id": "e96145fe-8171-4923-9dbe-b022476c2ebb"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "e82ac65a-f0ad-4cac-bfef-68c28d03973c"
+          }
+        ]
+      },
+      "id": "087e839e-e765-4a20-874c-ff59ed612e5b"
     }
   ],
   "playerHit1Script": [],

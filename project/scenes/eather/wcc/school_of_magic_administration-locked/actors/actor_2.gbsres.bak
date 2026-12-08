@@ -1,158 +1,69 @@
 {
   "_resourceType": "actor",
-  "id": "a92e437c-10dd-4e3f-8a58-d15f9be1c2de",
-  "_index": 3,
-  "symbol": "actor_240",
+  "id": "be2859c8-efb0-47aa-b46d-72e153d7f1f9",
+  "_index": 2,
+  "symbol": "actor_231",
   "prefabId": "",
   "name": "",
-  "x": 0,
-  "y": 3,
+  "coordinateType": "tiles",
+  "x": 4,
+  "y": 4,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+  "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "isPinned": true,
-  "persistent": true,
+  "isPinned": false,
+  "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
-  "script": [],
-  "startScript": [
+  "script": [
     {
-      "command": "EVENT_ACTOR_SET_STATE",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "$self$",
-        "spriteStateId": "UI"
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
       },
-      "id": "8912b2a9-ce9e-4c49-8bf7-9b9800ae33b1"
-    }
-  ],
-  "updateScript": [
+      "id": "e2556ca9-75a0-484b-b76b-5889f360abac"
+    },
     {
-      "command": "EVENT_IF",
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
-        "variable": "17",
-        "operator": "==",
-        "comparator": "0",
-        "__collapseElse": false,
-        "condition": {
-          "type": "eq",
-          "valueA": {
-            "type": "variable",
-            "value": "17"
-          },
-          "valueB": {
-            "type": "number",
-            "value": 0
-          }
-        }
+        "actorId": "player",
+        "speed": 255
       },
-      "children": {
-        "true": [
-          {
-            "command": "EVENT_ACTOR_SET_SPRITE",
-            "args": {
-              "actorId": "$self$",
-              "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77"
-            },
-            "id": "d02c2a1f-cd4f-4e4c-8a27-2d7353182b95"
-          }
+      "id": "8bd96088-6409-43ca-a2d8-5d2d4a8c2e5e"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "step on the\npedestal in the \ncenter to unlock"
         ],
-        "false": [
-          {
-            "command": "EVENT_IF",
-            "args": {
-              "variable": "17",
-              "operator": "==",
-              "comparator": 1,
-              "__collapseElse": false,
-              "__collapse": false,
-              "condition": {
-                "type": "eq",
-                "valueA": {
-                  "type": "variable",
-                  "value": "17"
-                },
-                "valueB": {
-                  "type": "number",
-                  "value": 1
-                }
-              }
-            },
-            "children": {
-              "true": [
-                {
-                  "command": "EVENT_ACTOR_SET_SPRITE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020"
-                  },
-                  "id": "751ada8f-089d-4bf6-b344-2760db3595a2"
-                },
-                {
-                  "command": "EVENT_ACTOR_SET_STATE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteStateId": "UI"
-                  },
-                  "id": "368e5d2e-2578-4a8b-b9c6-f5f0a6609dd5"
-                }
-              ],
-              "false": [
-                {
-                  "command": "EVENT_IF",
-                  "args": {
-                    "variable": "17",
-                    "operator": "==",
-                    "comparator": 2,
-                    "__collapseElse": false,
-                    "condition": {
-                      "type": "eq",
-                      "valueA": {
-                        "type": "variable",
-                        "value": "17"
-                      },
-                      "valueB": {
-                        "type": "number",
-                        "value": 2
-                      }
-                    }
-                  },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "a89863c8-1b3c-49ca-96d5-b97394907de6"
-                        },
-                        "id": "859177c6-0f0c-4135-9030-c53ffc7a46cb"
-                      }
-                    ],
-                    "false": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "46d001e2-75f4-4bfc-b3a1-426edcc97aa6"
-                        },
-                        "id": "5d3050a2-eae8-46b8-820b-c75632d9b105"
-                      }
-                    ]
-                  },
-                  "id": "1ae95fc2-fe23-4fe8-931c-6c5a77a635eb"
-                }
-              ]
-            },
-            "id": "1eb057cb-12c4-48f3-b6ed-4ed915415dc9"
-          }
-        ]
+        "avatarId": ""
       },
-      "id": "da31cf6c-faa7-40b1-8da1-86d6dfc2f907"
+      "id": "8a080c03-3060-4413-a678-fe33c9c65c08"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 15
+      },
+      "id": "e0f32079-96f6-4be1-a14d-8dc603a5d021"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "df00931f-1e5c-4bd9-a831-67ea7f3ea5b0"
     }
   ],
+  "startScript": [],
+  "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
   "hit3Script": []

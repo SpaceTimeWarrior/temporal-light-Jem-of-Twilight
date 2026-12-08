@@ -5,6 +5,7 @@
   "symbol": "actor_460",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 42,
   "y": 41,
   "frame": 0,
@@ -17,8 +18,16 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "635e2b47-658e-41dc-bbb7-182623a8b9b8"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
@@ -31,8 +40,7 @@
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Take this peace\noffering and leave\nyou crazy wolf",
-          "robot."
+          "Take this peace\noffering and leave\nyou crazy wolf\nrobot."
         ],
         "avatarId": ""
       },
@@ -103,6 +111,13 @@
         "false": []
       },
       "id": "d1bb9098-1e77-479d-bbcd-4d9991a20158"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "3a05f1a5-91a6-4f33-af7c-250cb51971fb"
     }
   ],
   "startScript": [

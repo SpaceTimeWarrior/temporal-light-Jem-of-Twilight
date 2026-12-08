@@ -1,0 +1,119 @@
+{
+  "_resourceType": "trigger",
+  "id": "73718126-e1fe-4d2d-896c-d553f8f30be3",
+  "name": "",
+  "prefabId": "",
+  "x": 33,
+  "y": 22,
+  "symbol": "trigger_530",
+  "prefabScriptOverrides": {},
+  "width": 4,
+  "height": 3,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+            },
+            "id": "e0001b49-5d43-4f1b-a401-801057c0fedb"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 255
+            },
+            "id": "b3e83191-bddb-42b7-9f19-9976c5f0259e"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "variable": "14",
+              "operator": "==",
+              "comparator": "0",
+              "__collapseElse": false,
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "14"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Jem: my home...\nthe floor still\nneeds work."
+                    ],
+                    "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+                  },
+                  "id": "ee0207be-2d25-4864-82bb-5f9d516ee699"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Jem: my home ...\nnot the best but\nwill work."
+                    ],
+                    "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+                  },
+                  "id": "a3e310a1-e441-45f1-9f83-70060e23d8b6"
+                }
+              ]
+            },
+            "id": "4792c10f-7985-4304-8172-cec867e24767"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 15
+            },
+            "id": "4b3fa65b-db24-4369-a4aa-4ba359713d44"
+          }
+        ]
+      },
+      "id": "a917be8d-f201-4366-9c10-e3a6e70b2da7"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ]
+      },
+      "id": "0ff9ff33-8721-4038-adec-59793a2bb051"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
+      },
+      "id": "14f7e2f0-187b-4d9e-be9d-de79d4f62935"
+    }
+  ],
+  "_index": 3
+}

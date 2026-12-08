@@ -1,25 +1,81 @@
 {
   "_resourceType": "actor",
-  "id": "56e3c3cb-78ef-464b-9208-4e2afe921c18",
-  "_index": 0,
-  "symbol": "actor_417",
-  "prefabId": "",
+  "id": "d2a1c951-d007-4d91-98a0-2c007506d386",
   "name": "HP SYM",
-  "x": 0,
-  "y": 1,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "d93a9223-6cd6-43c7-b040-0dd88951ddb8",
-  "paletteId": "",
+  "spriteSheetId": "057b022a-206f-498e-8f88-3e08817fabc8",
+  "prefabId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
+  "paletteId": "",
   "isPinned": true,
   "persistent": true,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
+  "_index": 4,
+  "symbol": "actor_20",
+  "coordinateType": "tiles",
+  "x": 0,
+  "y": 1,
   "script": [],
-  "startScript": [],
+  "startScript": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "67",
+        "value": {
+          "type": "number",
+          "value": -42
+        }
+      },
+      "id": "f2a91949-e0d4-4ffa-94fd-5c88d4876fd4",
+      "children": {}
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "76",
+        "value": {
+          "type": "number",
+          "value": -42
+        }
+      },
+      "id": "fb2d18f5-c2b3-4d2c-873f-afa075003480"
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "75",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "1db1d5d2-711d-48a3-87a1-9c0e4f2db8f2"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "40",
+              "value": {
+                "type": "false"
+              }
+            },
+            "id": "822b51b3-4a5b-4ece-8d37-ed7700ec1a6f"
+          }
+        ]
+      },
+      "id": "27832417-0cf6-498c-bcde-0167b4e9d2a6"
+    }
+  ],
   "updateScript": [
     {
       "command": "EVENT_IF",
@@ -38,7 +94,8 @@
             "type": "number",
             "value": 1
           }
-        }
+        },
+        "__collapse": true
       },
       "children": {
         "true": [
@@ -51,12 +108,13 @@
                 "value": 99
               }
             },
-            "id": "95950086-465a-4bae-abc0-4647505252d5"
+            "id": "71edc6ea-5f67-4182-8d34-e6a4c6b21bc9",
+            "children": {}
           }
         ],
         "false": []
       },
-      "id": "6be01441-1778-42ff-9cdc-cb0ee6414ea5"
+      "id": "9d7a5e9e-c611-40ae-8fa9-5391598e9184"
     },
     {
       "command": "EVENT_IF",
@@ -64,7 +122,7 @@
         "variable": "6",
         "operator": "<=",
         "comparator": "0",
-        "__collapseElse": true,
+        "__collapseElse": false,
         "condition": {
           "type": "lte",
           "valueA": {
@@ -75,7 +133,8 @@
             "type": "number",
             "value": 0
           }
-        }
+        },
+        "__collapse": true
       },
       "children": {
         "true": [
@@ -83,7 +142,7 @@
             "command": "EVENT_IF",
             "args": {
               "variable": "7",
-              "__collapseElse": true,
+              "__collapseElse": false,
               "__collapse": false,
               "condition": {
                 "type": "eq",
@@ -99,6 +158,15 @@
             "children": {
               "true": [
                 {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "__collapse": true,
+                    "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+                  },
+                  "id": "b434cfb2-7071-4b87-bb2a-217a2b86d17d",
+                  "children": {}
+                },
+                {
                   "command": "EVENT_SWITCH_SCENE",
                   "args": {
                     "sceneId": "8111587c-93d5-49e4-bf0e-10a1210dc0f0",
@@ -111,19 +179,872 @@
                       "value": 0
                     },
                     "direction": "",
-                    "fadeSpeed": "2"
+                    "fadeSpeed": "2",
+                    "__collapse": true
                   },
-                  "id": "4ddf330d-d955-4728-9d3f-35f2b337579f"
+                  "id": "2da25964-80aa-4b46-b67f-40ae357b6e35",
+                  "children": {}
                 }
               ],
               "false": []
             },
-            "id": "aa1f4972-7d50-4466-9b4a-08b718370320"
+            "id": "dae434e3-4dca-4f21-b10b-7880570156ae"
           }
         ],
         "false": []
       },
-      "id": "83ce1471-7eef-4825-a46b-b4b4c186aed1"
+      "id": "e75b9bc5-18bf-471a-8ad1-009e7b36af76"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "ne",
+          "valueA": {
+            "type": "variable",
+            "value": "6"
+          },
+          "valueB": {
+            "type": "variable",
+            "value": "67"
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "74",
+              "value": {
+                "type": "div",
+                "valueA": {
+                  "type": "variable",
+                  "value": "6"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 10
+                }
+              }
+            },
+            "id": "e88ba5e0-5f53-46df-8ce2-cb8b577d21e3",
+            "children": {}
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "__collapse": false,
+              "customEventId": "323a9626-09a3-4626-9f25-5853a5456fcc",
+              "$variable[V0]$": {
+                "type": "div",
+                "valueA": {
+                  "type": "variable",
+                  "value": "6"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 10
+                }
+              },
+              "$variable[V1]$": {
+                "type": "number",
+                "value": 2
+              },
+              "$variable[V2]$": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "6a9d1ef2-c466-41ad-88be-8b46828822c7",
+            "children": {}
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "323a9626-09a3-4626-9f25-5853a5456fcc",
+              "$variable[V0]$": {
+                "type": "mod",
+                "valueA": {
+                  "type": "variable",
+                  "value": "6"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 10
+                }
+              },
+              "$variable[V1]$": {
+                "type": "number",
+                "value": 4
+              },
+              "$variable[V2]$": {
+                "type": "number",
+                "value": 0
+              }
+            },
+            "id": "b9fa6cb8-efde-4f48-9147-58bea75dd191",
+            "children": {}
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "67",
+              "value": {
+                "type": "variable",
+                "value": "6"
+              }
+            },
+            "id": "ef8d1803-ad4f-4107-83cf-9b89f5ed4f08",
+            "children": {}
+          },
+          {
+            "command": "EVENT_SWITCH",
+            "args": {
+              "variable": "L0",
+              "choices": 5,
+              "__collapseCase0": false,
+              "__collapseCase1": false,
+              "__collapseCase2": false,
+              "__collapseCase3": false,
+              "__collapseCase4": false,
+              "__collapseCase5": false,
+              "__collapseCase6": false,
+              "__collapseCase7": false,
+              "__collapseCase8": false,
+              "__collapseCase9": false,
+              "__collapseCase10": false,
+              "__collapseCase11": false,
+              "__collapseCase12": false,
+              "__collapseCase13": false,
+              "__collapseCase14": false,
+              "__collapseCase15": false,
+              "__collapseElse": false,
+              "__collapse": true,
+              "__comment": true
+            },
+            "children": {
+              "true0": [
+                {
+                  "command": "EVENT_GROUP",
+                  "args": {
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 4
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 22
+                          }
+                        },
+                        "id": "b0d360f0-7b77-4711-afe4-d35e5e6a5433",
+                        "children": {}
+                      },
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 5
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 23
+                          }
+                        },
+                        "id": "e7567604-251d-41e0-8c63-3c5d8bd29df3",
+                        "children": {}
+                      },
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 4
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 1
+                          },
+                          "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 32
+                          }
+                        },
+                        "id": "95e8c256-9ff0-4c1e-94ac-d2db79897936",
+                        "children": {}
+                      },
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 5
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 1
+                          },
+                          "tilesetId": "99a82494-1f03-442f-895b-2b585327dc59",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 33
+                          }
+                        },
+                        "id": "8743ee05-64fe-4520-b9af-23a72ecba2eb",
+                        "children": {}
+                      }
+                    ]
+                  },
+                  "id": "0396f29f-9762-4421-8737-e666fdb679dc"
+                }
+              ],
+              "true1": [
+                {
+                  "command": "EVENT_GROUP",
+                  "args": {
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "4e8147f6-bffe-49e8-a890-89a23f1ca08d",
+                        "children": {}
+                      },
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "298eb10f-fecf-4eb2-8240-95196769696c",
+                        "children": {}
+                      },
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "fc386751-cb9c-4579-9dba-8059b0cff6dc",
+                        "children": {}
+                      },
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "9b4a6135-6dd4-4d99-ace8-9a2001c69429",
+                        "children": {}
+                      }
+                    ]
+                  },
+                  "id": "d42904bc-ab39-4772-a0ef-c2bb260e10e7"
+                }
+              ],
+              "true2": [],
+              "true3": [],
+              "true4": [],
+              "true5": [],
+              "true6": [],
+              "true7": [],
+              "true8": [],
+              "true9": [],
+              "true10": [],
+              "true11": [],
+              "true12": [],
+              "true13": [],
+              "true14": [],
+              "true15": [],
+              "false": [
+                {
+                  "command": "EVENT_GROUP",
+                  "args": {
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "a6496596-21a1-422a-b385-ed9d48f328ab",
+                        "children": {}
+                      },
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "6db8b4e0-162f-4e02-bb8b-1dab8033a932",
+                        "children": {}
+                      },
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "f744a886-91ef-4e1c-b9f4-f0636241a635",
+                        "children": {}
+                      },
+                      {
+                        "command": "EVENT_REPLACE_TILE_XY",
+                        "args": {
+                          "x": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "y": {
+                            "type": "number",
+                            "value": 0
+                          },
+                          "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+                          "tileIndex": {
+                            "type": "number",
+                            "value": 0
+                          }
+                        },
+                        "id": "c8f3c1d7-966e-4f71-976e-734cad919470",
+                        "children": {}
+                      }
+                    ]
+                  },
+                  "id": "a4423482-0300-4e0c-93e5-9b93d175cee3"
+                }
+              ]
+            },
+            "id": "db2e0e3c-bf18-4633-98d2-79a017c1cf40"
+          },
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 6
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 8
+                    }
+                  },
+                  "id": "8ec1baec-b2b9-44e1-a436-c5dd511ce74f"
+                },
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 7
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 9
+                    }
+                  },
+                  "id": "f7081d64-c7e8-474c-9444-85cd1c18daf9"
+                },
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 6
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 18
+                    }
+                  },
+                  "id": "3d1d0113-9e85-4b8b-a65f-4d4724e551f1"
+                },
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 7
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 19
+                    }
+                  },
+                  "id": "9591145c-68ce-4635-a509-987a601b9fd6"
+                }
+              ]
+            },
+            "id": "72956fb7-c640-45ab-af50-6f77923b79d7"
+          }
+        ],
+        "false": []
+      },
+      "id": "78ebf04c-1a32-48ee-93fe-2b7290248a97"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "variable": "50",
+        "__collapseElse": false,
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "50"
+          },
+          "valueB": {
+            "type": "false"
+          }
+        },
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+            "args": {
+              "actorId": "player"
+            },
+            "id": "fb7d1825-3be1-4b77-ad10-ee968c712848",
+            "children": {}
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_COLLISIONS_ENABLE",
+            "args": {
+              "actorId": "player"
+            },
+            "id": "d894d33e-b9e0-4124-8178-3d5f73bf0ba0",
+            "children": {}
+          }
+        ]
+      },
+      "id": "6cf608da-3e32-4a4e-a75c-114c70dd1be0"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "ne",
+          "valueA": {
+            "type": "variable",
+            "value": "75"
+          },
+          "valueB": {
+            "type": "variable",
+            "value": "76"
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "gt",
+                "valueA": {
+                  "type": "variable",
+                  "value": "75"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 8
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 105
+                    },
+                    "__collapse": false
+                  },
+                  "id": "a6764c29-ad26-4d37-8f36-ce6906bb0863"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 8
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 100
+                    }
+                  },
+                  "id": "b0af3004-6ea1-4f49-9487-2780da088fbf"
+                }
+              ]
+            },
+            "id": "90c7e134-f8c1-4b0e-9c4c-4f3051e437e1"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "gt",
+                "valueA": {
+                  "type": "variable",
+                  "value": "75"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 9
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 111
+                    },
+                    "__collapse": false
+                  },
+                  "id": "2a9e8305-3758-4a77-a6eb-99cae0203ada"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 9
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 106
+                    }
+                  },
+                  "id": "e175251f-1aa8-41f8-bdbc-7eee306e03b0"
+                }
+              ]
+            },
+            "id": "5449620a-fdeb-4b55-b502-a9d631ccd463"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "gt",
+                "valueA": {
+                  "type": "variable",
+                  "value": "75"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 2
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 10
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 111
+                    },
+                    "__collapse": false
+                  },
+                  "id": "33c525f6-80d5-408b-a1d4-79b7d7ec18c9"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 10
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 106
+                    }
+                  },
+                  "id": "41664383-ef83-452d-92a1-482699f50dac"
+                }
+              ]
+            },
+            "id": "376b016d-8570-498d-9601-3b6488344b75"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "gt",
+                "valueA": {
+                  "type": "variable",
+                  "value": "75"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 3
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 11
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 117
+                    },
+                    "__collapse": false
+                  },
+                  "id": "5045d8e0-ae75-4b60-b871-3f9142d5170b"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_REPLACE_TILE_XY",
+                  "args": {
+                    "x": {
+                      "type": "number",
+                      "value": 11
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "tilesetId": "6581b244-d65b-4dce-8c49-b433550d6b0c",
+                    "tileIndex": {
+                      "type": "number",
+                      "value": 112
+                    }
+                  },
+                  "id": "b65ab5bd-1999-463c-9dd8-5d38ca999bfb"
+                }
+              ]
+            },
+            "id": "66305a70-8505-4c2d-9ff4-c296828d5f75"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "76",
+              "value": {
+                "type": "variable",
+                "value": "75"
+              }
+            },
+            "id": "6570949e-da57-4bec-b78d-79fd26ae9659"
+          }
+        ],
+        "false": []
+      },
+      "id": "405b2dd1-5586-4aa9-84c1-7611336f22d4"
     }
   ],
   "hit1Script": [],

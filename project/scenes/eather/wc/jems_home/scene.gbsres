@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "e2f36ac4-e1e9-49f1-aff6-e1277d9f8da5",
   "_index": 8,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "eather/wc/jem's home",
   "symbol": "scene_10",
   "x": 196.32206164603576,
@@ -11,6 +11,7 @@
   "height": 39,
   "backgroundId": "71763f94-ec9d-4176-951c-0c2a0c944f4e",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [
     "",
     "",
@@ -43,7 +44,7 @@
     {
       "command": "EVENT_GROUP",
       "args": {
-        "__collapse": false,
+        "__collapse": true,
         "__label": "music event group"
       },
       "children": {
@@ -100,6 +101,13 @@
       "id": "abae6950-2cf7-414e-b13d-b1a28f0dc153"
     },
     {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "50fe47f9-c245-428f-85cc-cc521d60c24e"
+    },
+    {
       "command": "EVENT_IF",
       "args": {
         "variable": "22",
@@ -116,7 +124,8 @@
             "type": "number",
             "value": 0
           }
-        }
+        },
+        "__collapse": false
       },
       "children": {
         "true": [
@@ -128,6 +137,18 @@
               "__collapse": true
             },
             "id": "ca713e41-cbd4-48d0-9b7a-711398634f8e"
+          },
+          {
+            "command": "EVENT_TEXT_SET_SOUND_EFFECT",
+            "args": {
+              "type": "tone",
+              "pitch": 4,
+              "frequency": 200,
+              "duration": 0.05,
+              "effect": 0,
+              "__comment": true
+            },
+            "id": "432e5dc1-0eb5-4663-bb6a-7b096c57ff90"
           },
           {
             "command": "EVENT_TEXT",
@@ -155,16 +176,52 @@
             "id": "ba004418-95b4-4906-bbe1-db577f800c4e"
           },
           {
-            "command": "EVENT_TEXT",
+            "command": "EVENT_IF",
             "args": {
-              "text": [
-                "move with ^*<> \nbuttons\ntoggle run with #",
-                "and open game menu\nwith start"
-              ],
-              "avatarId": "",
-              "__collapse": true
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "70"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 0
+                }
+              },
+              "__collapseElse": false
             },
-            "id": "c04a8f07-0f00-4cf0-af1d-56cfc2475d4d"
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "move with ^*<> \nbuttons\ntoggle run with #",
+                      "and open game menu\nwith start"
+                    ],
+                    "avatarId": ""
+                  },
+                  "id": "37794597-e396-4a88-90a8-b395ffae16c1"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "move with arrow \nkeys\ntoggle run with x",
+                      "and open game menu\nwith enter",
+                      "if running in \nmobile browser\nmove with the Dpad",
+                      "toggle run with #\nand open game menu\nwith start"
+                    ],
+                    "avatarId": ""
+                  },
+                  "id": "a845837e-4c4b-46bd-b565-c5184f99f590"
+                }
+              ]
+            },
+            "id": "464adcf4-a417-4bc2-93bc-eb79da50f785"
           },
           {
             "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -419,10 +476,35 @@
         ]
       },
       "id": "bb186dfc-9b8a-4081-bda7-1b0c6b2005d5"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": ""
+      },
+      "id": "0ef8f380-4efe-47da-96f7-585db9fb65bb"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "true"
+        }
+      },
+      "id": "db65f49c-f6c6-45cd-809e-d9608358cb8e"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "f1aec515-3394-44a9-a0d2-1568bc6a865b"
     }
   ],
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "00150+0f3+002+0f3+002+0fd+00d+0f!002+0f2+003+0f2+00c+0f!004+0fa+002+0f2+003+0f2+00c+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f9+0010+0f6+00d+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f8+006+0f4+00103+"
+  "collisions": "00150+0f3+002+0f3+002+0fd+00d+0f!002+0f2+003+0f2+00c+0f!004+0fa+002+0f2+003+0f2+00c+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f!001e+0f!004+0f8+19!0010+15!0f5+00d+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f!0010+0f!0012+0f8+006+0f4+00103+",
+  "playerSpriteSheetId": "daa7fc4e-2389-4cfc-b776-381314bd657e"
 }

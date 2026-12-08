@@ -17,11 +17,38 @@
   "playerSpriteSheetId": "daa7fc4e-2389-4cfc-b776-381314bd657e",
   "script": [
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "5e98accb-e7f7-4a7f-9d5a-4f74bf73ffa7"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "58b76a34-f481-4273-a21f-71e4132c8e7e"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 3
+              }
+            },
+            "id": "d8dfe491-9e9a-4497-baaa-8c7bb2816c43"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "baa933f0-1292-4c8b-b08d-76b824449288"
+          }
+        ]
+      },
+      "id": "3599a8cb-28f2-4338-b1da-44358d9bee2a"
     },
     {
       "command": "EVENT_CALL_CUSTOM_EVENT",

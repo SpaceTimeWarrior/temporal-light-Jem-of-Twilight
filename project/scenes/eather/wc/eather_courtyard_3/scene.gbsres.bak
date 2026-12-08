@@ -2,15 +2,16 @@
   "_resourceType": "scene",
   "id": "d4f25e7c-7af6-4106-9e69-093fc9eebab0",
   "_index": 10,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "eather/wc/eather courtyard 3",
   "symbol": "scene_0",
   "x": 515.9451210171568,
   "y": 1894.8088847044494,
   "width": 94,
-  "height": 72,
+  "height": 76,
   "backgroundId": "7e2531c5-0c31-4e7a-93a6-31a4279eaf98",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [
     "",
     "",
@@ -80,15 +81,48 @@
       "id": "3e00f2eb-eb25-461f-bb38-b4344f757ec7"
     },
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "3d4a4064-afce-4a9b-9b60-62b6a8f3636f"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "d97bd164-1387-4783-aedc-f34d4dd83b4d"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 14
+              }
+            },
+            "id": "d6a8bac0-9129-47eb-95df-8be81cea83f2"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "fc066293-aadb-4706-973c-ae5b83d44fc6"
+          }
+        ]
+      },
+      "id": "9bceafa2-14d0-4a96-b147-aa31ace9929c"
     }
   ],
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "0f1f+00c+0f34+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f!005d+0f!005d+0f!005d+0f!005d+0f!005d+0f!005d+0f!005d+0f!005d+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f43+009+0f13+"
+  "collisions": "00178+0f1f+00c+0f34+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f!005d+0f!005d+0f!005d+0f!005d+0f!005d+0f!005d+0f!005d+0f!005d+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f2+005c+0f43+009+0f13+",
+  "scrollBounds": {
+    "x": 0,
+    "y": 4,
+    "width": 94,
+    "height": 72
+  }
 }

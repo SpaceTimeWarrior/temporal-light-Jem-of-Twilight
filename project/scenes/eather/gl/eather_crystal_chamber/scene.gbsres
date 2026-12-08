@@ -2,21 +2,45 @@
   "_resourceType": "scene",
   "id": "27709781-dde3-4b21-9458-768abbf7702e",
   "_index": 129,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "eather/gl/Eather Crystal chamber",
   "symbol": "scene_130",
-  "x": 848,
-  "y": 4888,
-  "width": 20,
-  "height": 18,
-  "backgroundId": "7afbe882-6aef-4900-8ec1-cd6d7ccf4681",
+  "x": 728,
+  "y": 4592,
+  "width": 44,
+  "height": 56,
+  "backgroundId": "5f664514-5e93-4fbd-a8c8-2885ece36f3f",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
-    "6edf6d2c-4c6c-4775-b858-2c466d267f04"
+    "277cb477-cfe7-4191-9a18-139c3aa9c3bb",
+    "e9762a21-0f64-4322-820e-c8c0c53403bd",
+    "4d1d016c-bd07-4528-88be-dc03888a370c",
+    "611e0240-d5c2-46a7-95df-b34891f6e6be",
+    "f2514180-91e4-4a0e-b67a-7ab13107f508",
+    "default-bg-6",
+    "e2032ea2-d047-4230-871c-2bdf642b982a"
   ],
   "spritePaletteIds": [],
   "autoFadeSpeed": 1,
   "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "false"
+        }
+      },
+      "id": "65531566-0050-452a-9847-e7583175811e"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "71e2a414-6ed5-469f-9541-ef494b2ecca4"
+    },
     {
       "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
@@ -28,5 +52,5 @@
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "00168+"
+  "collisions": "0f6a+008+0f24+008+0f22+00c+0f20+00c+0f1e+0010+0f1c+0010+0f1a+0014+0f18+0014+0f16+0018+0f14+0018+0f12+001c+0f10+001c+0fe+0020+0fc+0020+0fa+0024+0f8+0024+0f6+0012+15!0f2+19!0012+0f4+0012+0f4+0012+0f2+0014+0f4+0028+0f4+0028+0f4+0028+16!0f2+1a!00c4+0f2+0028+0f4+0028+0f6+0024+0f8+0024+0fa+0020+0fc+0020+0fe+001c+0f10+001c+0f12+0018+0f14+0018+0f16+0014+0f18+0014+0f1a+0010+0f1c+0010+0f1e+00c+0f20+00c+0f22+008+0f24+008+0f24+008+0f24+008+0f24+008+0f24+008+0f24+008+0f24+008+0f24+008+0f24+008+0f24+008+0f24+008+0f12+"
 }

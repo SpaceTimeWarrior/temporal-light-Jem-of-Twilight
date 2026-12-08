@@ -5,8 +5,9 @@
   "symbol": "actor_282",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 16,
-  "y": 35,
+  "y": 39,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
@@ -17,33 +18,61 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
-      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "player",
-        "speed": 255
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
       },
-      "id": "88934371-fef8-48b9-9d7b-93bd307bccd4"
+      "id": "82ae6bff-b4e6-4502-951e-1cef5f036486"
     },
     {
-      "command": "EVENT_TEXT",
+      "command": "EVENT_GROUP",
       "args": {
-        "text": [
-          "Wolfsbane palace ^\nMagic school ^\nSpaceport * "
-        ],
-        "avatarId": ""
+        "__collapse": true
       },
-      "id": "53a49ccd-12bc-4c37-b8d2-dc4ce8d9b01d"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 255
+            },
+            "id": "88934371-fef8-48b9-9d7b-93bd307bccd4"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Wolfsbane palace ^\nMagic school ^\nSpaceport * "
+              ],
+              "avatarId": ""
+            },
+            "id": "53a49ccd-12bc-4c37-b8d2-dc4ce8d9b01d"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 15
+            },
+            "id": "7b572fe8-bccc-452c-9e20-1e4bf35fb13a"
+          }
+        ]
+      },
+      "id": "8f152893-5593-40d6-9655-a8a48993d43d"
     },
     {
-      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "player",
-        "speed": 15
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
       },
-      "id": "7b572fe8-bccc-452c-9e20-1e4bf35fb13a"
+      "id": "80ec7fc5-dcae-4e55-b013-a372b8fffa80"
     }
   ],
   "startScript": [],

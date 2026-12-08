@@ -1,12 +1,13 @@
 {
   "_resourceType": "actor",
-  "id": "d8327f4f-d933-4e59-b62e-b7b0543240e8",
-  "_index": 14,
-  "symbol": "actor_103",
+  "id": "7a74c691-1388-4059-8308-d466037f1381",
+  "_index": 13,
+  "symbol": "actor_104",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 18,
-  "y": 32,
+  "y": 36,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
@@ -17,26 +18,36 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "88e9226b-1716-4ef4-9610-1381ca926763"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "15a5552b-5c31-4507-bb51-cab46e827a56"
+      "id": "370d4762-d91c-47dd-a5c3-a34682a1e600"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
           "Robot Guard:\nIdentity Princess \nJem Wolfsbane ",
-          "Audiance\nautomatically\ngranted"
+          "Audience\nautomatically\ngranted"
         ],
         "avatarId": ""
       },
-      "id": "28784376-2375-469c-a548-c2412d7c2580"
+      "id": "148a25f4-27d3-4aac-a943-40a7541b184f"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -44,7 +55,14 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "131f0f15-5414-4a6f-ae85-cd243bb8cacf"
+      "id": "903e8a66-1e73-4944-9d8c-72b6444c1d25"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "fffe9576-1f38-4aa0-978b-d7c146ddc507"
     }
   ],
   "startScript": [
@@ -53,7 +71,7 @@
       "args": {
         "actorId": "$self$"
       },
-      "id": "f1d5e18e-cb19-409b-9dea-e74cab0d02fc"
+      "id": "2ecaeee7-6965-4824-bfa8-37d4b24dbfa0"
     }
   ],
   "updateScript": [],

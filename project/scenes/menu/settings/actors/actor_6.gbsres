@@ -1,0 +1,112 @@
+{
+  "_resourceType": "actor",
+  "id": "7f13e7a9-a5fa-4cbc-b102-25d2a6aa560a",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "e409784d-f03e-4494-a122-697335fad305",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "_index": 5,
+  "symbol": "actor_318",
+  "coordinateType": "tiles",
+  "x": 16,
+  "y": 12,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "variable": "21",
+        "operator": "==",
+        "comparator": 1,
+        "__collapseElse": false,
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "21"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 1
+          }
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "7e15d4a0-cfa6-40bb-8722-c0d2bd8843af",
+              "x": {
+                "type": "number",
+                "value": 4
+              },
+              "y": {
+                "type": "number",
+                "value": 7
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            },
+            "id": "e9423e15-e6a9-4992-9c21-4ea3207ca3f2"
+          }
+        ],
+        "false": []
+      },
+      "id": "171b681a-f08c-4ab1-8092-5430a9860655"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "21"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_HIDE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "e980a402-69fb-44ab-93bb-bc6472187f2c"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_SHOW",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "7768833a-e2af-4d48-9dd6-07cbc6423e65"
+          }
+        ]
+      },
+      "id": "acea2501-3142-4fd7-b9fc-8cf1f53d458d"
+    }
+  ],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

@@ -11,14 +11,32 @@
   "height": 18,
   "backgroundId": "d1faf941-744c-461c-8e4f-4fe82b5ada27",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [],
   "autoFadeSpeed": 1,
   "script": [
     {
+      "command": "EVENT_OVERLAY_SET_SCANLINE_CUTOFF",
+      "args": {
+        "y": {
+          "type": "number",
+          "value": 150
+        }
+      },
+      "id": "d929a879-a90f-4896-ac82-a96b10c84d83"
+    },
+    {
+      "command": "EVENT_OVERLAY_HIDE",
+      "args": {
+        "__collapse": true
+      },
+      "id": "0fdaee41-d547-4666-8f73-8ae4b36bf72c"
+    },
+    {
       "command": "EVENT_GROUP",
       "args": {
-        "__collapse": false,
+        "__collapse": true,
         "__label": "music event group"
       },
       "children": {

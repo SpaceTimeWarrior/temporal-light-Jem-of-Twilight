@@ -137,7 +137,8 @@
         ],
         "override": false,
         "__scriptTabs": "press",
-        "__collapse": true
+        "__collapse": false,
+        "__comment": true
       },
       "children": {
         "true": [
@@ -227,7 +228,7 @@
         ],
         "override": false,
         "__scriptTabs": "press",
-        "__collapse": true
+        "__collapse": false
       },
       "children": {
         "true": [
@@ -237,38 +238,87 @@
               "variable": "17",
               "choices": 2,
               "__collapseCase0": false,
-              "value0": 1,
+              "value0": {
+                "type": "number",
+                "value": 1
+              },
               "__collapseCase1": false,
-              "value1": 2,
+              "value1": {
+                "type": "number",
+                "value": 2
+              },
               "__collapseCase2": false,
-              "value2": 3,
+              "value2": {
+                "type": "number",
+                "value": 3
+              },
               "__collapseCase3": false,
-              "value3": 4,
+              "value3": {
+                "type": "number",
+                "value": 4
+              },
               "__collapseCase4": false,
-              "value4": 5,
+              "value4": {
+                "type": "number",
+                "value": 5
+              },
               "__collapseCase5": false,
-              "value5": 6,
+              "value5": {
+                "type": "number",
+                "value": 6
+              },
               "__collapseCase6": false,
-              "value6": 7,
+              "value6": {
+                "type": "number",
+                "value": 7
+              },
               "__collapseCase7": false,
-              "value7": 8,
+              "value7": {
+                "type": "number",
+                "value": 8
+              },
               "__collapseCase8": false,
-              "value8": 9,
+              "value8": {
+                "type": "number",
+                "value": 9
+              },
               "__collapseCase9": false,
-              "value9": 10,
+              "value9": {
+                "type": "number",
+                "value": 10
+              },
               "__collapseCase10": false,
-              "value10": 11,
+              "value10": {
+                "type": "number",
+                "value": 11
+              },
               "__collapseCase11": false,
-              "value11": 12,
+              "value11": {
+                "type": "number",
+                "value": 12
+              },
               "__collapseCase12": false,
-              "value12": 13,
+              "value12": {
+                "type": "number",
+                "value": 13
+              },
               "__collapseCase13": false,
-              "value13": 14,
+              "value13": {
+                "type": "number",
+                "value": 14
+              },
               "__collapseCase14": false,
-              "value14": 15,
+              "value14": {
+                "type": "number",
+                "value": 15
+              },
               "__collapseCase15": false,
-              "value15": 16,
-              "__collapseElse": false
+              "value15": {
+                "type": "number",
+                "value": 16
+              },
+              "__collapseElse": false,
+              "__collapse": false
             },
             "children": {
               "true0": [
@@ -286,30 +336,43 @@
                   "id": "06ace6cd-097b-4572-af5b-b36f707e4d69"
                 },
                 {
-                  "command": "EVENT_LAUNCH_PROJECTILE",
+                  "command": "EVENT_LOAD_PROJECTILE_SLOT",
                   "args": {
+                    "__section": "projectile",
+                    "slot": 0,
                     "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
                     "spriteStateId": "",
-                    "actorId": "$self$",
-                    "x": 0,
-                    "y": 8,
-                    "otherActorId": "$self$",
-                    "direction": "right",
-                    "angle": 0,
-                    "angleVariable": "0",
-                    "directionType": "actor",
-                    "initialOffset": 16,
                     "speed": 2,
                     "animSpeed": 15,
                     "lifeTime": 0.1,
+                    "initialOffset": 16,
                     "loopAnim": true,
                     "destroyOnHit": true,
                     "collisionGroup": "1",
                     "collisionMask": [
-                      "1"
+                      "1",
+                      "2",
+                      "3"
                     ]
                   },
-                  "id": "a345dd53-9645-463c-be59-2df7bf7d77d9"
+                  "id": "2bbc5a41-f244-4228-a569-5d2ddc0996af"
+                },
+                {
+                  "command": "EVENT_LAUNCH_PROJECTILE_SLOT",
+                  "args": {
+                    "__section": "source",
+                    "actorId": "$self$",
+                    "x": 0,
+                    "y": 8,
+                    "directionType": "actor",
+                    "otherActorId": "$self$",
+                    "direction": "right",
+                    "angle": 0,
+                    "angleVariable": "0",
+                    "targetActorId": "$self$",
+                    "slot": 0
+                  },
+                  "id": "ac91479f-a7ee-4b80-8d50-484bd89077c5"
                 },
                 {
                   "command": "EVENT_SOUND_PLAY_EFFECT",
@@ -327,8 +390,14 @@
                 {
                   "command": "EVENT_WAIT",
                   "args": {
-                    "time": 0.1,
-                    "frames": 30
+                    "time": {
+                      "type": "number",
+                      "value": 0.1
+                    },
+                    "frames": {
+                      "type": "number",
+                      "value": 30
+                    }
                   },
                   "id": "c76f6585-5513-4015-8b9c-5d5d1383cce9"
                 },
@@ -348,15 +417,30 @@
                     "variable": "40",
                     "__collapseElse": true,
                     "condition": {
-                      "type": "eq",
+                      "type": "and",
                       "valueA": {
-                        "type": "variable",
-                        "value": "40"
+                        "type": "eq",
+                        "valueA": {
+                          "type": "variable",
+                          "value": "40"
+                        },
+                        "valueB": {
+                          "type": "false"
+                        }
                       },
                       "valueB": {
-                        "type": "false"
+                        "type": "lte",
+                        "valueA": {
+                          "type": "variable",
+                          "value": "75"
+                        },
+                        "valueB": {
+                          "type": "number",
+                          "value": 0
+                        }
                       }
-                    }
+                    },
+                    "__collapse": true
                   },
                   "children": {
                     "true": [
@@ -366,12 +450,12 @@
                           "actorId": "$self$",
                           "spriteStateId": "attack_magical"
                         },
-                        "id": "f532c73c-6a18-46a9-b90a-1fa621f4c0c4"
+                        "id": "5b38dc10-fc75-4954-8f1f-3b52503ca5a4"
                       },
                       {
                         "command": "EVENT_IDLE",
                         "args": {},
-                        "id": "0857709f-a9a7-46f9-8b1a-911a6ed423c3"
+                        "id": "f79d1f4a-ed2e-4542-bbb8-8dde7e277b87"
                       },
                       {
                         "command": "EVENT_SET_VALUE",
@@ -381,59 +465,105 @@
                             "type": "true"
                           }
                         },
-                        "id": "87421ae2-285f-41f0-827b-16535d430b51"
+                        "id": "7e65acf2-470a-4bd2-b069-48b4260bdb9f"
                       },
                       {
-                        "command": "EVENT_SET_TIMER_SCRIPT",
-                        "args": {
-                          "duration": 0.5,
-                          "frames": 30,
-                          "__scriptTabs": "end",
-                          "timer": 1
-                        },
+                        "command": "EVENT_GROUP",
+                        "args": {},
                         "children": {
-                          "script": [
+                          "true": [
                             {
                               "command": "EVENT_SET_VALUE",
                               "args": {
-                                "variable": "40",
+                                "variable": "75",
                                 "value": {
-                                  "type": "false"
+                                  "type": "number",
+                                  "value": 4
                                 }
                               },
-                              "id": "042ed653-76f4-4ccd-b4d3-18e453fe2ba5"
+                              "id": "f9811ba3-69ce-41fe-89cb-be1585036e0d"
                             },
                             {
-                              "command": "EVENT_SET_VALUE",
+                              "command": "EVENT_SET_TIMER_SCRIPT",
                               "args": {
-                                "variable": "41",
-                                "value": {
-                                  "type": "true"
-                                }
+                                "duration": 0.05,
+                                "frames": 30,
+                                "__scriptTabs": "end",
+                                "timer": 1
                               },
-                              "id": "4a29c5f2-f66c-466b-8384-2d2d705917e5"
+                              "children": {
+                                "script": [
+                                  {
+                                    "command": "EVENT_IF",
+                                    "args": {
+                                      "condition": {
+                                        "type": "lte",
+                                        "valueA": {
+                                          "type": "variable",
+                                          "value": "75"
+                                        },
+                                        "valueB": {
+                                          "type": "number",
+                                          "value": 0
+                                        }
+                                      },
+                                      "__collapseElse": false,
+                                      "__collapse": false
+                                    },
+                                    "children": {
+                                      "true": [
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "40",
+                                            "value": {
+                                              "type": "false"
+                                            }
+                                          },
+                                          "id": "69459b72-6977-4e1b-b3dd-a5ff2b56aa56"
+                                        },
+                                        {
+                                          "command": "EVENT_SET_VALUE",
+                                          "args": {
+                                            "variable": "41",
+                                            "value": {
+                                              "type": "true"
+                                            }
+                                          },
+                                          "id": "ff33e851-11f5-45db-a6b4-522dff6c7ee7"
+                                        }
+                                      ],
+                                      "false": [
+                                        {
+                                          "command": "EVENT_DEC_VALUE",
+                                          "args": {
+                                            "variable": "75"
+                                          },
+                                          "id": "64e98ca9-b714-45b1-826a-d0adaaae27f7"
+                                        }
+                                      ]
+                                    },
+                                    "id": "fd09ffad-d16d-48dc-aadf-4ace65b6464b"
+                                  }
+                                ]
+                              },
+                              "id": "98975f07-0a3a-49e9-b01c-42735c27d0cb"
                             }
                           ]
                         },
-                        "id": "d3642187-e316-491b-b46a-4eabccbb90ee"
+                        "id": "ddb1dcdc-78b0-4960-9670-7f9fbc60db5c"
                       },
                       {
-                        "command": "EVENT_LAUNCH_PROJECTILE",
+                        "command": "EVENT_LOAD_PROJECTILE_SLOT",
                         "args": {
+                          "__section": "projectile",
+                          "slot": 0,
                           "spriteSheetId": "a89863c8-1b3c-49ca-96d5-b97394907de6",
                           "spriteStateId": "",
-                          "actorId": "$self$",
-                          "x": 0,
-                          "y": 10,
-                          "otherActorId": "$self$",
-                          "direction": "right",
-                          "angle": 0,
-                          "angleVariable": "0",
-                          "directionType": "actor",
-                          "initialOffset": 10,
                           "speed": 3,
                           "animSpeed": 15,
                           "lifeTime": 1,
+                          "initialOffset": 10,
                           "loopAnim": true,
                           "destroyOnHit": true,
                           "collisionGroup": "2",
@@ -443,7 +573,24 @@
                             "3"
                           ]
                         },
-                        "id": "ba0177e0-51a2-4f88-a461-734f7503ea29"
+                        "id": "b0a67fa3-7fab-4d6e-a7ba-ade2d2fbe61a"
+                      },
+                      {
+                        "command": "EVENT_LAUNCH_PROJECTILE_SLOT",
+                        "args": {
+                          "__section": "source",
+                          "actorId": "$self$",
+                          "x": 0,
+                          "y": 10,
+                          "directionType": "actor",
+                          "otherActorId": "$self$",
+                          "direction": "right",
+                          "angle": 0,
+                          "angleVariable": "0",
+                          "targetActorId": "$self$",
+                          "slot": 0
+                        },
+                        "id": "10f14956-b2cd-49f4-861b-e42a1e09798a"
                       },
                       {
                         "command": "EVENT_SOUND_PLAY_EFFECT",
@@ -456,15 +603,21 @@
                           "wait": true,
                           "effect": 0
                         },
-                        "id": "033fb0f8-7b4b-40fd-ac18-28cea4063fa6"
+                        "id": "12012830-e97a-45dc-88bf-a8e19fcb9788"
                       },
                       {
                         "command": "EVENT_WAIT",
                         "args": {
-                          "time": 0.1,
-                          "frames": 30
+                          "time": {
+                            "type": "number",
+                            "value": 0.1
+                          },
+                          "frames": {
+                            "type": "number",
+                            "value": 30
+                          }
                         },
-                        "id": "24d66234-f2b5-487a-8ad8-f85dcd5e84c0"
+                        "id": "7abca4f1-6ee0-40fc-bbbf-663dc9563cea"
                       },
                       {
                         "command": "EVENT_ACTOR_SET_STATE",
@@ -472,12 +625,12 @@
                           "actorId": "$self$",
                           "spriteStateId": ""
                         },
-                        "id": "315044f9-e8a6-4cec-ad7f-a29b674f9134"
+                        "id": "cb23b70b-a26a-4803-9486-2565f1d1faf4"
                       }
                     ],
                     "false": []
                   },
-                  "id": "eb17b1b4-8350-47a5-8ceb-b1a002ff81ba"
+                  "id": "9f264911-3107-4cbe-aa88-4b0ff103d50d"
                 }
               ],
               "true2": [],

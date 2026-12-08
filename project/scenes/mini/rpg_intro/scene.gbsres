@@ -9,8 +9,9 @@
   "y": 1385.8655462184875,
   "width": 135,
   "height": 18,
-  "backgroundId": "074aab26-d7b4-4867-9ed1-2d5ea3b50226",
+  "backgroundId": "45021678-5939-49e9-b9f9-85307d1ef2cf",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "",
@@ -36,6 +37,28 @@
   ],
   "playerSpriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "f8bc8996-60d2-441a-95f8-3627da7500a8"
+    },
+    {
+      "command": "EVENT_PREP_MENU",
+      "args": {
+        "xnoverlay": 0,
+        "ynoverlay": 13,
+        "color": "black",
+        "xoverlay": 0,
+        "yoverlay": 0,
+        "overlayw": 20,
+        "overlayh": 5,
+        "xsource": 115,
+        "ysource": 13
+      },
+      "id": "09b0205f-d807-46ea-a313-d44879c65de5"
+    },
     {
       "command": "EVENT_GROUP",
       "args": {
@@ -74,7 +97,7 @@
       "command": "EVENT_SET_TIMER_SCRIPT",
       "args": {
         "duration": 0.1,
-        "frames": 4,
+        "frames": 0.125,
         "__scriptTabs": "end",
         "units": "frames",
         "timer": 1
@@ -87,14 +110,15 @@
               "actorId": "$self$",
               "x": {
                 "type": "number",
-                "value": 10
+                "value": 1
               },
               "y": {
                 "type": "number",
                 "value": 0
               },
               "moveType": "horizontal",
-              "useCollisions": false
+              "useCollisions": false,
+              "collideWith": []
             },
             "id": "6fc5fe3b-26dd-49cb-a34c-00add0c8f590"
           }
@@ -210,6 +234,28 @@
         ]
       },
       "id": "859cbdc3-e78c-4408-a356-38946b434abc"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "75",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "id": "e95af9a5-ac77-449a-b1b4-212f3407f3a4"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "76",
+        "value": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "id": "71ef3486-2392-4006-8f50-9caa03d0345e"
     }
   ],
   "playerHit1Script": [],

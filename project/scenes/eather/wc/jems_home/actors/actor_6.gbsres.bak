@@ -1,12 +1,13 @@
 {
   "_resourceType": "actor",
-  "id": "bbc58cc3-6c13-4e06-af24-93b1a02417b0",
-  "_index": 6,
-  "symbol": "actor_63",
+  "id": "31109d09-3fe8-4652-93d2-68f4715900b3",
+  "_index": 5,
+  "symbol": "actor_64",
   "prefabId": "",
   "name": "",
-  "x": 24,
-  "y": 11,
+  "coordinateType": "tiles",
+  "x": 18,
+  "y": 9,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
@@ -17,25 +18,36 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "6fd92f33-6827-4b25-9a91-0fb5aceaf48e"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "3366e8a6-01f8-42e9-8772-e95e32317819"
+      "id": "1fb6cdb6-ffc1-44de-a49f-6b675bd1e054"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Jem:\nMy trusty gaming\nchair"
+          "Jem:\nports for the \ncomputer. And",
+          "a power button\npush"
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "43ad58fc-cacf-4577-a82b-19b293760073"
+      "id": "b0471aa0-e769-47e7-9de5-c8bea5526f07"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -43,7 +55,24 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "c0f4a7d0-91f0-4788-93aa-04de512dfa09"
+      "id": "5a41ce23-8d03-4551-a92e-4a8d2a43ad0b"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "8111587c-93d5-49e4-bf0e-10a1210dc0f0",
+        "x": {
+          "type": "number",
+          "value": 8
+        },
+        "y": {
+          "type": "number",
+          "value": 7
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "0b72557c-fcf6-4a82-9891-4d9e896654d3"
     }
   ],
   "startScript": [],

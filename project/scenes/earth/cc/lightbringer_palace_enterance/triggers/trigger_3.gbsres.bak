@@ -5,7 +5,7 @@
   "symbol": "trigger_272",
   "prefabId": "",
   "name": "",
-  "x": 13,
+  "x": 14,
   "y": 16,
   "width": 1,
   "height": 7,
@@ -39,16 +39,31 @@
                     "comparator": "0",
                     "__collapseElse": false,
                     "condition": {
-                      "type": "gt",
+                      "type": "or",
                       "valueA": {
-                        "type": "variable",
-                        "value": "44"
+                        "type": "gt",
+                        "valueA": {
+                          "type": "variable",
+                          "value": "44"
+                        },
+                        "valueB": {
+                          "type": "number",
+                          "value": 0
+                        }
                       },
                       "valueB": {
-                        "type": "number",
-                        "value": 0
+                        "type": "eq",
+                        "valueA": {
+                          "type": "variable",
+                          "value": "69"
+                        },
+                        "valueB": {
+                          "type": "number",
+                          "value": 1
+                        }
                       }
-                    }
+                    },
+                    "__collapse": false
                   },
                   "children": {
                     "true": [],
@@ -116,6 +131,13 @@
                                 "actorId": "eb47595b-db7e-4dca-8b2f-2100c2f0a8ef"
                               },
                               "id": "01bba80d-794d-4cac-812a-acaa7e9d096d"
+                            },
+                            {
+                              "command": "EVENT_CALL_CUSTOM_EVENT",
+                              "args": {
+                                "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+                              },
+                              "id": "b49abaca-63a5-445e-8e60-f8baed3023ba"
                             },
                             {
                               "command": "EVENT_TEXT",
@@ -296,6 +318,502 @@
                                           "id": "b7e8c269-7aa7-4c2d-a18f-56cac2ca565f"
                                         },
                                         {
+                                          "command": "EVENT_SET_TIMER_SCRIPT",
+                                          "args": {
+                                            "duration": 0.125,
+                                            "frames": 30,
+                                            "__scriptTabs": "end",
+                                            "__collapse": true,
+                                            "timer": 2
+                                          },
+                                          "children": {
+                                            "script": [
+                                              {
+                                                "command": "EVENT_INC_VALUE",
+                                                "args": {
+                                                  "variable": "52"
+                                                },
+                                                "id": "8d29f11d-a4af-4ba2-8617-e29542357ea6"
+                                              },
+                                              {
+                                                "command": "EVENT_ACTOR_GET_POSITION",
+                                                "args": {
+                                                  "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                  "vectorX": "42",
+                                                  "vectorY": "43"
+                                                },
+                                                "id": "41eec884-0964-43fe-8cb3-440031c1f861"
+                                              },
+                                              {
+                                                "command": "EVENT_SWITCH",
+                                                "args": {
+                                                  "variable": "52",
+                                                  "choices": 3,
+                                                  "__collapseCase0": false,
+                                                  "value0": {
+                                                    "type": "number",
+                                                    "value": 1
+                                                  },
+                                                  "__collapseCase1": false,
+                                                  "value1": {
+                                                    "type": "number",
+                                                    "value": 15
+                                                  },
+                                                  "__collapseCase2": false,
+                                                  "value2": {
+                                                    "type": "number",
+                                                    "value": 60
+                                                  },
+                                                  "__collapseCase3": false,
+                                                  "value3": {
+                                                    "type": "number",
+                                                    "value": 4
+                                                  },
+                                                  "__collapseCase4": false,
+                                                  "value4": {
+                                                    "type": "number",
+                                                    "value": 5
+                                                  },
+                                                  "__collapseCase5": false,
+                                                  "value5": {
+                                                    "type": "number",
+                                                    "value": 6
+                                                  },
+                                                  "__collapseCase6": false,
+                                                  "value6": {
+                                                    "type": "number",
+                                                    "value": 7
+                                                  },
+                                                  "__collapseCase7": false,
+                                                  "value7": {
+                                                    "type": "number",
+                                                    "value": 8
+                                                  },
+                                                  "__collapseCase8": false,
+                                                  "value8": {
+                                                    "type": "number",
+                                                    "value": 9
+                                                  },
+                                                  "__collapseCase9": false,
+                                                  "value9": {
+                                                    "type": "number",
+                                                    "value": 10
+                                                  },
+                                                  "__collapseCase10": false,
+                                                  "value10": {
+                                                    "type": "number",
+                                                    "value": 11
+                                                  },
+                                                  "__collapseCase11": false,
+                                                  "value11": {
+                                                    "type": "number",
+                                                    "value": 12
+                                                  },
+                                                  "__collapseCase12": false,
+                                                  "value12": {
+                                                    "type": "number",
+                                                    "value": 13
+                                                  },
+                                                  "__collapseCase13": false,
+                                                  "value13": {
+                                                    "type": "number",
+                                                    "value": 14
+                                                  },
+                                                  "__collapseCase14": false,
+                                                  "value14": {
+                                                    "type": "number",
+                                                    "value": 15
+                                                  },
+                                                  "__collapseCase15": false,
+                                                  "value15": {
+                                                    "type": "number",
+                                                    "value": 16
+                                                  },
+                                                  "__collapseElse": false,
+                                                  "__collapse": false
+                                                },
+                                                "children": {
+                                                  "true0": [
+                                                    {
+                                                      "command": "EVENT_INC_VALUE",
+                                                      "args": {
+                                                        "variable": "52"
+                                                      },
+                                                      "id": "1105abe1-4491-4062-aef4-376ffc66e02b"
+                                                    }
+                                                  ],
+                                                  "true1": [
+                                                    {
+                                                      "command": "EVENT_INC_VALUE",
+                                                      "args": {
+                                                        "variable": "52"
+                                                      },
+                                                      "id": "46b21934-0d77-49f0-9e22-e6b8d0ffb690"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_LAUNCH_PROJECTILE",
+                                                      "args": {
+                                                        "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+                                                        "spriteStateId": "",
+                                                        "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                        "x": 0,
+                                                        "y": 0,
+                                                        "otherActorId": "$self$",
+                                                        "direction": "right",
+                                                        "angle": 0,
+                                                        "angleVariable": "L0",
+                                                        "directionType": "actor",
+                                                        "initialOffset": 16,
+                                                        "speed": 2,
+                                                        "animSpeed": 15,
+                                                        "lifeTime": 0.1,
+                                                        "loopAnim": true,
+                                                        "destroyOnHit": true,
+                                                        "collisionGroup": "2",
+                                                        "collisionMask": [
+                                                          "player"
+                                                        ],
+                                                        "__section": "source"
+                                                      },
+                                                      "id": "b17e52f3-2fef-4921-b5d3-ac0d8e7115cd"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                      "args": {
+                                                        "type": "9611abd5-7920-4d3b-8fbb-d392d917f075",
+                                                        "priority": "medium",
+                                                        "pitch": 4,
+                                                        "frequency": 200,
+                                                        "duration": 0.5,
+                                                        "wait": true,
+                                                        "effect": 0
+                                                      },
+                                                      "id": "5afc941e-1082-4001-8532-96d889914083"
+                                                    }
+                                                  ],
+                                                  "true2": [
+                                                    {
+                                                      "command": "EVENT_SET_VALUE",
+                                                      "args": {
+                                                        "variable": "52",
+                                                        "value": {
+                                                          "type": "number",
+                                                          "value": 0
+                                                        }
+                                                      },
+                                                      "id": "27430021-4ac0-4ad3-8cfc-6b30f29f34e6"
+                                                    }
+                                                  ],
+                                                  "true3": [],
+                                                  "true4": [],
+                                                  "true5": [],
+                                                  "true6": [],
+                                                  "true7": [],
+                                                  "true8": [],
+                                                  "true9": [],
+                                                  "true10": [],
+                                                  "true11": [],
+                                                  "true12": [],
+                                                  "true13": [],
+                                                  "true14": [],
+                                                  "true15": [],
+                                                  "false": [
+                                                    {
+                                                      "command": "EVENT_INC_VALUE",
+                                                      "args": {
+                                                        "variable": "52"
+                                                      },
+                                                      "id": "7ffa0079-7f7d-4c54-83a1-3cd8edd20cea"
+                                                    }
+                                                  ]
+                                                },
+                                                "id": "59c20779-047b-4dc0-8ed7-663f7ece97e6"
+                                              },
+                                              {
+                                                "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                "args": {
+                                                  "actorId": "player",
+                                                  "operation": "up",
+                                                  "otherActorId": "$self$",
+                                                  "__collapseElse": false
+                                                },
+                                                "children": {
+                                                  "true": [
+                                                    {
+                                                      "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                      "args": {
+                                                        "actorId": "player",
+                                                        "operation": "left",
+                                                        "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                        "__collapseElse": false
+                                                      },
+                                                      "children": {
+                                                        "true": [
+                                                          {
+                                                            "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                            "args": {
+                                                              "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "x": {
+                                                                "type": "number",
+                                                                "value": -1
+                                                              },
+                                                              "y": {
+                                                                "type": "number",
+                                                                "value": -1
+                                                              },
+                                                              "moveType": "horizontal",
+                                                              "useCollisions": true,
+                                                              "collideWith": [
+                                                                "walls",
+                                                                "actors"
+                                                              ]
+                                                            },
+                                                            "id": "9e961736-1ff5-4cb4-8018-cf0e69864178"
+                                                          }
+                                                        ],
+                                                        "false": [
+                                                          {
+                                                            "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                            "args": {
+                                                              "actorId": "player",
+                                                              "operation": "right",
+                                                              "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "__collapseElse": false
+                                                            },
+                                                            "children": {
+                                                              "true": [
+                                                                {
+                                                                  "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                  "args": {
+                                                                    "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                    "x": {
+                                                                      "type": "number",
+                                                                      "value": 1
+                                                                    },
+                                                                    "y": {
+                                                                      "type": "number",
+                                                                      "value": -1
+                                                                    },
+                                                                    "moveType": "horizontal",
+                                                                    "useCollisions": true,
+                                                                    "collideWith": [
+                                                                      "walls",
+                                                                      "actors"
+                                                                    ]
+                                                                  },
+                                                                  "id": "7c48e77a-0691-4c25-905d-70584578f9fb"
+                                                                }
+                                                              ],
+                                                              "false": [
+                                                                {
+                                                                  "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                  "args": {
+                                                                    "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                    "x": {
+                                                                      "type": "number",
+                                                                      "value": 0
+                                                                    },
+                                                                    "y": {
+                                                                      "type": "number",
+                                                                      "value": -1
+                                                                    },
+                                                                    "moveType": "horizontal",
+                                                                    "useCollisions": true,
+                                                                    "collideWith": [
+                                                                      "walls",
+                                                                      "actors"
+                                                                    ]
+                                                                  },
+                                                                  "id": "af4f8bdd-98ee-41a1-bcaa-38f5b88d2c40"
+                                                                }
+                                                              ]
+                                                            },
+                                                            "id": "e8e3789c-e5d0-4fe1-a159-655b86280692"
+                                                          }
+                                                        ]
+                                                      },
+                                                      "id": "588309a4-48f5-4e17-84c7-cc36dc377f78"
+                                                    }
+                                                  ],
+                                                  "false": [
+                                                    {
+                                                      "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                      "args": {
+                                                        "actorId": "player",
+                                                        "operation": "down",
+                                                        "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                        "__collapseElse": false
+                                                      },
+                                                      "children": {
+                                                        "true": [
+                                                          {
+                                                            "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                            "args": {
+                                                              "actorId": "player",
+                                                              "operation": "left",
+                                                              "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "__collapseElse": false
+                                                            },
+                                                            "children": {
+                                                              "true": [
+                                                                {
+                                                                  "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                  "args": {
+                                                                    "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                    "x": {
+                                                                      "type": "number",
+                                                                      "value": -1
+                                                                    },
+                                                                    "y": {
+                                                                      "type": "number",
+                                                                      "value": 1
+                                                                    },
+                                                                    "moveType": "horizontal",
+                                                                    "useCollisions": true,
+                                                                    "collideWith": [
+                                                                      "walls",
+                                                                      "actors"
+                                                                    ]
+                                                                  },
+                                                                  "id": "92ed6459-1447-4073-b3e4-7365f46bbc53"
+                                                                }
+                                                              ],
+                                                              "false": [
+                                                                {
+                                                                  "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                                  "args": {
+                                                                    "actorId": "player",
+                                                                    "operation": "right",
+                                                                    "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                    "__collapseElse": false
+                                                                  },
+                                                                  "children": {
+                                                                    "true": [
+                                                                      {
+                                                                        "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                        "args": {
+                                                                          "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                          "x": {
+                                                                            "type": "number",
+                                                                            "value": 1
+                                                                          },
+                                                                          "y": {
+                                                                            "type": "number",
+                                                                            "value": 1
+                                                                          },
+                                                                          "moveType": "horizontal",
+                                                                          "useCollisions": true,
+                                                                          "collideWith": [
+                                                                            "walls",
+                                                                            "actors"
+                                                                          ]
+                                                                        },
+                                                                        "id": "ddf6f767-1211-46c2-bc31-376e4e9332fe"
+                                                                      }
+                                                                    ],
+                                                                    "false": [
+                                                                      {
+                                                                        "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                        "args": {
+                                                                          "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                          "x": {
+                                                                            "type": "number",
+                                                                            "value": 0
+                                                                          },
+                                                                          "y": {
+                                                                            "type": "number",
+                                                                            "value": 1
+                                                                          },
+                                                                          "moveType": "horizontal",
+                                                                          "useCollisions": true,
+                                                                          "collideWith": [
+                                                                            "walls",
+                                                                            "actors"
+                                                                          ]
+                                                                        },
+                                                                        "id": "b2714754-e366-4376-9c63-ab6179e01ed0"
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  "id": "47e2d185-358e-4d24-bc05-3048dc6b3afe"
+                                                                }
+                                                              ]
+                                                            },
+                                                            "id": "51de175b-661c-4897-9fc3-5a8a10f0375a"
+                                                          }
+                                                        ],
+                                                        "false": [
+                                                          {
+                                                            "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                            "args": {
+                                                              "actorId": "player",
+                                                              "operation": "left",
+                                                              "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "__collapseElse": false
+                                                            },
+                                                            "children": {
+                                                              "true": [
+                                                                {
+                                                                  "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                  "args": {
+                                                                    "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                    "x": {
+                                                                      "type": "number",
+                                                                      "value": -1
+                                                                    },
+                                                                    "y": {
+                                                                      "type": "number",
+                                                                      "value": 0
+                                                                    },
+                                                                    "moveType": "horizontal",
+                                                                    "useCollisions": true,
+                                                                    "collideWith": [
+                                                                      "walls",
+                                                                      "actors"
+                                                                    ]
+                                                                  },
+                                                                  "id": "33187dca-682c-4a69-8e9e-3c27417474f5"
+                                                                }
+                                                              ],
+                                                              "false": [
+                                                                {
+                                                                  "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                  "args": {
+                                                                    "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                    "x": {
+                                                                      "type": "number",
+                                                                      "value": 1
+                                                                    },
+                                                                    "y": {
+                                                                      "type": "number",
+                                                                      "value": 0
+                                                                    },
+                                                                    "moveType": "horizontal",
+                                                                    "useCollisions": true,
+                                                                    "collideWith": [
+                                                                      "walls",
+                                                                      "actors"
+                                                                    ]
+                                                                  },
+                                                                  "id": "0f14797a-479e-4fa9-997a-19c3d79a55ec"
+                                                                }
+                                                              ]
+                                                            },
+                                                            "id": "aa1a6632-a296-475e-b91f-ea7c956be9a2"
+                                                          }
+                                                        ]
+                                                      },
+                                                      "id": "ed2d3280-3cbf-4485-8c5b-d0cfe5d1d157"
+                                                    }
+                                                  ]
+                                                },
+                                                "id": "1c1fa053-ba3a-40b9-a185-c8f75173ba1e"
+                                              }
+                                            ]
+                                          },
+                                          "id": "9159e05e-0e01-4d83-b2bb-b0027959ec91"
+                                        },
+                                        {
                                           "command": "EVENT_SET_VALUE",
                                           "args": {
                                             "variable": "41",
@@ -315,6 +833,13 @@
                                             }
                                           },
                                           "id": "75a252cf-ca49-44ee-ae85-a6c3df40d6b3"
+                                        },
+                                        {
+                                          "command": "EVENT_CALL_CUSTOM_EVENT",
+                                          "args": {
+                                            "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+                                          },
+                                          "id": "22aaea77-59b9-4ef0-9589-911ccad30698"
                                         }
                                       ],
                                       "false": [
@@ -388,36 +913,118 @@
                                                   "comparator": "0",
                                                   "__collapseElse": false,
                                                   "condition": {
-                                                    "type": "eq",
+                                                    "type": "or",
                                                     "valueA": {
-                                                      "type": "variable",
-                                                      "value": "L0"
+                                                      "type": "eq",
+                                                      "valueA": {
+                                                        "type": "variable",
+                                                        "value": "L0"
+                                                      },
+                                                      "valueB": {
+                                                        "type": "number",
+                                                        "value": 0
+                                                      }
                                                     },
                                                     "valueB": {
-                                                      "type": "number",
-                                                      "value": 0
+                                                      "type": "eq",
+                                                      "valueA": {
+                                                        "type": "variable",
+                                                        "value": "L0"
+                                                      },
+                                                      "valueB": {
+                                                        "type": "number",
+                                                        "value": 2
+                                                      }
                                                     }
-                                                  }
+                                                  },
+                                                  "__collapse": false
                                                 },
                                                 "children": {
                                                   "true": [
                                                     {
-                                                      "command": "EVENT_ACTOR_EMOTE",
+                                                      "command": "EVENT_IF",
                                                       "args": {
-                                                        "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
-                                                        "emoteId": "9df5f63f-ea47-447e-9b14-cb2dbafb697d"
+                                                        "condition": {
+                                                          "type": "eq",
+                                                          "valueA": {
+                                                            "type": "variable",
+                                                            "value": "L0"
+                                                          },
+                                                          "valueB": {
+                                                            "type": "number",
+                                                            "value": 2
+                                                          }
+                                                        },
+                                                        "__collapseElse": true,
+                                                        "__collapse": true
                                                       },
-                                                      "id": "e9c44c24-0fad-42b9-a962-191bedb2ba0c"
-                                                    },
-                                                    {
-                                                      "command": "EVENT_TEXT",
-                                                      "args": {
-                                                        "text": [
-                                                          "Cedric: I acnnot\nallow you to\nexecute the king"
+                                                      "children": {
+                                                        "true": [
+                                                          {
+                                                            "command": "EVENT_PALETTE_SET_UI",
+                                                            "args": {
+                                                              "palette": "58dbb041-8cdc-4b9c-bb50-efb7d518ce65"
+                                                            },
+                                                            "id": "c69d56fb-fe62-4987-837f-aa46e68cfa4e"
+                                                          },
+                                                          {
+                                                            "command": "EVENT_ACTOR_EMOTE",
+                                                            "args": {
+                                                              "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "emoteId": "70a4ce25-1fe4-4ab1-aee9-21255e70fb76"
+                                                            },
+                                                            "id": "7b009178-5ea4-49b1-a216-4c148f49b992"
+                                                          },
+                                                          {
+                                                            "command": "EVENT_TEXT",
+                                                            "args": {
+                                                              "text": [
+                                                                "cedric:...\nwhat"
+                                                              ],
+                                                              "__section": "text",
+                                                              "avatarId": "c7c0844e-fc9e-48f4-8c61-80e867cc8da8",
+                                                              "minHeight": 4,
+                                                              "maxHeight": 7,
+                                                              "textX": 1,
+                                                              "textY": 1,
+                                                              "textHeight": 5,
+                                                              "position": "bottom",
+                                                              "clearPrevious": true,
+                                                              "showFrame": "true",
+                                                              "speedIn": -1,
+                                                              "speedOut": -1,
+                                                              "closeWhen": "key",
+                                                              "closeButton": "a",
+                                                              "closeDelayTime": 0.5,
+                                                              "closeDelayFrames": 30
+                                                            },
+                                                            "id": "3deb9beb-096c-4284-9539-01c3227c9319"
+                                                          }
                                                         ],
-                                                        "avatarId": "c7c0844e-fc9e-48f4-8c61-80e867cc8da8"
+                                                        "false": [
+                                                          {
+                                                            "command": "EVENT_ACTOR_EMOTE",
+                                                            "args": {
+                                                              "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "emoteId": "9df5f63f-ea47-447e-9b14-cb2dbafb697d",
+                                                              "__collapse": true
+                                                            },
+                                                            "id": "e9c44c24-0fad-42b9-a962-191bedb2ba0c"
+                                                          },
+                                                          {
+                                                            "command": "EVENT_TEXT",
+                                                            "args": {
+                                                              "text": [
+                                                                "Cedric: I cannot\nallow you to\nexecute the king"
+                                                              ],
+                                                              "avatarId": "c7c0844e-fc9e-48f4-8c61-80e867cc8da8",
+                                                              "__collapse": true
+                                                            },
+                                                            "id": "6153ea81-7904-4075-a353-bee6dd3864b0"
+                                                          }
+                                                        ]
                                                       },
-                                                      "id": "6153ea81-7904-4075-a353-bee6dd3864b0"
+                                                      "id": "2deccc0f-da6f-4f46-a34e-1198a245b4c5"
                                                     },
                                                     {
                                                       "command": "EVENT_SET_VALUE",
@@ -426,7 +1033,8 @@
                                                         "value": {
                                                           "type": "number",
                                                           "value": 1
-                                                        }
+                                                        },
+                                                        "__collapse": true
                                                       },
                                                       "id": "17204ff3-d2ae-4640-b158-fc43536245b3"
                                                     },
@@ -437,9 +1045,506 @@
                                                         "value": {
                                                           "type": "number",
                                                           "value": 45
-                                                        }
+                                                        },
+                                                        "__collapse": true
                                                       },
                                                       "id": "1a9d4b55-bdec-419b-b10e-6e269a4e8f24"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_SET_TIMER_SCRIPT",
+                                                      "args": {
+                                                        "duration": 0.125,
+                                                        "frames": 30,
+                                                        "__scriptTabs": "end",
+                                                        "__collapse": true,
+                                                        "timer": 2
+                                                      },
+                                                      "children": {
+                                                        "script": [
+                                                          {
+                                                            "command": "EVENT_INC_VALUE",
+                                                            "args": {
+                                                              "variable": "52"
+                                                            },
+                                                            "id": "4675f329-a807-47e1-ab6d-026efc699e8d"
+                                                          },
+                                                          {
+                                                            "command": "EVENT_ACTOR_GET_POSITION",
+                                                            "args": {
+                                                              "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "vectorX": "42",
+                                                              "vectorY": "43"
+                                                            },
+                                                            "id": "779f2dbc-0740-426d-8387-4097862dce9b"
+                                                          },
+                                                          {
+                                                            "command": "EVENT_SWITCH",
+                                                            "args": {
+                                                              "variable": "52",
+                                                              "choices": 3,
+                                                              "__collapseCase0": false,
+                                                              "value0": {
+                                                                "type": "number",
+                                                                "value": 1
+                                                              },
+                                                              "__collapseCase1": false,
+                                                              "value1": {
+                                                                "type": "number",
+                                                                "value": 15
+                                                              },
+                                                              "__collapseCase2": false,
+                                                              "value2": {
+                                                                "type": "number",
+                                                                "value": 60
+                                                              },
+                                                              "__collapseCase3": false,
+                                                              "value3": {
+                                                                "type": "number",
+                                                                "value": 4
+                                                              },
+                                                              "__collapseCase4": false,
+                                                              "value4": {
+                                                                "type": "number",
+                                                                "value": 5
+                                                              },
+                                                              "__collapseCase5": false,
+                                                              "value5": {
+                                                                "type": "number",
+                                                                "value": 6
+                                                              },
+                                                              "__collapseCase6": false,
+                                                              "value6": {
+                                                                "type": "number",
+                                                                "value": 7
+                                                              },
+                                                              "__collapseCase7": false,
+                                                              "value7": {
+                                                                "type": "number",
+                                                                "value": 8
+                                                              },
+                                                              "__collapseCase8": false,
+                                                              "value8": {
+                                                                "type": "number",
+                                                                "value": 9
+                                                              },
+                                                              "__collapseCase9": false,
+                                                              "value9": {
+                                                                "type": "number",
+                                                                "value": 10
+                                                              },
+                                                              "__collapseCase10": false,
+                                                              "value10": {
+                                                                "type": "number",
+                                                                "value": 11
+                                                              },
+                                                              "__collapseCase11": false,
+                                                              "value11": {
+                                                                "type": "number",
+                                                                "value": 12
+                                                              },
+                                                              "__collapseCase12": false,
+                                                              "value12": {
+                                                                "type": "number",
+                                                                "value": 13
+                                                              },
+                                                              "__collapseCase13": false,
+                                                              "value13": {
+                                                                "type": "number",
+                                                                "value": 14
+                                                              },
+                                                              "__collapseCase14": false,
+                                                              "value14": {
+                                                                "type": "number",
+                                                                "value": 15
+                                                              },
+                                                              "__collapseCase15": false,
+                                                              "value15": {
+                                                                "type": "number",
+                                                                "value": 16
+                                                              },
+                                                              "__collapseElse": false,
+                                                              "__collapse": false
+                                                            },
+                                                            "children": {
+                                                              "true0": [
+                                                                {
+                                                                  "command": "EVENT_INC_VALUE",
+                                                                  "args": {
+                                                                    "variable": "52"
+                                                                  },
+                                                                  "id": "28700174-0144-431c-b4f4-f5dfba513f23"
+                                                                }
+                                                              ],
+                                                              "true1": [
+                                                                {
+                                                                  "command": "EVENT_INC_VALUE",
+                                                                  "args": {
+                                                                    "variable": "52"
+                                                                  },
+                                                                  "id": "3120e482-4a9a-40eb-9318-4b9d744621e7"
+                                                                },
+                                                                {
+                                                                  "command": "EVENT_LAUNCH_PROJECTILE",
+                                                                  "args": {
+                                                                    "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+                                                                    "spriteStateId": "",
+                                                                    "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                    "x": 0,
+                                                                    "y": 0,
+                                                                    "otherActorId": "$self$",
+                                                                    "direction": "right",
+                                                                    "angle": 0,
+                                                                    "angleVariable": "L0",
+                                                                    "directionType": "actor",
+                                                                    "initialOffset": 16,
+                                                                    "speed": 2,
+                                                                    "animSpeed": 15,
+                                                                    "lifeTime": 0.1,
+                                                                    "loopAnim": true,
+                                                                    "destroyOnHit": true,
+                                                                    "collisionGroup": "2",
+                                                                    "collisionMask": [
+                                                                      "player"
+                                                                    ],
+                                                                    "__section": "source"
+                                                                  },
+                                                                  "id": "117c98ae-ad1a-4111-9080-57bd3f3a56fe"
+                                                                },
+                                                                {
+                                                                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                                  "args": {
+                                                                    "type": "9611abd5-7920-4d3b-8fbb-d392d917f075",
+                                                                    "priority": "medium",
+                                                                    "pitch": 4,
+                                                                    "frequency": 200,
+                                                                    "duration": 0.5,
+                                                                    "wait": true,
+                                                                    "effect": 0
+                                                                  },
+                                                                  "id": "e72dc00f-2d94-4507-9e7f-a6bcd606f82c"
+                                                                }
+                                                              ],
+                                                              "true2": [
+                                                                {
+                                                                  "command": "EVENT_SET_VALUE",
+                                                                  "args": {
+                                                                    "variable": "52",
+                                                                    "value": {
+                                                                      "type": "number",
+                                                                      "value": 0
+                                                                    }
+                                                                  },
+                                                                  "id": "4e15595b-4325-4c91-afc7-b9dc8063ccb6"
+                                                                }
+                                                              ],
+                                                              "true3": [],
+                                                              "true4": [],
+                                                              "true5": [],
+                                                              "true6": [],
+                                                              "true7": [],
+                                                              "true8": [],
+                                                              "true9": [],
+                                                              "true10": [],
+                                                              "true11": [],
+                                                              "true12": [],
+                                                              "true13": [],
+                                                              "true14": [],
+                                                              "true15": [],
+                                                              "false": [
+                                                                {
+                                                                  "command": "EVENT_INC_VALUE",
+                                                                  "args": {
+                                                                    "variable": "52"
+                                                                  },
+                                                                  "id": "ea2b3958-041d-45fe-a376-e10159ff125f"
+                                                                }
+                                                              ]
+                                                            },
+                                                            "id": "bedfe70b-ebe1-4f23-97e7-5885f326db5d"
+                                                          },
+                                                          {
+                                                            "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                            "args": {
+                                                              "actorId": "player",
+                                                              "operation": "up",
+                                                              "otherActorId": "$self$",
+                                                              "__collapseElse": false
+                                                            },
+                                                            "children": {
+                                                              "true": [
+                                                                {
+                                                                  "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                                  "args": {
+                                                                    "actorId": "player",
+                                                                    "operation": "left",
+                                                                    "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                    "__collapseElse": false
+                                                                  },
+                                                                  "children": {
+                                                                    "true": [
+                                                                      {
+                                                                        "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                        "args": {
+                                                                          "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                          "x": {
+                                                                            "type": "number",
+                                                                            "value": -1
+                                                                          },
+                                                                          "y": {
+                                                                            "type": "number",
+                                                                            "value": -1
+                                                                          },
+                                                                          "moveType": "horizontal",
+                                                                          "useCollisions": true,
+                                                                          "collideWith": [
+                                                                            "walls",
+                                                                            "actors"
+                                                                          ]
+                                                                        },
+                                                                        "id": "37ba8d8b-b6f5-403e-85a0-6f4a4dd849f5"
+                                                                      }
+                                                                    ],
+                                                                    "false": [
+                                                                      {
+                                                                        "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                                        "args": {
+                                                                          "actorId": "player",
+                                                                          "operation": "right",
+                                                                          "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                          "__collapseElse": false
+                                                                        },
+                                                                        "children": {
+                                                                          "true": [
+                                                                            {
+                                                                              "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                              "args": {
+                                                                                "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                                "x": {
+                                                                                  "type": "number",
+                                                                                  "value": 1
+                                                                                },
+                                                                                "y": {
+                                                                                  "type": "number",
+                                                                                  "value": -1
+                                                                                },
+                                                                                "moveType": "horizontal",
+                                                                                "useCollisions": true,
+                                                                                "collideWith": [
+                                                                                  "walls",
+                                                                                  "actors"
+                                                                                ]
+                                                                              },
+                                                                              "id": "68541712-03d0-45bd-bbf1-6f20f02cb346"
+                                                                            }
+                                                                          ],
+                                                                          "false": [
+                                                                            {
+                                                                              "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                              "args": {
+                                                                                "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                                "x": {
+                                                                                  "type": "number",
+                                                                                  "value": 0
+                                                                                },
+                                                                                "y": {
+                                                                                  "type": "number",
+                                                                                  "value": -1
+                                                                                },
+                                                                                "moveType": "horizontal",
+                                                                                "useCollisions": true,
+                                                                                "collideWith": [
+                                                                                  "walls",
+                                                                                  "actors"
+                                                                                ]
+                                                                              },
+                                                                              "id": "01e87a2e-2773-4610-bfaf-9d039c38c371"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        "id": "abbe15c3-2505-4b91-b477-2f1fe535903b"
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  "id": "9448cc43-3d4d-4036-84ab-6ac7686c0350"
+                                                                }
+                                                              ],
+                                                              "false": [
+                                                                {
+                                                                  "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                                  "args": {
+                                                                    "actorId": "player",
+                                                                    "operation": "down",
+                                                                    "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                    "__collapseElse": false
+                                                                  },
+                                                                  "children": {
+                                                                    "true": [
+                                                                      {
+                                                                        "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                                        "args": {
+                                                                          "actorId": "player",
+                                                                          "operation": "left",
+                                                                          "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                          "__collapseElse": false
+                                                                        },
+                                                                        "children": {
+                                                                          "true": [
+                                                                            {
+                                                                              "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                              "args": {
+                                                                                "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                                "x": {
+                                                                                  "type": "number",
+                                                                                  "value": -1
+                                                                                },
+                                                                                "y": {
+                                                                                  "type": "number",
+                                                                                  "value": 1
+                                                                                },
+                                                                                "moveType": "horizontal",
+                                                                                "useCollisions": true,
+                                                                                "collideWith": [
+                                                                                  "walls",
+                                                                                  "actors"
+                                                                                ]
+                                                                              },
+                                                                              "id": "d5e23042-fa49-4e39-adb9-0cecb7f658ab"
+                                                                            }
+                                                                          ],
+                                                                          "false": [
+                                                                            {
+                                                                              "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                                              "args": {
+                                                                                "actorId": "player",
+                                                                                "operation": "right",
+                                                                                "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                                "__collapseElse": false
+                                                                              },
+                                                                              "children": {
+                                                                                "true": [
+                                                                                  {
+                                                                                    "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                                    "args": {
+                                                                                      "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                                      "x": {
+                                                                                        "type": "number",
+                                                                                        "value": 1
+                                                                                      },
+                                                                                      "y": {
+                                                                                        "type": "number",
+                                                                                        "value": 1
+                                                                                      },
+                                                                                      "moveType": "horizontal",
+                                                                                      "useCollisions": true,
+                                                                                      "collideWith": [
+                                                                                        "walls",
+                                                                                        "actors"
+                                                                                      ]
+                                                                                    },
+                                                                                    "id": "8269472d-7a09-42f1-811a-b7c9375e18d6"
+                                                                                  }
+                                                                                ],
+                                                                                "false": [
+                                                                                  {
+                                                                                    "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                                    "args": {
+                                                                                      "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                                      "x": {
+                                                                                        "type": "number",
+                                                                                        "value": 0
+                                                                                      },
+                                                                                      "y": {
+                                                                                        "type": "number",
+                                                                                        "value": 1
+                                                                                      },
+                                                                                      "moveType": "horizontal",
+                                                                                      "useCollisions": true,
+                                                                                      "collideWith": [
+                                                                                        "walls",
+                                                                                        "actors"
+                                                                                      ]
+                                                                                    },
+                                                                                    "id": "8512c644-1fcd-46ed-8b18-3846168c9161"
+                                                                                  }
+                                                                                ]
+                                                                              },
+                                                                              "id": "c151dbd7-fed4-478a-bd34-e6e88c5e0879"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        "id": "ee26c528-7425-4342-a7cd-81d6bd69600e"
+                                                                      }
+                                                                    ],
+                                                                    "false": [
+                                                                      {
+                                                                        "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                                        "args": {
+                                                                          "actorId": "player",
+                                                                          "operation": "left",
+                                                                          "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                          "__collapseElse": false
+                                                                        },
+                                                                        "children": {
+                                                                          "true": [
+                                                                            {
+                                                                              "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                              "args": {
+                                                                                "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                                "x": {
+                                                                                  "type": "number",
+                                                                                  "value": -1
+                                                                                },
+                                                                                "y": {
+                                                                                  "type": "number",
+                                                                                  "value": 0
+                                                                                },
+                                                                                "moveType": "horizontal",
+                                                                                "useCollisions": true,
+                                                                                "collideWith": [
+                                                                                  "walls",
+                                                                                  "actors"
+                                                                                ]
+                                                                              },
+                                                                              "id": "46b6aedc-94ed-4091-ac3c-cb4c173be367"
+                                                                            }
+                                                                          ],
+                                                                          "false": [
+                                                                            {
+                                                                              "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                              "args": {
+                                                                                "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                                "x": {
+                                                                                  "type": "number",
+                                                                                  "value": 1
+                                                                                },
+                                                                                "y": {
+                                                                                  "type": "number",
+                                                                                  "value": 0
+                                                                                },
+                                                                                "moveType": "horizontal",
+                                                                                "useCollisions": true,
+                                                                                "collideWith": [
+                                                                                  "walls",
+                                                                                  "actors"
+                                                                                ]
+                                                                              },
+                                                                              "id": "759b11d2-49c6-42cc-92d9-c54ccfa60bb8"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        "id": "5c2f5431-d470-4ea0-a177-0d0b27a6d772"
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  "id": "e391d367-9778-404c-a093-1af382e1ed8c"
+                                                                }
+                                                              ]
+                                                            },
+                                                            "id": "84fef179-2be5-407c-b0d9-9e20b4738bb8"
+                                                          }
+                                                        ]
+                                                      },
+                                                      "id": "4534cc8d-e145-44a5-bc30-17a1358c41de"
                                                     },
                                                     {
                                                       "command": "EVENT_SET_VALUE",
@@ -450,6 +1555,13 @@
                                                         }
                                                       },
                                                       "id": "fd3c2bde-af47-4c70-813b-b994638f38f5"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_CALL_CUSTOM_EVENT",
+                                                      "args": {
+                                                        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+                                                      },
+                                                      "id": "e2cef1cb-6841-410d-926d-b00b18291b25"
                                                     }
                                                   ],
                                                   "false": [
@@ -463,6 +1575,13 @@
                                                         }
                                                       },
                                                       "id": "b3c320e8-2724-43ec-b41d-45db21498025"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_PALETTE_SET_UI",
+                                                      "args": {
+                                                        "palette": "bde394b9-4d41-4a96-98a8-4993fdad98e0"
+                                                      },
+                                                      "id": "d180b8e2-ef2d-471c-aeb2-aa73ee0620b3"
                                                     },
                                                     {
                                                       "command": "EVENT_TEXT",
@@ -497,6 +1616,91 @@
                                                         "flag16": false
                                                       },
                                                       "id": "8dd96dc4-8bf1-4571-91df-779f7e5c76d3"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_PALETTE_SET_UI",
+                                                      "args": {
+                                                        "palette": "58dbb041-8cdc-4b9c-bb50-efb7d518ce65"
+                                                      },
+                                                      "id": "6a4d4a99-2202-43b8-afe8-7d15bedd683f"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_TEXT",
+                                                      "args": {
+                                                        "text": [
+                                                          "cedric: fine I \nwill leave"
+                                                        ],
+                                                        "__section": "text",
+                                                        "avatarId": "",
+                                                        "minHeight": 4,
+                                                        "maxHeight": 7,
+                                                        "textX": 1,
+                                                        "textY": 1,
+                                                        "textHeight": 5,
+                                                        "position": "bottom",
+                                                        "clearPrevious": true,
+                                                        "showFrame": "true",
+                                                        "speedIn": -1,
+                                                        "speedOut": -1,
+                                                        "closeWhen": "key",
+                                                        "closeButton": "a",
+                                                        "closeDelayTime": 0.5,
+                                                        "closeDelayFrames": 30
+                                                      },
+                                                      "id": "8244ebfd-5368-474c-b841-2669bf7529eb"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_ACTOR_MOVE_TO",
+                                                      "args": {
+                                                        "__section": "movement",
+                                                        "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                        "x": {
+                                                          "type": "number",
+                                                          "value": 40
+                                                        },
+                                                        "y": {
+                                                          "type": "property",
+                                                          "target": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                          "property": "ypos"
+                                                        },
+                                                        "collideWith": [
+                                                          "walls"
+                                                        ],
+                                                        "lockDirection": [],
+                                                        "moveType": "horizontal"
+                                                      },
+                                                      "id": "4286e897-7b7e-43fd-a70c-dab1d1ddd064"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_ACTOR_DEACTIVATE",
+                                                      "args": {
+                                                        "actorId": "6f200228-43d5-44f0-ada5-df77f097be48"
+                                                      },
+                                                      "id": "e51d091c-b9b0-4e21-83ed-bc1734423e80"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_CALL_CUSTOM_EVENT",
+                                                      "args": {
+                                                        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+                                                      },
+                                                      "id": "83d91882-2ecb-4a5b-b317-85b3f8900ef5"
+                                                    },
+                                                    {
+                                                      "command": "EVENT_SWITCH_SCENE",
+                                                      "args": {
+                                                        "sceneId": "bffe77b0-c024-4a31-b2f8-c9282a8bf820",
+                                                        "x": {
+                                                          "type": "number",
+                                                          "value": 14
+                                                        },
+                                                        "y": {
+                                                          "type": "number",
+                                                          "value": 50
+                                                        },
+                                                        "direction": "",
+                                                        "fadeSpeed": "2"
+                                                      },
+                                                      "id": "eb2a713d-6a00-4c96-9b31-1bab070cd099"
                                                     }
                                                   ]
                                                 },
@@ -525,6 +1729,13 @@
                                                   "avatarId": "c7c0844e-fc9e-48f4-8c61-80e867cc8da8"
                                                 },
                                                 "id": "4934cd9e-12e6-4f42-9737-67b7bf93338e"
+                                              },
+                                              {
+                                                "command": "EVENT_CALL_CUSTOM_EVENT",
+                                                "args": {
+                                                  "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+                                                },
+                                                "id": "4dc145cb-8735-4d13-8ded-3856281c12c2"
                                               },
                                               {
                                                 "command": "EVENT_SWITCH_SCENE",
@@ -563,6 +1774,502 @@
                                       }
                                     },
                                     "id": "9624498b-4f7c-413a-b2d8-009d7d0d1b8f"
+                                  },
+                                  {
+                                    "command": "EVENT_SET_TIMER_SCRIPT",
+                                    "args": {
+                                      "duration": 0.125,
+                                      "frames": 30,
+                                      "__scriptTabs": "end",
+                                      "__collapse": false,
+                                      "timer": 2
+                                    },
+                                    "children": {
+                                      "script": [
+                                        {
+                                          "command": "EVENT_INC_VALUE",
+                                          "args": {
+                                            "variable": "52"
+                                          },
+                                          "id": "ad9a4f0b-c4e6-4bdc-b7c9-c1dd601613df"
+                                        },
+                                        {
+                                          "command": "EVENT_ACTOR_GET_POSITION",
+                                          "args": {
+                                            "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                            "vectorX": "42",
+                                            "vectorY": "43"
+                                          },
+                                          "id": "1eb35d52-f2b2-45a5-a834-e86fac597ca2"
+                                        },
+                                        {
+                                          "command": "EVENT_SWITCH",
+                                          "args": {
+                                            "variable": "52",
+                                            "choices": 3,
+                                            "__collapseCase0": false,
+                                            "value0": {
+                                              "type": "number",
+                                              "value": 1
+                                            },
+                                            "__collapseCase1": false,
+                                            "value1": {
+                                              "type": "number",
+                                              "value": 15
+                                            },
+                                            "__collapseCase2": false,
+                                            "value2": {
+                                              "type": "number",
+                                              "value": 60
+                                            },
+                                            "__collapseCase3": false,
+                                            "value3": {
+                                              "type": "number",
+                                              "value": 4
+                                            },
+                                            "__collapseCase4": false,
+                                            "value4": {
+                                              "type": "number",
+                                              "value": 5
+                                            },
+                                            "__collapseCase5": false,
+                                            "value5": {
+                                              "type": "number",
+                                              "value": 6
+                                            },
+                                            "__collapseCase6": false,
+                                            "value6": {
+                                              "type": "number",
+                                              "value": 7
+                                            },
+                                            "__collapseCase7": false,
+                                            "value7": {
+                                              "type": "number",
+                                              "value": 8
+                                            },
+                                            "__collapseCase8": false,
+                                            "value8": {
+                                              "type": "number",
+                                              "value": 9
+                                            },
+                                            "__collapseCase9": false,
+                                            "value9": {
+                                              "type": "number",
+                                              "value": 10
+                                            },
+                                            "__collapseCase10": false,
+                                            "value10": {
+                                              "type": "number",
+                                              "value": 11
+                                            },
+                                            "__collapseCase11": false,
+                                            "value11": {
+                                              "type": "number",
+                                              "value": 12
+                                            },
+                                            "__collapseCase12": false,
+                                            "value12": {
+                                              "type": "number",
+                                              "value": 13
+                                            },
+                                            "__collapseCase13": false,
+                                            "value13": {
+                                              "type": "number",
+                                              "value": 14
+                                            },
+                                            "__collapseCase14": false,
+                                            "value14": {
+                                              "type": "number",
+                                              "value": 15
+                                            },
+                                            "__collapseCase15": false,
+                                            "value15": {
+                                              "type": "number",
+                                              "value": 16
+                                            },
+                                            "__collapseElse": false,
+                                            "__collapse": false
+                                          },
+                                          "children": {
+                                            "true0": [
+                                              {
+                                                "command": "EVENT_INC_VALUE",
+                                                "args": {
+                                                  "variable": "52"
+                                                },
+                                                "id": "fdb6624b-c8a9-45c2-bb54-50f2e318af6b"
+                                              }
+                                            ],
+                                            "true1": [
+                                              {
+                                                "command": "EVENT_INC_VALUE",
+                                                "args": {
+                                                  "variable": "52"
+                                                },
+                                                "id": "895dd4dc-d5da-4163-8ddf-b97a8e2c94f6"
+                                              },
+                                              {
+                                                "command": "EVENT_LAUNCH_PROJECTILE",
+                                                "args": {
+                                                  "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+                                                  "spriteStateId": "",
+                                                  "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                  "x": 0,
+                                                  "y": 0,
+                                                  "otherActorId": "$self$",
+                                                  "direction": "right",
+                                                  "angle": 0,
+                                                  "angleVariable": "L0",
+                                                  "directionType": "actor",
+                                                  "initialOffset": 16,
+                                                  "speed": 2,
+                                                  "animSpeed": 15,
+                                                  "lifeTime": 0.1,
+                                                  "loopAnim": true,
+                                                  "destroyOnHit": true,
+                                                  "collisionGroup": "2",
+                                                  "collisionMask": [
+                                                    "player"
+                                                  ],
+                                                  "__section": "source"
+                                                },
+                                                "id": "017faf42-0b46-4a78-bea4-7b91a469dd09"
+                                              },
+                                              {
+                                                "command": "EVENT_SOUND_PLAY_EFFECT",
+                                                "args": {
+                                                  "type": "9611abd5-7920-4d3b-8fbb-d392d917f075",
+                                                  "priority": "medium",
+                                                  "pitch": 4,
+                                                  "frequency": 200,
+                                                  "duration": 0.5,
+                                                  "wait": true,
+                                                  "effect": 0
+                                                },
+                                                "id": "c4192cbf-d677-4493-b0cd-81b00fffe066"
+                                              }
+                                            ],
+                                            "true2": [
+                                              {
+                                                "command": "EVENT_SET_VALUE",
+                                                "args": {
+                                                  "variable": "52",
+                                                  "value": {
+                                                    "type": "number",
+                                                    "value": 0
+                                                  }
+                                                },
+                                                "id": "31daff95-efb1-41b2-bd80-ee535e3b06cd"
+                                              }
+                                            ],
+                                            "true3": [],
+                                            "true4": [],
+                                            "true5": [],
+                                            "true6": [],
+                                            "true7": [],
+                                            "true8": [],
+                                            "true9": [],
+                                            "true10": [],
+                                            "true11": [],
+                                            "true12": [],
+                                            "true13": [],
+                                            "true14": [],
+                                            "true15": [],
+                                            "false": [
+                                              {
+                                                "command": "EVENT_INC_VALUE",
+                                                "args": {
+                                                  "variable": "52"
+                                                },
+                                                "id": "d3bd8a9b-d0dc-4274-be65-ecb0229bd827"
+                                              }
+                                            ]
+                                          },
+                                          "id": "4c6693cd-96a7-4e27-ae23-07db12acca01"
+                                        },
+                                        {
+                                          "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                          "args": {
+                                            "actorId": "player",
+                                            "operation": "up",
+                                            "otherActorId": "$self$",
+                                            "__collapseElse": false
+                                          },
+                                          "children": {
+                                            "true": [
+                                              {
+                                                "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                "args": {
+                                                  "actorId": "player",
+                                                  "operation": "left",
+                                                  "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                  "__collapseElse": false
+                                                },
+                                                "children": {
+                                                  "true": [
+                                                    {
+                                                      "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                      "args": {
+                                                        "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                        "x": {
+                                                          "type": "number",
+                                                          "value": -1
+                                                        },
+                                                        "y": {
+                                                          "type": "number",
+                                                          "value": -1
+                                                        },
+                                                        "moveType": "horizontal",
+                                                        "useCollisions": true,
+                                                        "collideWith": [
+                                                          "walls",
+                                                          "actors"
+                                                        ]
+                                                      },
+                                                      "id": "f4eac229-b585-4416-b0ef-106c0939a502"
+                                                    }
+                                                  ],
+                                                  "false": [
+                                                    {
+                                                      "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                      "args": {
+                                                        "actorId": "player",
+                                                        "operation": "right",
+                                                        "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                        "__collapseElse": false
+                                                      },
+                                                      "children": {
+                                                        "true": [
+                                                          {
+                                                            "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                            "args": {
+                                                              "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "x": {
+                                                                "type": "number",
+                                                                "value": 1
+                                                              },
+                                                              "y": {
+                                                                "type": "number",
+                                                                "value": -1
+                                                              },
+                                                              "moveType": "horizontal",
+                                                              "useCollisions": true,
+                                                              "collideWith": [
+                                                                "walls",
+                                                                "actors"
+                                                              ]
+                                                            },
+                                                            "id": "c7e99498-fd7c-4175-941e-0faf1c078202"
+                                                          }
+                                                        ],
+                                                        "false": [
+                                                          {
+                                                            "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                            "args": {
+                                                              "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "x": {
+                                                                "type": "number",
+                                                                "value": 0
+                                                              },
+                                                              "y": {
+                                                                "type": "number",
+                                                                "value": -1
+                                                              },
+                                                              "moveType": "horizontal",
+                                                              "useCollisions": true,
+                                                              "collideWith": [
+                                                                "walls",
+                                                                "actors"
+                                                              ]
+                                                            },
+                                                            "id": "f6bfe359-0ec9-40f9-8c90-8ee1f91614a2"
+                                                          }
+                                                        ]
+                                                      },
+                                                      "id": "061f2e15-2251-4ac2-9fcd-8039729b159a"
+                                                    }
+                                                  ]
+                                                },
+                                                "id": "b48107dd-56a1-4e47-b119-f561cb398539"
+                                              }
+                                            ],
+                                            "false": [
+                                              {
+                                                "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                "args": {
+                                                  "actorId": "player",
+                                                  "operation": "down",
+                                                  "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                  "__collapseElse": false
+                                                },
+                                                "children": {
+                                                  "true": [
+                                                    {
+                                                      "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                      "args": {
+                                                        "actorId": "player",
+                                                        "operation": "left",
+                                                        "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                        "__collapseElse": false
+                                                      },
+                                                      "children": {
+                                                        "true": [
+                                                          {
+                                                            "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                            "args": {
+                                                              "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "x": {
+                                                                "type": "number",
+                                                                "value": -1
+                                                              },
+                                                              "y": {
+                                                                "type": "number",
+                                                                "value": 1
+                                                              },
+                                                              "moveType": "horizontal",
+                                                              "useCollisions": true,
+                                                              "collideWith": [
+                                                                "walls",
+                                                                "actors"
+                                                              ]
+                                                            },
+                                                            "id": "5f53b35c-572b-4ca6-8c84-513d20f9c464"
+                                                          }
+                                                        ],
+                                                        "false": [
+                                                          {
+                                                            "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                            "args": {
+                                                              "actorId": "player",
+                                                              "operation": "right",
+                                                              "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "__collapseElse": false
+                                                            },
+                                                            "children": {
+                                                              "true": [
+                                                                {
+                                                                  "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                  "args": {
+                                                                    "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                    "x": {
+                                                                      "type": "number",
+                                                                      "value": 1
+                                                                    },
+                                                                    "y": {
+                                                                      "type": "number",
+                                                                      "value": 1
+                                                                    },
+                                                                    "moveType": "horizontal",
+                                                                    "useCollisions": true,
+                                                                    "collideWith": [
+                                                                      "walls",
+                                                                      "actors"
+                                                                    ]
+                                                                  },
+                                                                  "id": "1bf016e7-5b08-4be0-88c4-0773431d2f91"
+                                                                }
+                                                              ],
+                                                              "false": [
+                                                                {
+                                                                  "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                                  "args": {
+                                                                    "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                                    "x": {
+                                                                      "type": "number",
+                                                                      "value": 0
+                                                                    },
+                                                                    "y": {
+                                                                      "type": "number",
+                                                                      "value": 1
+                                                                    },
+                                                                    "moveType": "horizontal",
+                                                                    "useCollisions": true,
+                                                                    "collideWith": [
+                                                                      "walls",
+                                                                      "actors"
+                                                                    ]
+                                                                  },
+                                                                  "id": "2ce85bd2-b392-4fb6-ac16-5524038d00a2"
+                                                                }
+                                                              ]
+                                                            },
+                                                            "id": "74657e52-fdc4-4505-a79e-369cfd71a5aa"
+                                                          }
+                                                        ]
+                                                      },
+                                                      "id": "7693512c-a981-4842-9d00-1847fd78ed10"
+                                                    }
+                                                  ],
+                                                  "false": [
+                                                    {
+                                                      "command": "EVENT_IF_ACTOR_RELATIVE_TO_ACTOR",
+                                                      "args": {
+                                                        "actorId": "player",
+                                                        "operation": "left",
+                                                        "otherActorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                        "__collapseElse": false
+                                                      },
+                                                      "children": {
+                                                        "true": [
+                                                          {
+                                                            "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                            "args": {
+                                                              "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "x": {
+                                                                "type": "number",
+                                                                "value": -1
+                                                              },
+                                                              "y": {
+                                                                "type": "number",
+                                                                "value": 0
+                                                              },
+                                                              "moveType": "horizontal",
+                                                              "useCollisions": true,
+                                                              "collideWith": [
+                                                                "walls",
+                                                                "actors"
+                                                              ]
+                                                            },
+                                                            "id": "524eb9d5-460e-4949-8d0e-103048c31e25"
+                                                          }
+                                                        ],
+                                                        "false": [
+                                                          {
+                                                            "command": "EVENT_ACTOR_MOVE_RELATIVE",
+                                                            "args": {
+                                                              "actorId": "6f200228-43d5-44f0-ada5-df77f097be48",
+                                                              "x": {
+                                                                "type": "number",
+                                                                "value": 1
+                                                              },
+                                                              "y": {
+                                                                "type": "number",
+                                                                "value": 0
+                                                              },
+                                                              "moveType": "horizontal",
+                                                              "useCollisions": true,
+                                                              "collideWith": [
+                                                                "walls",
+                                                                "actors"
+                                                              ]
+                                                            },
+                                                            "id": "fb60e992-1563-461d-ae4a-68588ede029b"
+                                                          }
+                                                        ]
+                                                      },
+                                                      "id": "8a48052f-a5f9-4b77-9b5b-05017f64fe43"
+                                                    }
+                                                  ]
+                                                },
+                                                "id": "3e7ed66a-6aba-423c-8e9c-a644d6a07e6f"
+                                              }
+                                            ]
+                                          },
+                                          "id": "3d9bec80-f030-414c-a35d-ad0a257cc533"
+                                        }
+                                      ]
+                                    },
+                                    "id": "faf6ffdb-c393-4af5-ba4f-37875ed20cdc"
                                   },
                                   {
                                     "command": "EVENT_SET_VALUE",

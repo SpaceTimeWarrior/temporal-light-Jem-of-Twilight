@@ -1,411 +1,584 @@
 {
   "_resourceType": "actor",
-  "id": "913f7d20-639c-4be5-9907-1b3b9c92c686",
-  "_index": 1,
-  "symbol": "actor_726",
+  "id": "d0fe4f16-4279-48cb-9eef-efc2e5d2c0e7",
+  "_index": 0,
+  "symbol": "actor_727",
   "prefabId": "",
   "name": "",
-  "x": 4,
-  "y": 1,
+  "coordinateType": "tiles",
+  "x": 132,
+  "y": 9,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "46d001e2-75f4-4bfc-b3a1-426edcc97aa6",
+  "spriteSheetId": "552b6ae8-ffad-48cf-b0a4-2da500988584",
   "paletteId": "",
-  "direction": "down",
+  "direction": "left",
   "moveSpeed": 1,
-  "animSpeed": 255,
-  "isPinned": true,
-  "persistent": true,
-  "collisionGroup": "",
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "1",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
   "script": [],
-  "startScript": [],
-  "updateScript": [
+  "startScript": [
     {
       "command": "EVENT_IF",
       "args": {
-        "variable": "31",
-        "operator": "==",
-        "comparator": 1,
+        "variable": "38",
+        "operator": ">=",
+        "comparator": 20,
         "__collapseElse": true,
         "condition": {
-          "type": "eq",
+          "type": "gte",
           "valueA": {
             "type": "variable",
-            "value": "31"
+            "value": "38"
           },
           "valueB": {
             "type": "number",
-            "value": 1
+            "value": 20
           }
         }
       },
       "children": {
         "true": [
           {
-            "command": "EVENT_ACTOR_GET_POSITION",
+            "command": "EVENT_IF",
             "args": {
-              "actorId": "player",
-              "vectorX": "L0",
-              "vectorY": "L1",
-              "units": "pixels"
-            },
-            "id": "0951c67a-af5c-450b-bc4c-1c9fc69f86e7"
-          },
-          {
-            "command": "EVENT_VARIABLE_MATH_EVALUATE",
-            "args": {
-              "variable": "L0",
-              "expression": "$L0$%8",
-              "__collapse": false
-            },
-            "id": "a7c5b98e-d330-4deb-bd63-c1ec340b6782"
-          },
-          {
-            "command": "EVENT_VARIABLE_MATH_EVALUATE",
-            "args": {
-              "variable": "L1",
-              "expression": "$L1$%8"
-            },
-            "id": "9100c4e9-a268-41c7-bb47-90bd3f1120ef"
-          },
-          {
-            "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-            "args": {
-              "actorId": "player",
-              "speed": 1.5
-            },
-            "id": "3737fb11-3e18-4ff2-a814-081cf907cb8f"
-          },
-          {
-            "command": "EVENT_IF_ACTOR_DIRECTION",
-            "args": {
-              "actorId": "player",
-              "direction": {
-                "type": "direction",
-                "value": "up"
-              },
-              "__collapseElse": false
+              "variable": "38",
+              "operator": ">=",
+              "comparator": 60,
+              "__collapseElse": false,
+              "condition": {
+                "type": "gte",
+                "valueA": {
+                  "type": "variable",
+                  "value": "38"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 60
+                }
+              }
             },
             "children": {
               "true": [
                 {
-                  "command": "EVENT_IF",
+                  "command": "EVENT_SET_VALUE",
                   "args": {
-                    "variable": "L1",
-                    "operator": "==",
-                    "comparator": "0",
-                    "__collapseElse": false,
-                    "__collapse": false,
-                    "condition": {
-                      "type": "eq",
-                      "valueA": {
-                        "type": "variable",
-                        "value": "L1"
-                      },
-                      "valueB": {
-                        "type": "number",
-                        "value": 0
-                      }
+                    "variable": "34",
+                    "value": {
+                      "type": "number",
+                      "value": 100
                     }
                   },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_IF",
-                        "args": {
-                          "variable": "8",
-                          "__collapseElse": false,
-                          "__collapse": false,
-                          "condition": {
-                            "type": "variable",
-                            "value": "8"
-                          }
-                        },
-                        "children": {
-                          "true": [
-                            {
-                              "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                              "args": {
-                                "actorId": "player",
-                                "speed": 2
-                              },
-                              "id": "5b91a69e-4310-497c-948b-dc00b59c6f91"
-                            },
-                            {
-                              "command": "EVENT_SET_VALUE",
-                              "args": {
-                                "variable": "31",
-                                "value": {
-                                  "type": "number",
-                                  "value": 0
-                                }
-                              },
-                              "id": "ec0925e3-c6fd-4e1e-96de-f3eb77539af8"
-                            }
-                          ],
-                          "false": [
-                            {
-                              "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                              "args": {
-                                "actorId": "player",
-                                "speed": 1
-                              },
-                              "id": "c31e0ece-0bee-41de-9533-d2fdf7d0f3c7"
-                            },
-                            {
-                              "command": "EVENT_SET_VALUE",
-                              "args": {
-                                "variable": "31",
-                                "value": {
-                                  "type": "number",
-                                  "value": 0
-                                }
-                              },
-                              "id": "8db620c1-d335-4eac-a7b4-13a58fc288c3"
-                            }
-                          ]
-                        },
-                        "id": "bbdb51c3-6926-4be3-a7eb-ba8dbdaa2b04"
-                      }
-                    ],
-                    "false": []
-                  },
-                  "id": "c921cd0a-5e03-44dc-b2e2-500c076a52e3"
+                  "id": "68a963d3-057f-47fd-8f4a-9198bd037d67"
                 }
               ],
               "false": [
                 {
-                  "command": "EVENT_IF_ACTOR_DIRECTION",
+                  "command": "EVENT_SET_VALUE",
                   "args": {
-                    "actorId": "player",
-                    "direction": {
-                      "type": "direction",
-                      "value": "down"
-                    },
-                    "__collapseElse": false,
-                    "variable": "L1",
-                    "operator": "==",
-                    "comparator": "0",
-                    "__collapse": false
+                    "variable": "34",
+                    "value": {
+                      "type": "number",
+                      "value": 60
+                    }
                   },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_IF",
-                        "args": {
-                          "variable": "L1",
-                          "operator": "==",
-                          "comparator": "0",
-                          "__collapseElse": false,
-                          "__collapse": true,
-                          "condition": {
-                            "type": "eq",
-                            "valueA": {
-                              "type": "variable",
-                              "value": "L1"
-                            },
-                            "valueB": {
-                              "type": "number",
-                              "value": 0
-                            }
-                          }
-                        },
-                        "children": {
-                          "true": [
-                            {
-                              "command": "EVENT_IF",
-                              "args": {
-                                "variable": "8",
-                                "__collapseElse": true,
-                                "__collapse": true,
-                                "condition": {
-                                  "type": "variable",
-                                  "value": "8"
-                                }
-                              },
-                              "children": {
-                                "true": [
-                                  {
-                                    "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                                    "args": {
-                                      "actorId": "player",
-                                      "speed": 2
-                                    },
-                                    "id": "9b970cd3-9534-4eb2-9898-21b1257593fd"
-                                  },
-                                  {
-                                    "command": "EVENT_SET_VALUE",
-                                    "args": {
-                                      "variable": "31",
-                                      "value": {
-                                        "type": "number",
-                                        "value": 0
-                                      }
-                                    },
-                                    "id": "b7745547-2f5a-4e69-b9f6-adc81030178e"
-                                  }
-                                ],
-                                "false": [
-                                  {
-                                    "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                                    "args": {
-                                      "actorId": "player",
-                                      "speed": 1
-                                    },
-                                    "id": "1006805c-8a94-470b-95e5-b0b77bf1d621"
-                                  },
-                                  {
-                                    "command": "EVENT_SET_VALUE",
-                                    "args": {
-                                      "variable": "31",
-                                      "value": {
-                                        "type": "number",
-                                        "value": 0
-                                      }
-                                    },
-                                    "id": "0aecd590-152d-43db-a6d1-ed666c2f9877"
-                                  }
-                                ]
-                              },
-                              "id": "e15f8469-f9dd-4a7b-83ca-3baeb9d1d46f"
-                            }
-                          ],
-                          "false": []
-                        },
-                        "id": "d4af411e-584d-4d94-8e21-d0d1ba664bfe"
-                      }
-                    ],
-                    "false": [
-                      {
-                        "command": "EVENT_IF",
-                        "args": {
-                          "variable": "L0",
-                          "operator": "==",
-                          "comparator": "0",
-                          "__collapseElse": false,
-                          "__collapse": false,
-                          "condition": {
-                            "type": "eq",
-                            "valueA": {
-                              "type": "variable",
-                              "value": "L0"
-                            },
-                            "valueB": {
-                              "type": "number",
-                              "value": 0
-                            }
-                          }
-                        },
-                        "children": {
-                          "true": [
-                            {
-                              "command": "EVENT_IF",
-                              "args": {
-                                "variable": "8",
-                                "__collapseElse": false,
-                                "__collapse": false,
-                                "condition": {
-                                  "type": "variable",
-                                  "value": "8"
-                                }
-                              },
-                              "children": {
-                                "true": [
-                                  {
-                                    "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                                    "args": {
-                                      "actorId": "player",
-                                      "speed": 2
-                                    },
-                                    "id": "f546bbc9-22eb-4f57-8ab1-f77e64f4955c"
-                                  },
-                                  {
-                                    "command": "EVENT_SET_VALUE",
-                                    "args": {
-                                      "variable": "31",
-                                      "value": {
-                                        "type": "number",
-                                        "value": 0
-                                      }
-                                    },
-                                    "id": "ff7235c0-9651-432f-bfff-7b8856fcbd07"
-                                  }
-                                ],
-                                "false": [
-                                  {
-                                    "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                                    "args": {
-                                      "actorId": "player",
-                                      "speed": 1
-                                    },
-                                    "id": "276e8c12-cdbc-4ce5-849c-b8dfa404849d"
-                                  },
-                                  {
-                                    "command": "EVENT_SET_VALUE",
-                                    "args": {
-                                      "variable": "31",
-                                      "value": {
-                                        "type": "number",
-                                        "value": 0
-                                      }
-                                    },
-                                    "id": "96a3c88d-8c82-4691-b263-c08c5581d0f2"
-                                  }
-                                ]
-                              },
-                              "id": "d958b46d-2bf8-4d24-84d6-da117f302459"
-                            }
-                          ],
-                          "false": []
-                        },
-                        "id": "45e8c88c-d1fd-4fef-861c-cc966458de86"
-                      }
-                    ]
-                  },
-                  "id": "5f293a8b-9a0b-4cd5-bac4-28a71ce15e42"
+                  "id": "066cedf5-c8bb-4ee2-b923-13eea548193b"
                 }
               ]
             },
-            "id": "3bd09e3d-9e10-4395-acd8-0bbbb019c8d5"
+            "id": "5a82fe91-a1bb-46ba-b74c-0a76936820d1"
           }
         ],
         "false": []
       },
-      "id": "dad0ee88-5eda-4f0d-8fff-e43a16c344e1"
+      "id": "6d2a37f2-17d4-4a56-b556-66d7fbbe9082"
     },
     {
       "command": "EVENT_SET_VALUE",
       "args": {
-        "variable": "L0",
+        "variable": "34",
         "value": {
-          "type": "variable",
-          "value": "6"
+          "type": "number",
+          "value": 20
         }
       },
-      "id": "4b280e01-4f25-47c2-bf36-800e0177190a"
-    },
-    {
-      "command": "EVENT_VARIABLE_MATH_EVALUATE",
-      "args": {
-        "variable": "L0",
-        "expression": "$06$%10"
-      },
-      "id": "262c6ce0-6ba5-4e97-aa55-024b37ba609f"
-    },
-    {
-      "command": "EVENT_ACTOR_SET_FRAME",
-      "args": {
-        "actorId": "$self$",
-        "frame": {
-          "type": "variable",
-          "value": "L0"
-        }
-      },
-      "id": "a1bbcb1c-447a-42b4-ba33-9bb46dc72065"
+      "id": "10c2fa27-2cc2-463a-8660-c9d0d1caac72"
     }
   ],
-  "hit1Script": [],
-  "hit2Script": [],
-  "hit3Script": []
+  "updateScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "variable": "41",
+        "__collapseElse": true,
+        "__collapse": false,
+        "condition": {
+          "type": "variable",
+          "value": "41"
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_TIMER_SCRIPT",
+            "args": {
+              "duration": 0.5,
+              "frames": 30,
+              "__scriptTabs": "end",
+              "timer": 2
+            },
+            "children": {
+              "script": [
+                {
+                  "command": "EVENT_LOAD_PROJECTILE_SLOT",
+                  "args": {
+                    "__section": "projectile",
+                    "slot": 1,
+                    "spriteSheetId": "f87699b0-31c9-4e06-9a53-164bc85d4d02",
+                    "spriteStateId": "",
+                    "speed": 2,
+                    "animSpeed": 15,
+                    "lifeTime": 1,
+                    "initialOffset": 0,
+                    "loopAnim": true,
+                    "destroyOnHit": true,
+                    "collisionGroup": "3",
+                    "collisionMask": [
+                      "1",
+                      "player"
+                    ]
+                  },
+                  "id": "1a6a1f07-8a67-4ff2-a424-16420a37e8d5"
+                },
+                {
+                  "command": "EVENT_LAUNCH_PROJECTILE_SLOT",
+                  "args": {
+                    "__section": "source",
+                    "actorId": "$self$",
+                    "x": -20,
+                    "y": 0,
+                    "directionType": "direction",
+                    "otherActorId": "$self$",
+                    "direction": "left",
+                    "angle": 0,
+                    "angleVariable": "L0",
+                    "targetActorId": "$self$",
+                    "slot": 1
+                  },
+                  "id": "2181b75a-14cf-4ce6-85bb-200ab1fcdca1"
+                },
+                {
+                  "command": "EVENT_LAUNCH_PROJECTILE_SLOT",
+                  "args": {
+                    "__section": "source",
+                    "actorId": "$self$",
+                    "x": -20,
+                    "y": -16,
+                    "directionType": "direction",
+                    "otherActorId": "$self$",
+                    "direction": "left",
+                    "angle": 0,
+                    "angleVariable": "L0",
+                    "targetActorId": "$self$",
+                    "slot": 1
+                  },
+                  "id": "0682aae9-d859-4cf2-ae67-e1f35a9aeff3"
+                }
+              ]
+            },
+            "id": "3edf53a4-56d2-47b8-8982-891fa93a8c35"
+          },
+          {
+            "command": "EVENT_TIMER_RESTART",
+            "args": {
+              "timer": 2
+            },
+            "id": "cd08d836-5f4e-4ca3-b62a-256f193473ca"
+          }
+        ],
+        "false": []
+      },
+      "id": "059d1f2c-550c-4745-80aa-d550db3596a4"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 0.4
+        },
+        "frames": {
+          "type": "number",
+          "value": 30
+        }
+      },
+      "id": "6a40b877-4647-4a39-a568-22c0d0f3e2aa"
+    },
+    {
+      "command": "EVENT_ACTOR_MOVE_TO",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "property",
+          "target": "$self$",
+          "property": "xpos"
+        },
+        "y": {
+          "type": "property",
+          "target": "player",
+          "property": "ypos"
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "collideWith": []
+      },
+      "id": "aa63e46f-fc23-4703-9c90-254f582b72e2"
+    }
+  ],
+  "hit1Script": [
+    {
+      "command": "EVENT_DEC_VALUE",
+      "args": {
+        "variable": "34"
+      },
+      "id": "467c52b8-c08a-474b-afe2-268bcb07deb2"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "596ac62e-930e-4b3f-ad70-cdb0e5c05f9a",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 0
+      },
+      "id": "d358ac2b-f90d-4fe5-b8e1-9b8719798549"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "variable": "34",
+        "operator": "==",
+        "comparator": "0",
+        "__collapseElse": true,
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "34"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+            },
+            "id": "3bf4dbc3-03dc-4f17-b67d-3d70bec127cc"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Congratulations\nyou beat the boss\n"
+              ],
+              "avatarId": ""
+            },
+            "id": "cc11161d-0f8d-4313-a152-7cdbdfd0f9da"
+          },
+          {
+            "command": "EVENT_VARIABLE_MATH_EVALUATE",
+            "args": {
+              "variable": "38",
+              "expression": "$38$ + 5"
+            },
+            "id": "53faeaef-c0ad-4ee7-9a61-600c5c2dae44"
+          },
+          {
+            "command": "EVENT_ADD_FLAGS",
+            "args": {
+              "variable": "23",
+              "flag1": false,
+              "flag2": false,
+              "flag3": false,
+              "flag4": false,
+              "flag5": false,
+              "flag6": false,
+              "flag7": false,
+              "flag8": false,
+              "flag9": false,
+              "flag10": false,
+              "flag11": false,
+              "flag12": false,
+              "flag13": false,
+              "flag14": true,
+              "flag15": false,
+              "flag16": false
+            },
+            "id": "63fffd5d-3a41-4191-9bd8-594047f1386f"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "f8f07dc7-f2de-499d-8fc8-9306a7bc5e25",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 7
+              },
+              "direction": "right",
+              "fadeSpeed": "2"
+            },
+            "id": "ac68201e-f1c3-4e2c-a6ac-0a309e3813e1"
+          }
+        ],
+        "false": []
+      },
+      "id": "2bfe3f2c-6174-44d4-bb42-91884fdae036"
+    }
+  ],
+  "hit2Script": [
+    {
+      "command": "EVENT_DEC_VALUE",
+      "args": {
+        "variable": "34"
+      },
+      "id": "123bdaa1-92b9-4cd8-9c0d-b3403a1b83c4"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "596ac62e-930e-4b3f-ad70-cdb0e5c05f9a",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 0
+      },
+      "id": "3320acf6-979a-4324-8822-e572df647731"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "variable": "34",
+        "operator": "==",
+        "comparator": "0",
+        "__collapseElse": true,
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "34"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+            },
+            "id": "d88f1452-ec3d-4b05-b68a-afc01141190a"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Congratulations\nyou beat the boss\n"
+              ],
+              "avatarId": ""
+            },
+            "id": "739e3fbc-9277-4b13-bba8-0abcdbab8eff"
+          },
+          {
+            "command": "EVENT_VARIABLE_MATH_EVALUATE",
+            "args": {
+              "variable": "38",
+              "expression": "$38$ + 5"
+            },
+            "id": "efe0c691-cb50-4f12-8646-6eee720504cd"
+          },
+          {
+            "command": "EVENT_ADD_FLAGS",
+            "args": {
+              "variable": "23",
+              "flag1": false,
+              "flag2": false,
+              "flag3": false,
+              "flag4": false,
+              "flag5": false,
+              "flag6": false,
+              "flag7": false,
+              "flag8": false,
+              "flag9": false,
+              "flag10": false,
+              "flag11": false,
+              "flag12": false,
+              "flag13": false,
+              "flag14": true,
+              "flag15": false,
+              "flag16": false
+            },
+            "id": "522ab3f5-da93-4784-bb1b-1fa316c2cd2e"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "f8f07dc7-f2de-499d-8fc8-9306a7bc5e25",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 7
+              },
+              "direction": "right",
+              "fadeSpeed": "2"
+            },
+            "id": "a9f85e8c-d53b-462e-b691-dda350460e70"
+          }
+        ],
+        "false": []
+      },
+      "id": "8a9b072a-bc5e-40a8-b183-9f542e001ef3"
+    }
+  ],
+  "hit3Script": [
+    {
+      "command": "EVENT_DEC_VALUE",
+      "args": {
+        "variable": "34"
+      },
+      "id": "8f410acc-16b8-4efd-a081-b583efd7fac3"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "596ac62e-930e-4b3f-ad70-cdb0e5c05f9a",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 0
+      },
+      "id": "f80563f6-7882-4f19-9e1c-052c11d3a173"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "variable": "34",
+        "operator": "==",
+        "comparator": "0",
+        "__collapseElse": true,
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "34"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 0
+          }
+        },
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+            },
+            "id": "2eaa849b-bf9b-4fee-ab63-5dca1a80b58b"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Congratulations\nyou beat the boss\n"
+              ],
+              "avatarId": ""
+            },
+            "id": "1a55b850-0bcb-444d-b626-8fa1dd77b447"
+          },
+          {
+            "command": "EVENT_VARIABLE_MATH_EVALUATE",
+            "args": {
+              "variable": "38",
+              "expression": "$38$ + 5"
+            },
+            "id": "587e5da6-9620-4974-80aa-31fb18002b93"
+          },
+          {
+            "command": "EVENT_ADD_FLAGS",
+            "args": {
+              "variable": "23",
+              "flag1": false,
+              "flag2": false,
+              "flag3": false,
+              "flag4": false,
+              "flag5": false,
+              "flag6": false,
+              "flag7": false,
+              "flag8": false,
+              "flag9": false,
+              "flag10": false,
+              "flag11": false,
+              "flag12": false,
+              "flag13": false,
+              "flag14": true,
+              "flag15": false,
+              "flag16": false
+            },
+            "id": "cdf0dcc9-b8ee-40a7-9b38-0d022e44a3e9"
+          },
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "f8f07dc7-f2de-499d-8fc8-9306a7bc5e25",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 7
+              },
+              "direction": "right",
+              "fadeSpeed": "2"
+            },
+            "id": "381c9f45-78fa-4405-8203-b9d076db917d"
+          }
+        ],
+        "false": []
+      },
+      "id": "702866dc-a05d-4f38-80e0-6cbed268f1cb"
+    }
+  ]
 }

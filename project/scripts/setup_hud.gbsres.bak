@@ -1,0 +1,49 @@
+{
+  "_resourceType": "script",
+  "id": "0ace2b36-3610-4d38-95c9-e62efd7707e4",
+  "name": "setup hud",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_23",
+  "script": [
+    {
+      "command": "EVENT_OVERLAY_SET_SCANLINE_CUTOFF",
+      "args": {
+        "y": {
+          "type": "number",
+          "value": 16
+        },
+        "__collapse": true
+      },
+      "id": "fbbb1e5a-f6d8-490e-9e28-04830d5ad71e"
+    },
+    {
+      "command": "EVENT_PREP_MENU",
+      "args": {
+        "xnoverlay": 0,
+        "ynoverlay": 0,
+        "color": "black",
+        "xoverlay": 0,
+        "yoverlay": 0,
+        "overlayw": 12,
+        "overlayh": 2,
+        "xsource": 0,
+        "ysource": 0,
+        "__collapse": true
+      },
+      "id": "e3eab6c6-ed59-48a5-b8a5-660efda2a8fc"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "67",
+        "value": {
+          "type": "number",
+          "value": -42
+        }
+      },
+      "id": "73465432-6dd1-47e1-91f5-9964101def1a"
+    }
+  ]
+}

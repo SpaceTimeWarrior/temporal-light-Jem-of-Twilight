@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "8df8fbe0-103f-4926-a83d-453631f5a801",
   "_index": 188,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cc/Earth cavern 04",
   "symbol": "scene_189",
   "x": 2608,
@@ -11,6 +11,7 @@
   "height": 40,
   "backgroundId": "f377da2f-1a5d-4898-b853-4a48df11cf18",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "6edf6d2c-4c6c-4775-b858-2c466d267f04",
     "e9762a21-0f64-4322-820e-c8c0c53403bd",
@@ -27,9 +28,17 @@
   ],
   "autoFadeSpeed": 1,
   "autoFadeEventCollapse": true,
-  "script": [],
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
+      },
+      "id": "3ce384e5-360a-42f3-a26f-3f520c1386df"
+    }
+  ],
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "0f1f+008+0f34+008+0f34+008+0f34+008+0f34+008+0f34+008+0f21+006+0fd+008+0f9+006+0fe+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f168+"
+  "collisions": "0f1f+008+0f34+008+0f34+008+0f34+008+0f34+008+0f34+008+0f21+006+0fc+1a!008+16!0f8+006+0fe+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f8+0034+0f168+"
 }

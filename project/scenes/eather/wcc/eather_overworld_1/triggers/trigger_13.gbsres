@@ -1,14 +1,14 @@
 {
   "_resourceType": "trigger",
-  "id": "dced95fe-c17c-493d-ba00-b1fa4941bb4e",
+  "id": "ccff78ad-4339-4ab8-9a17-18dd9c60bf2d",
   "_index": 12,
-  "symbol": "trigger_118",
+  "symbol": "trigger_441",
   "prefabId": "",
   "name": "",
-  "x": 16,
-  "y": 106,
-  "width": 2,
-  "height": 2,
+  "x": 18,
+  "y": 101,
+  "width": 28,
+  "height": 1,
   "prefabScriptOverrides": {},
   "script": [
     {
@@ -18,7 +18,7 @@
         "operator": "==",
         "comparator": "0",
         "__collapseElse": true,
-        "__collapse": true,
+        "__collapse": false,
         "condition": {
           "type": "eq",
           "valueA": {
@@ -34,6 +34,16 @@
       "children": {
         "true": [
           {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "there is a \ninvisible \nelectric field"
+              ],
+              "avatarId": ""
+            },
+            "id": "e9ac1a73-ce24-4c52-bb95-808f5af14561"
+          },
+          {
             "command": "EVENT_SOUND_PLAY_EFFECT",
             "args": {
               "type": "267a5aeb-c890-40b1-8c48-2f9b94200578",
@@ -42,16 +52,17 @@
               "frequency": 200,
               "duration": 0.5,
               "wait": true,
-              "effect": 0
+              "effect": 0,
+              "__collapse": false
             },
-            "id": "a083c0c8-00a7-4beb-9824-ec7760ef62d9"
+            "id": "149ab2f3-3bb8-4aa0-bbfe-424b1ea67441"
           },
           {
             "command": "EVENT_CALL_CUSTOM_EVENT",
             "args": {
               "customEventId": "be5c3d4c-567f-4b11-8fee-9bae8fc5a08f"
             },
-            "id": "93807ef8-3b03-4fc3-91e0-1f08e02d821e"
+            "id": "fcda8c54-c4d4-420a-bd55-3702512ca1dc"
           },
           {
             "command": "EVENT_IF_ACTOR_DIRECTION",
@@ -79,7 +90,7 @@
                       "value": 0
                     }
                   },
-                  "id": "f90ed80a-6c4c-4008-a217-282180ba0496"
+                  "id": "c9b4ee8f-a763-4259-8292-23ecabb4bf60"
                 }
               ],
               "false": [
@@ -110,7 +121,7 @@
                           },
                           "__collapse": true
                         },
-                        "id": "2e60b6a1-1050-4c80-b034-e61f7dd5e7cf"
+                        "id": "da48377c-de13-4963-99c3-acc1ce7bc970"
                       }
                     ],
                     "false": [
@@ -140,7 +151,7 @@
                                   "value": 1
                                 }
                               },
-                              "id": "aa27fd04-cedb-4363-9754-64f72bc6ab1e"
+                              "id": "4b76a6e0-d620-494e-9157-b4fa8d2f46e8"
                             }
                           ],
                           "false": [
@@ -169,29 +180,29 @@
                                         "value": -1
                                       }
                                     },
-                                    "id": "c039b00b-b28d-4357-93a1-f5988acdd0dd"
+                                    "id": "64e3d636-65f3-4833-8228-f7e082c3a672"
                                   }
                                 ],
                                 "false": []
                               },
-                              "id": "7e9ec1f3-5eec-4cce-aeec-c3f3c2abdb5f"
+                              "id": "dbb54e3e-2173-4c99-8ab7-1f52da1c6fc7"
                             }
                           ]
                         },
-                        "id": "3d73c5b2-e8c2-4cdf-91c0-fe7eeaca95d7"
+                        "id": "701e3fb3-4b7d-4bc9-a22d-534bbda42389"
                       }
                     ]
                   },
-                  "id": "641f5f1e-4348-4884-b434-3047c38172e9"
+                  "id": "ad6a9d53-e570-40ac-a63c-85c2800de291"
                 }
               ]
             },
-            "id": "10258016-1309-4790-8f69-8df684ae711f"
+            "id": "c89e5127-f53a-4175-8417-8dbb108a71b3"
           }
         ],
         "false": []
       },
-      "id": "8e60465b-9fae-4e08-9003-3134d074eddc"
+      "id": "bd29bf6a-27d0-4c72-906b-e0580f9589d9"
     }
   ],
   "leaveScript": []

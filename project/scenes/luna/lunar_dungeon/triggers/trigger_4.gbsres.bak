@@ -16,7 +16,8 @@
       "args": {
         "variable": "23",
         "flag": 7,
-        "__collapseElse": false
+        "__collapseElse": false,
+        "__collapse": false
       },
       "children": {
         "true": [],
@@ -131,37 +132,85 @@
                     "variable": "L0",
                     "choices": 3,
                     "__collapseCase0": false,
-                    "value0": 1,
+                    "value0": {
+                      "type": "number",
+                      "value": 1
+                    },
                     "__collapseCase1": false,
-                    "value1": 2,
+                    "value1": {
+                      "type": "number",
+                      "value": 2
+                    },
                     "__collapseCase2": false,
-                    "value2": 3,
+                    "value2": {
+                      "type": "number",
+                      "value": 3
+                    },
                     "__collapseCase3": false,
-                    "value3": 4,
+                    "value3": {
+                      "type": "number",
+                      "value": 4
+                    },
                     "__collapseCase4": false,
-                    "value4": 5,
+                    "value4": {
+                      "type": "number",
+                      "value": 5
+                    },
                     "__collapseCase5": false,
-                    "value5": 6,
+                    "value5": {
+                      "type": "number",
+                      "value": 6
+                    },
                     "__collapseCase6": false,
-                    "value6": 7,
+                    "value6": {
+                      "type": "number",
+                      "value": 7
+                    },
                     "__collapseCase7": false,
-                    "value7": 8,
+                    "value7": {
+                      "type": "number",
+                      "value": 8
+                    },
                     "__collapseCase8": false,
-                    "value8": 9,
+                    "value8": {
+                      "type": "number",
+                      "value": 9
+                    },
                     "__collapseCase9": false,
-                    "value9": 10,
+                    "value9": {
+                      "type": "number",
+                      "value": 10
+                    },
                     "__collapseCase10": false,
-                    "value10": 11,
+                    "value10": {
+                      "type": "number",
+                      "value": 11
+                    },
                     "__collapseCase11": false,
-                    "value11": 12,
+                    "value11": {
+                      "type": "number",
+                      "value": 12
+                    },
                     "__collapseCase12": false,
-                    "value12": 13,
+                    "value12": {
+                      "type": "number",
+                      "value": 13
+                    },
                     "__collapseCase13": false,
-                    "value13": 14,
+                    "value13": {
+                      "type": "number",
+                      "value": 14
+                    },
                     "__collapseCase14": false,
-                    "value14": 15,
+                    "value14": {
+                      "type": "number",
+                      "value": 15
+                    },
                     "__collapseCase15": false,
-                    "value15": 16,
+                    "value15": {
+                      "type": "number",
+                      "value": 16
+                    },
                     "__collapseElse": false
                   },
                   "children": {
@@ -394,8 +443,7 @@
                         "args": {
                           "text": [
                             "Flare:I was born\nin the\nLightbringer",
-                            "palace on earth.\nand yes I was\nborn in the",
-                            "royal family."
+                            "palace on earth.\nand yes I was\nborn in the\nroyal family."
                           ],
                           "avatarId": "968ca5fb-698a-47d6-bef8-5aa576122405"
                         },
@@ -420,7 +468,7 @@
                         "command": "EVENT_TEXT",
                         "args": {
                           "text": [
-                            "Jem:was you sound\nlike you no \nlonger?"
+                            "Jem:was you \nsound like you \nare no longer?"
                           ],
                           "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
                         },
@@ -439,8 +487,8 @@
                           "text": [
                             "Flare: a corrupt\nmember of the \nsolar council",
                             "framed me for a\ncrime and forced\nmy father to ",
-                            "banish me.both \nme and my \nassistant took",
-                            "over this place."
+                            "banish me. both \nme and my \nassistant took\nover this place.",
+                            "before he \nbetrayed me"
                           ],
                           "avatarId": "968ca5fb-698a-47d6-bef8-5aa576122405"
                         },
@@ -502,7 +550,7 @@
             "command": "EVENT_TEXT",
             "args": {
               "text": [
-                "Flare: I \nintroduced myself\nbut you havent"
+                "Flare: I \nintroduced \nmyself but you \nhaven't"
               ],
               "avatarId": "968ca5fb-698a-47d6-bef8-5aa576122405"
             },
@@ -609,9 +657,9 @@
             "args": {
               "text": [
                 "Flare:\nanyways we need\nto escape.",
-                "there is a launch\npad for \nspaceships",
-                "upstairs and\ncontinue straght.\nI will follow in",
-                "case of attack."
+                "there is a \nlaunch pad for \nspaceships",
+                "upstairs and\ncontinue \nstraight.",
+                "I will follow in\ncase of attack."
               ],
               "avatarId": "968ca5fb-698a-47d6-bef8-5aa576122405"
             },
@@ -643,6 +691,13 @@
         ]
       },
       "id": "9b8bc064-47c3-495e-a3f1-b9351aae086d"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": ""
+      },
+      "id": "cae9429b-f884-4d69-ae8d-f18287eea664"
     }
   ],
   "leaveScript": []

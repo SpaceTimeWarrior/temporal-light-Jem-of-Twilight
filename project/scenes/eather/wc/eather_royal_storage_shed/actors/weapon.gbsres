@@ -5,6 +5,7 @@
   "symbol": "actor_53",
   "prefabId": "",
   "name": "weapon",
+  "coordinateType": "tiles",
   "x": 4,
   "y": 8,
   "frame": 0,
@@ -17,8 +18,18 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "f17ae257-8853-466a-aeef-9d44c136c301"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
@@ -104,6 +115,13 @@
         "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
       },
       "id": "5fdc53b6-8d0f-401f-a8cc-75e793a442e8"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "4a09e27b-41ac-4797-8604-db7e2d5666f7"
     }
   ],
   "startScript": [

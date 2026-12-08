@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "156d748e-5162-491c-bf60-8d328e603e6f",
   "_index": 70,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cc/Lightbringer palace enterance",
   "symbol": "scene_71",
   "x": 270.54761904761887,
@@ -11,6 +11,7 @@
   "height": 48,
   "backgroundId": "7ad11be3-7558-4e13-afc5-969edd42a12c",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "",
@@ -25,11 +26,32 @@
   "autoFadeSpeed": 1,
   "script": [
     {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "false"
+        }
+      },
+      "id": "ea91710c-e218-4bbc-8aef-9d068b25f7e5"
+    },
+    {
       "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
         "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
       },
       "id": "e2f59f40-74d0-4d02-b5ac-d1eef9b6e2b4"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "49",
+        "value": {
+          "type": "number",
+          "value": 201
+        }
+      },
+      "id": "1caa5853-c127-4aea-83ce-bc7863fa99f1"
     }
   ],
   "playerHit1Script": [

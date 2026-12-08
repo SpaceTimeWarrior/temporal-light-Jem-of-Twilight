@@ -1,6 +1,6 @@
 {
   "_resourceType": "actor",
-  "id": "1b6fce14-aea5-482f-8f57-3e461148c6d6",
+  "id": "ca484b31-d73a-4820-8d31-a8e13fe1a4a6",
   "name": "Save point",
   "frame": 0,
   "animate": false,
@@ -13,19 +13,30 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "_index": 12,
-  "symbol": "actor_1042",
-  "x": 35,
+  "_index": 15,
+  "symbol": "actor_119",
+  "coordinateType": "tiles",
+  "x": 75,
   "y": 21,
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "cbcf2e3c-894a-405d-8bff-bd252ea77dcc"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "55927e9f-15e9-4a52-8a48-2e72e6afa49b"
+      "id": "82dee5d5-5a3e-4e73-98b0-7eaef641d9cb"
     },
     {
       "command": "EVENT_TEXT",
@@ -35,7 +46,7 @@
         ],
         "avatarId": ""
       },
-      "id": "43c63cc6-bbdf-4349-9fae-f556ffb79b21"
+      "id": "d15a980c-7e9a-4358-a6a0-cd5b2b57ae84"
     },
     {
       "command": "EVENT_CHOICE",
@@ -44,7 +55,7 @@
         "trueText": "sleep and save",
         "falseText": "don't sleep"
       },
-      "id": "b22994d3-cc9b-42d4-b749-206713d7d753"
+      "id": "538f86bb-df89-4a8b-8fed-4dd3c488e9ea"
     },
     {
       "command": "EVENT_SET_VALUE",
@@ -55,7 +66,7 @@
           "value": 20
         }
       },
-      "id": "95bee061-eef9-40c2-8fc9-e573207eb2c2"
+      "id": "f326e9cd-bdaf-4cc1-b549-5b86d5b0f460"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -63,7 +74,7 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "5684527a-c685-4665-b887-d29d69e01e72"
+      "id": "eefb2ef5-e193-466e-8f59-15619d7203dc"
     },
     {
       "command": "EVENT_IF",
@@ -95,24 +106,31 @@
                       "value": "33"
                     }
                   },
-                  "id": "7412b838-d3e9-4738-aff9-84153e962175"
+                  "id": "d68749c6-f225-4acc-bae8-b0d3a9d1e984"
                 }
               ],
               "false": []
             },
-            "id": "5ccb70ad-299d-4414-9479-3e3b350271a1"
+            "id": "326591fa-4f51-429d-b317-885153dd5e54"
           },
           {
             "command": "EVENT_CALL_CUSTOM_EVENT",
             "args": {
               "customEventId": "0f86c7d5-dd4c-4dae-9a01-a984c776f373"
             },
-            "id": "5f18ec6f-d2a8-49ee-837c-a2c83f0dade0"
+            "id": "3718bb28-9587-46ab-b511-f406adb7407e"
           }
         ],
         "false": []
       },
-      "id": "cc0893ed-6ea1-49e3-9e31-a19e9400d892"
+      "id": "7b4168ed-423a-47c6-b825-aff55e79bcb8"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "6d354438-b663-4558-b71b-8ef8baa59457"
     }
   ],
   "startScript": [],

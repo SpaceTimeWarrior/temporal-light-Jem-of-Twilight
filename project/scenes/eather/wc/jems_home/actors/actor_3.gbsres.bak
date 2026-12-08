@@ -1,11 +1,12 @@
 {
   "_resourceType": "actor",
-  "id": "a35ebed6-a977-41c3-9465-8ff3d0d075c4",
-  "_index": 3,
-  "symbol": "actor_60",
+  "id": "e2f69b71-973e-4ef4-b10f-69bd17ce1768",
+  "_index": 2,
+  "symbol": "actor_61",
   "prefabId": "",
   "name": "",
-  "x": 6,
+  "coordinateType": "tiles",
+  "x": 15,
   "y": 11,
   "frame": 0,
   "animate": false,
@@ -17,6 +18,9 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
@@ -25,17 +29,18 @@
         "actorId": "player",
         "speed": 255
       },
-      "id": "a4aad7be-b092-409b-8809-dea4a4b90b67"
+      "id": "185bc130-24a2-497d-90d8-ae622d5705be"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "jem:\nMy sink.\n"
+          "Jem:\nMy fridge. I may\nhave leftovers.",
+          "as I will have \nroom"
         ],
-        "avatarId": ""
+        "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "ea850c88-1783-4788-9907-dfcdd426e9ab"
+      "id": "b824af4b-e8bd-434b-9e28-af588da59505"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -43,7 +48,7 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "1419b19f-47f7-4397-bf63-c7bd56346089"
+      "id": "f9b2b171-ac2c-4b81-9b88-22dd64e073e7"
     }
   ],
   "startScript": [],

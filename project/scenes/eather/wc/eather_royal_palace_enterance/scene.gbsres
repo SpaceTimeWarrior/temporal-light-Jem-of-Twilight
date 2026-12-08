@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "943d1d14-a3e9-4cc9-8760-0df47240544c",
   "_index": 41,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "eather/wc/eather royal palace enterance",
   "symbol": "scene_42",
   "x": 1512.2285156249995,
@@ -11,7 +11,17 @@
   "height": 48,
   "backgroundId": "6ed0c31d-9f79-4937-a3c8-28728dd9927e",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
-  "paletteIds": [],
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
   "spritePaletteIds": [
     "default-ui",
     "90eafb53-1bf7-4fb9-9caf-512159ebb8c0",
@@ -71,6 +81,23 @@
         ]
       },
       "id": "c9f529a4-119a-4c9e-81e0-4275b233718a"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "true"
+        }
+      },
+      "id": "1a38dae2-46d7-4b4a-881e-3778557a5815"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "086a28e1-441d-47b0-94f5-8576f4b76436"
     }
   ],
   "playerHit1Script": [],

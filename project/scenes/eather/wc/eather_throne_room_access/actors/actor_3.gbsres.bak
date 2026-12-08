@@ -1,11 +1,12 @@
 {
   "_resourceType": "actor",
-  "id": "1fc44bf4-1ff1-4eb4-ad4f-f1420eabe930",
-  "_index": 4,
-  "symbol": "actor_109",
+  "id": "81965c34-bfb4-44de-ae0b-b12047a5f833",
+  "_index": 3,
+  "symbol": "actor_108",
   "prefabId": "",
   "name": "",
-  "x": 14,
+  "coordinateType": "tiles",
+  "x": 9,
   "y": 30,
   "frame": 0,
   "animate": false,
@@ -17,26 +18,36 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "dd991965-0b08-4ae2-8cd3-571578f2c256"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "5ed13238-0cdd-4ddc-98b3-6e9b11724135"
+      "id": "c5f8fcf4-ce8b-4139-b38c-e0c323a13b19"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
           "Robot Guard:\nIdentity Princess \nJem Wolfsbane ",
-          "Audiance\nautomatically\ngranted"
+          "Audience\nautomatically\ngranted"
         ],
         "avatarId": ""
       },
-      "id": "b2f970bc-6747-457d-829f-f6d58c05bc48"
+      "id": "fbd14fe4-5d6d-4a32-94c7-e1b09991e6a2"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -44,7 +55,14 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "e94f2fd7-d942-491d-aff7-0cedcdfa0126"
+      "id": "4a50926e-f99e-4cc2-9e57-f6b12c3359f8"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "41e351a8-88e5-4889-b9d9-80122f4da56d"
     }
   ],
   "startScript": [
@@ -53,7 +71,7 @@
       "args": {
         "actorId": "$self$"
       },
-      "id": "84dcfcd1-c811-4845-93fa-98c43508ae0c"
+      "id": "3b21cab3-4990-4188-9ef6-2b0641c30139"
     }
   ],
   "updateScript": [],

@@ -3,8 +3,9 @@
   "id": "f49a0d70-f87f-4e08-8d6d-140819ea7ac6",
   "_index": 6,
   "symbol": "actor_489",
-  "prefabId": "",
+  "prefabId": "30bfc88a-c79f-4c25-bdae-771ed8506670",
   "name": "HP10",
+  "coordinateType": "tiles",
   "x": 2,
   "y": 1,
   "frame": 0,
@@ -17,6 +18,7 @@
   "isPinned": true,
   "persistent": true,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
   "script": [],
   "startScript": [
@@ -215,7 +217,11 @@
                 "value": "43"
               },
               "moveType": "horizontal",
-              "useCollisions": true
+              "useCollisions": true,
+              "collideWith": [
+                "walls",
+                "actors"
+              ]
             },
             "id": "99104312-4925-48b5-8747-9168c8212549"
           },
@@ -394,7 +400,11 @@
                 "value": "43"
               },
               "moveType": "horizontal",
-              "useCollisions": true
+              "useCollisions": true,
+              "collideWith": [
+                "walls",
+                "actors"
+              ]
             },
             "id": "7d7701fc-4d53-477c-a3ae-c1fbe37f9599"
           }
@@ -611,7 +621,11 @@
                       "value": "43"
                     },
                     "moveType": "horizontal",
-                    "useCollisions": true
+                    "useCollisions": true,
+                    "collideWith": [
+                      "walls",
+                      "actors"
+                    ]
                   },
                   "id": "e687dc71-74fc-4680-b654-2df2a080ce5f"
                 },
@@ -790,7 +804,11 @@
                       "value": "43"
                     },
                     "moveType": "horizontal",
-                    "useCollisions": true
+                    "useCollisions": true,
+                    "collideWith": [
+                      "walls",
+                      "actors"
+                    ]
                   },
                   "id": "7a3b69b1-9438-4a72-9f4b-9cce4c7edfad"
                 }

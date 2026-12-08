@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "4a33088b-bc4b-404b-994e-6044bfb75ad9",
   "_index": 176,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "luna/the intrepid flyer hanger maintnance bay damaged",
   "symbol": "scene_180",
   "x": 5263.2001953125,
@@ -11,6 +11,7 @@
   "height": 60,
   "backgroundId": "845fd07b-814d-420e-9fa0-7e2f43ceb5bb",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "",
     "",
@@ -53,6 +54,13 @@
             "children": {
               "true": [],
               "false": [
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+                  },
+                  "id": "7d731ef0-959c-46a8-bb4b-de274dfcd8a1"
+                },
                 {
                   "command": "EVENT_TEXT",
                   "args": {
@@ -103,12 +111,11 @@
                   "id": "3c6025cc-89b3-415e-ac6a-99c53419d7c8"
                 },
                 {
-                  "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+                  "command": "EVENT_ENGINE_FIELD_SET",
                   "args": {
-                    "actorId": "$self$",
-                    "speed": 4
+                    "engineFieldKey": "adv_walk_vel"
                   },
-                  "id": "106e6fab-d8c8-46d0-b162-2e6cae461e14"
+                  "id": "bfb735f5-b458-4b22-810b-64e8daf2f728"
                 },
                 {
                   "command": "EVENT_ACTOR_MOVE_TO",
@@ -123,7 +130,11 @@
                       "value": 17
                     },
                     "moveType": "vertical",
-                    "useCollisions": true
+                    "useCollisions": true,
+                    "collideWith": [
+                      "walls",
+                      "actors"
+                    ]
                   },
                   "id": "70253d35-64cc-43c1-9188-38e66d561d48"
                 },
@@ -140,7 +151,11 @@
                       "value": 33
                     },
                     "moveType": "horizontal",
-                    "useCollisions": true
+                    "useCollisions": true,
+                    "collideWith": [
+                      "walls",
+                      "actors"
+                    ]
                   },
                   "id": "21948c2d-b08d-47d4-9d50-5a7542e2eb6f"
                 },
@@ -186,8 +201,14 @@
                 {
                   "command": "EVENT_WAIT",
                   "args": {
-                    "time": 0.25,
-                    "frames": 30
+                    "time": {
+                      "type": "number",
+                      "value": 0.25
+                    },
+                    "frames": {
+                      "type": "number",
+                      "value": 30
+                    }
                   },
                   "id": "21c0d30f-e400-45f1-8e37-f3ec0c2bc359"
                 },
@@ -384,5 +405,5 @@
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "0f16c+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f54+"
+  "collisions": "0f16c+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+005+15!002+19!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+16!0f2+1a!0017+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f54+"
 }

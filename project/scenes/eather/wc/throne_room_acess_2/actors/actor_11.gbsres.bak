@@ -1,11 +1,12 @@
 {
   "_resourceType": "actor",
-  "id": "501bbd42-fbfe-4216-9ebd-9372700ec852",
-  "_index": 12,
-  "symbol": "actor_101",
+  "id": "8d3ebbf3-24e1-4c1c-8174-b0cfca730c2a",
+  "_index": 11,
+  "symbol": "actor_102",
   "prefabId": "",
   "name": "",
-  "x": 10,
+  "coordinateType": "tiles",
+  "x": 15,
   "y": 30,
   "frame": 0,
   "animate": false,
@@ -17,26 +18,36 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "4e049fe3-6797-4871-831d-ed48c9c28c6f"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "08437f6c-9e5f-4ed0-84cc-14f386cac1db"
+      "id": "297000d4-62c3-47c1-9e80-997cf534e512"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
           "Robot Guard:\nIdentity Princess \nJem Wolfsbane ",
-          "Audiance\nautomatically\ngranted"
+          "Audience\nautomatically\ngranted"
         ],
         "avatarId": ""
       },
-      "id": "243586d1-72fb-4e18-a4bb-ea9e7efe1b88"
+      "id": "604203a2-90de-464d-bf28-4f5a9d4747a9"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -44,7 +55,14 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "fb652092-0bc3-43e5-99fb-dcaa24db337e"
+      "id": "60e8b55f-7c75-454a-b654-aa3017ac2804"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "f61d7077-316f-4438-b6a6-2e149c22c7cb"
     }
   ],
   "startScript": [
@@ -53,7 +71,7 @@
       "args": {
         "actorId": "$self$"
       },
-      "id": "d7478586-260f-4e8a-bebe-34bf3c14ca06"
+      "id": "d0db7972-f572-4de3-9617-940f5f365822"
     }
   ],
   "updateScript": [],

@@ -1,16 +1,23 @@
 {
   "_resourceType": "trigger",
-  "id": "f36e1f2c-d960-4d75-addb-5020ff594adc",
+  "id": "b1ef9af6-96c6-4b55-9885-f003a66d14bb",
   "_index": 2,
-  "symbol": "trigger_250",
+  "symbol": "trigger_252",
   "prefabId": "",
   "name": "",
-  "x": 1,
+  "x": 14,
   "y": 16,
   "width": 5,
   "height": 1,
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "cebb4cb0-948b-4f06-ab03-e5bdd3c40791"
+    },
     {
       "command": "EVENT_TEXT",
       "args": {
@@ -20,7 +27,14 @@
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "63076e62-7c47-4ca4-9b5d-cff6ee069406"
+      "id": "39c8d0fe-e5cf-4e15-8d9d-327e7e44254d"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "6d8f10f9-c5c0-4092-9c0c-4b82b67f174c"
     }
   ],
   "leaveScript": []

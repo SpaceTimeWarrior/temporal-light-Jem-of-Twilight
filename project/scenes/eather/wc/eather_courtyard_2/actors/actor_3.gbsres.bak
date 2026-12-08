@@ -1,0 +1,67 @@
+{
+  "_resourceType": "actor",
+  "id": "04669344-c175-4d67-8259-be4d9a8d2881",
+  "name": "",
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "5277064f-816d-493c-bbbe-1b5c4d5d3789",
+  "prefabId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "paletteId": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
+  "prefabScriptOverrides": {},
+  "_index": 3,
+  "symbol": "actor_1159",
+  "coordinateType": "tiles",
+  "x": 36,
+  "y": 37,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 255
+      },
+      "id": "4d7f9b24-2f10-4da2-83aa-085043290c52"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "This is the \nheating system for\nall of the castle.",
+          "DO not touch"
+        ],
+        "avatarId": ""
+      },
+      "id": "54592f1c-549a-441a-99ee-797b73e50316"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 15
+      },
+      "id": "966aa2b0-065c-4335-8805-097e700f3cb0"
+    }
+  ],
+  "startScript": [
+    {
+      "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "03db608d-b350-471b-ab36-cb476521b8d6"
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

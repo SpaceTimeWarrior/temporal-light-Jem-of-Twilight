@@ -2,15 +2,16 @@
   "_resourceType": "scene",
   "id": "f22f543d-9009-4d5b-a6fa-44d7310dc2ec",
   "_index": 39,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "eather/wcc/eather overworld 3",
   "symbol": "scene_40",
-  "x": 2391.0327716807215,
-  "y": 1154.9798616278124,
+  "x": 2384,
+  "y": 1144,
   "width": 40,
   "height": 20,
   "backgroundId": "28c16aca-7b2c-46e0-a8cd-e2411114c227",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "",
@@ -40,6 +41,23 @@
         "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
       },
       "id": "28d14942-9570-4f15-9eda-3db4fc44978e"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "false"
+        }
+      },
+      "id": "b2242498-282d-4f7d-b0d6-0aa6381e666d"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "1976d9c1-d849-400d-8abe-bdc748b0cda7"
     }
   ],
   "playerHit1Script": [],

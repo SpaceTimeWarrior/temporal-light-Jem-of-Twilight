@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "68bd036b-88e9-4495-90d4-4343effb9ca2",
   "_index": 24,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "luna/lunar dungeon",
   "symbol": "scene_25",
   "x": 4128.300653594773,
@@ -11,6 +11,7 @@
   "height": 40,
   "backgroundId": "698145c8-18f9-48c2-b466-9972ae19409a",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "",
@@ -21,6 +22,13 @@
   ],
   "autoFadeSpeed": 1,
   "script": [
+    {
+      "command": "EVENT_SET_ACTOR_SORT_MODE",
+      "args": {
+        "sort_mode": 2
+      },
+      "id": "06fd2c02-d418-452b-9b1b-ba5089cc759d"
+    },
     {
       "command": "EVENT_SET_VALUE",
       "args": {
@@ -145,7 +153,9 @@
             "command": "EVENT_TEXT",
             "args": {
               "text": [
-                "Jem: Ow my head\nhurts. And I\nfeel odly light"
+                "Jem: Ow my head\nhurts. And I\nfeel oddly light",
+                "...everything\nfeels light \nalmost like ",
+                "the gravity is\ndifferent from\nwhat I am used \nto..."
               ],
               "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
             },
@@ -165,8 +175,14 @@
           {
             "command": "EVENT_WAIT",
             "args": {
-              "time": 0.5,
-              "frames": 30
+              "time": {
+                "type": "number",
+                "value": 0.5
+              },
+              "frames": {
+                "type": "number",
+                "value": 30
+              }
             },
             "id": "0ff1ac4c-4058-411c-9f3c-d5187a06d478"
           },
@@ -184,8 +200,14 @@
           {
             "command": "EVENT_WAIT",
             "args": {
-              "time": 0.5,
-              "frames": 30
+              "time": {
+                "type": "number",
+                "value": 0.5
+              },
+              "frames": {
+                "type": "number",
+                "value": 30
+              }
             },
             "id": "55f61753-1808-48b1-9d4f-e0abc79edb5f"
           },

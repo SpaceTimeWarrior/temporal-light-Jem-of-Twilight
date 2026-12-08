@@ -1,54 +1,125 @@
 {
   "_resourceType": "actor",
-  "id": "80f26cf6-6ff2-4910-a683-711601202c2a",
-  "_index": 5,
-  "symbol": "actor_178",
-  "prefabId": "",
+  "id": "fdd8056a-a03e-4998-b96e-b8990b97a775",
   "name": "",
-  "x": 6,
-  "y": 53,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
-  "paletteId": "",
+  "spriteSheetId": "057b022a-206f-498e-8f88-3e08817fabc8",
+  "prefabId": "c4fa38e4-b77d-4edb-9880-70b7d8999e64",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "isPinned": false,
+  "paletteId": "",
+  "isPinned": true,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
-  "script": [
+  "symbol": "actor_146",
+  "script": [],
+  "startScript": [
     {
-      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "command": "EVENT_IF_FLAGS_COMPARE",
       "args": {
-        "actorId": "player",
-        "speed": 255
+        "variable": "23",
+        "flag": 11,
+        "__collapseElse": false
       },
-      "id": "8c7b8d0f-46e3-4b33-bab9-b8606b133c9f"
-    },
-    {
-      "command": "EVENT_TEXT",
-      "args": {
-        "text": [
-          "Magic school ^\nWolfsbane Palace <\nSpaceport *"
-        ],
-        "avatarId": ""
+      "children": {
+        "true": [],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "f0a356da-0d98-4c6b-9cf1-308fe923d0c0"
+          }
+        ]
       },
-      "id": "41db92c7-75d5-483f-9ef9-18a2d4f34fe5"
-    },
-    {
-      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
-      "args": {
-        "actorId": "player",
-        "speed": 15
-      },
-      "id": "86bd6999-733f-4dc6-b3e0-ada501a93c31"
+      "id": "95a30213-9a27-4b9e-a395-2921c5fe2229"
     }
   ],
-  "startScript": [],
-  "updateScript": [],
+  "updateScript": [
+    {
+      "command": "EVENT_RATE_LIMIT",
+      "args": {
+        "variable": "79",
+        "time": {
+          "type": "number",
+          "value": 0.125
+        },
+        "frames": {
+          "type": "number",
+          "value": 1
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "323a9626-09a3-4626-9f25-5853a5456fcc",
+              "$variable[V0]$": {
+                "type": "div",
+                "valueA": {
+                  "type": "variable",
+                  "value": "34"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 10
+                }
+              },
+              "$variable[V1]$": {
+                "type": "number",
+                "value": 16
+              },
+              "$variable[V2]$": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "d3d75dfd-0554-426b-beb2-7b1096a66ca4"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "323a9626-09a3-4626-9f25-5853a5456fcc",
+              "$variable[V0]$": {
+                "type": "mod",
+                "valueA": {
+                  "type": "variable",
+                  "value": "34"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 10
+                }
+              },
+              "$variable[V1]$": {
+                "type": "number",
+                "value": 18
+              },
+              "$variable[V2]$": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "dcc601f0-0ae0-41e3-978f-e08c2b3945f3"
+          }
+        ]
+      },
+      "id": "fbdaffe6-382c-4c90-b79d-622516f84f69"
+    }
+  ],
   "hit1Script": [],
   "hit2Script": [],
-  "hit3Script": []
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 12,
+  "y": 1,
+  "_index": 4
 }

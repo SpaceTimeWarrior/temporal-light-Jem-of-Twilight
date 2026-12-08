@@ -11,17 +11,18 @@
   "height": 18,
   "backgroundId": "074aab26-d7b4-4867-9ed1-2d5ea3b50226",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [],
   "autoFadeSpeed": 1,
   "autoFadeEventCollapse": true,
   "parallax": [
     {
-      "height": 6,
-      "speed": 1
+      "height": 2,
+      "speed": 128
     },
     {
-      "height": 6,
+      "height": 8,
       "speed": 1
     },
     {
@@ -38,11 +39,45 @@
       "id": "0d316dc9-c4fb-4fe6-bd8a-f47a6ef55851"
     },
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "fd70ac26-78c4-4b49-8b5a-0ce69a1718f5"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "1c75eecd-463f-4407-b1be-8d7864030b4a"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            },
+            "id": "ee7c196d-0acc-4cb1-ad7f-dd93cb51e9a8"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "0a380a07-4217-4742-b12e-60a206e2bcff"
+          }
+        ]
+      },
+      "id": "516dea8c-473e-4707-bbb4-1cc56a9bcae7"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "6e867b9a-d8ea-47b9-bb82-c2754a0e41de"
     }
   ],
   "playerHit1Script": [
@@ -111,5 +146,5 @@
       "id": "f1056a13-1a62-4693-a065-e264c30dd7ab"
     }
   ],
-  "collisions": "0097e+"
+  "collisions": "0f10e+00870+"
 }

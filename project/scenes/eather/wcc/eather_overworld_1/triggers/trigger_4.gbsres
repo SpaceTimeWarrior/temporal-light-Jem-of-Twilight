@@ -1,26 +1,39 @@
 {
   "_resourceType": "trigger",
-  "id": "8b3a0e35-1916-46c5-843f-f35fbd6edf47",
+  "id": "5cc2f3c9-294d-4742-89ca-1ca2db32a1c6",
   "_index": 3,
-  "symbol": "trigger_137",
+  "symbol": "trigger_143",
   "prefabId": "",
   "name": "",
-  "x": 21,
-  "y": 37,
-  "width": 9,
+  "x": 50,
+  "y": 63,
+  "width": 8,
   "height": 4,
   "prefabScriptOverrides": {},
   "script": [
     {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "1fc3e3aa-6066-49fe-a25e-86f86ac8cc63"
+    },
+    {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "A shuttle able to\ntravel on land\nand limited ",
-          "space travel"
+          "A shuttle able to\ntravel on land\nand limited\nspace travel"
         ],
         "avatarId": ""
       },
-      "id": "815e04ff-40b0-4e27-a158-bb31e6a205b9"
+      "id": "2d393b30-f448-4cf2-9ed7-3745c2036ff3"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "1ae89f0f-3b57-45f6-8d82-d414fc6e87a6"
     }
   ],
   "leaveScript": []

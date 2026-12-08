@@ -2,15 +2,16 @@
   "_resourceType": "scene",
   "id": "1feb39ed-5ac5-4cf7-a040-77fad8750f3d",
   "_index": 151,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cm/Distortion mountain caverns 01",
   "symbol": "scene_155",
   "x": 1612.7999877929688,
   "y": 5282.39990234375,
   "width": 80,
-  "height": 20,
+  "height": 22,
   "backgroundId": "90fd260b-f5ac-4a21-8da3-c621f2b5f166",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "6edf6d2c-4c6c-4775-b858-2c466d267f04",
     "e9762a21-0f64-4322-820e-c8c0c53403bd",
@@ -29,12 +30,11 @@
   "autoFadeSpeed": 1,
   "script": [
     {
-      "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
+      "command": "EVENT_ENGINE_FIELD_SET",
       "args": {
-        "actorId": "$self$",
-        "speed": 1
+        "engineFieldKey": "adv_walk_vel"
       },
-      "id": "fe11821c-b05e-4bfe-8e11-9cc30d93afb0"
+      "id": "fe5bd2fa-a82e-4709-a85f-e3aeac5e0fb5"
     },
     {
       "command": "EVENT_SET_VALUE",
@@ -51,5 +51,5 @@
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "0f42+00a+0f46+00a+0f6+005+0f!00d+0f2+009+0f4+0028+0f6+005+0f2+0018+0f2+0029+0f6+005+0f2+0043+0f6+006+0f!0043+0f6+006+0f!0043+0f6+004a+0f6+004a+0f6+004a+0f6+004a+0f6+004a+0f6+004a+0f6+004a+0f6+004a+0f6+0013+0f2+0035+0f6+0013+0f2+0014+0f2+001f+0f6+0013+0f4+0011+0f4+001e+0f8+008+0f48+008+0f44+"
+  "collisions": "0f42+00a+0f46+00a+0f46+00a+0f46+00a+0f6+005+0f!00d+16!1a!009+16!0f2+1a!0028+0f6+005+0f!19!0018+16!1a!0029+0f6+005+16!0f!0043+0f6+006+0f!0043+0f6+006+0f!0043+0f6+004a+0f6+004a+0f6+004a+0f6+004a+0f6+004a+0f6+004a+0f6+004a+0f6+004a+0f6+0013+15!19!0035+0f6+0013+0f2+0014+15!19!001f+0f6+0013+0f3+19!0011+15!0f2+19!001e+0f8+008+0f48+008+0f44+"
 }

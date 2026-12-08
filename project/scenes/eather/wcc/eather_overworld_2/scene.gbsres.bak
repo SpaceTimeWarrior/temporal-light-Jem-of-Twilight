@@ -2,15 +2,16 @@
   "_resourceType": "scene",
   "id": "68fe326c-0afe-4e0c-a674-e0235144b3d1",
   "_index": 38,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "eather/wcc/Eather overworld 2",
   "symbol": "scene_39",
   "x": 1902.3461859353108,
   "y": 1644.1949254311119,
   "width": 60,
-  "height": 60,
+  "height": 64,
   "backgroundId": "ca9d5578-f849-4c9f-8bad-a613f8fd6d20",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [
     "",
     "",
@@ -72,11 +73,38 @@
       "id": "8fff44d1-a92d-4c94-a089-5ff77b9d999f"
     },
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "ae3f61af-8ae4-4e4b-8e34-f9744fccfa54"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "09bfebb4-2dd4-4068-840b-51a17b985768"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 13
+              }
+            },
+            "id": "2d8e3861-cdc4-4b84-8d3c-abb62886b1ed"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "ee7d9e1c-69e0-4641-af95-0cfb23b3b722"
+          }
+        ]
+      },
+      "id": "7836ac17-380a-4baf-b712-abb5a81baa91"
     },
     {
       "command": "EVENT_CALL_CUSTOM_EVENT",
@@ -113,5 +141,11 @@
       "id": "730c95fb-fbde-4eeb-8c1c-0d5ec11f1ec4"
     }
   ],
-  "collisions": "0f!003b+0f!003b+0f!003b+0f!003b+0f!003b+0f!003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+001a+0f!006+0f!0018+0f2+001a+0f!006+0f!0018+0f2+001a+0f!006+0f!0018+0f2+001a+0f!006+0f!0018+0f2+001a+0f!006+0f!0018+0f2+001a+0f!006+0f!0018+0f1d+006+0f1b+003b+0f!003b+0f!003b+0f!003b+0f!003b+0f!003b+"
+  "collisions": "00f0+0f!003b+0f!003b+0f!003b+0f!003b+0f!003b+0f!003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+003a+0f2+001a+15!006+19!0018+0f2+001a+0f8+0018+0f2+001a+0f8+0018+0f2+001a+0f8+0018+0f2+001a+0f8+0018+0f2+001a+0f8+0018+0f1a5+",
+  "scrollBounds": {
+    "x": 0,
+    "y": 5,
+    "width": 60,
+    "height": 59
+  }
 }

@@ -15,7 +15,48 @@
   "collisionGroup": "",
   "prefabScriptOverrides": {},
   "symbol": "actor_449",
-  "script": [],
+  "script": [
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": "58dbb041-8cdc-4b9c-bb50-efb7d518ce65"
+      },
+      "id": "a7c92582-54b4-4153-ba36-767c4e633103"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "forge: hi jem\nsorry I wasn't\nmuch help",
+          "with your \ndaughter"
+        ],
+        "__section": "text",
+        "avatarId": "968ca5fb-698a-47d6-bef8-5aa576122405",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "1a814d63-2e2b-400c-adfe-82121264d01a"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": ""
+      },
+      "id": "ccf257dd-477e-4ac9-9bd1-d5fd92b36bd4"
+    }
+  ],
   "startScript": [
     {
       "command": "EVENT_IF_FLAGS_COMPARE",
@@ -32,29 +73,6 @@
               "palette": "58dbb041-8cdc-4b9c-bb50-efb7d518ce65"
             },
             "id": "e52a5e46-ef21-40fa-a678-288ecbb0137c"
-          },
-          {
-            "command": "EVENT_TEXT",
-            "args": {
-              "text": "",
-              "__section": "text",
-              "avatarId": "",
-              "minHeight": 4,
-              "maxHeight": 7,
-              "textX": 1,
-              "textY": 1,
-              "textHeight": 5,
-              "position": "bottom",
-              "clearPrevious": true,
-              "showFrame": "true",
-              "speedIn": -1,
-              "speedOut": -1,
-              "closeWhen": "key",
-              "closeButton": "a",
-              "closeDelayTime": 0.5,
-              "closeDelayFrames": 30
-            },
-            "id": "41bd047b-1a1e-4f42-9204-c092944ee4f1"
           }
         ],
         "false": [

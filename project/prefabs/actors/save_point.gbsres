@@ -1,7 +1,6 @@
 {
   "_resourceType": "actorPrefab",
   "id": "c2ed3cdb-9991-4733-87ac-d8b6d7cc1a40",
-  "_index": 4,
   "name": "Save point",
   "frame": 0,
   "animate": false,
@@ -11,8 +10,17 @@
   "animSpeed": 15,
   "persistent": false,
   "collisionGroup": "",
-  "prefabScriptOverrides": {},
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "e43d935e-6c82-4f56-9dfe-42113f453d90"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
@@ -50,6 +58,13 @@
       },
       "id": "6046b461-f9a3-447a-9399-944711f7b85a",
       "children": {}
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "a53e5a69-fa68-4a63-85d6-aba21b2f10cb"
     }
   ],
   "startScript": [],

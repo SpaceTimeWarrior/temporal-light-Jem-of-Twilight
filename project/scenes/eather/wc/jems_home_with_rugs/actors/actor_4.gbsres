@@ -1,12 +1,13 @@
 {
   "_resourceType": "actor",
-  "id": "f1a54666-bca7-4125-a20b-ad7842e0215e",
-  "_index": 5,
-  "symbol": "actor_69",
+  "id": "106341a5-26e1-44cd-82f8-398880a29948",
+  "_index": 4,
+  "symbol": "actor_65",
   "prefabId": "",
   "name": "",
-  "x": 9,
-  "y": 11,
+  "coordinateType": "tiles",
+  "x": 18,
+  "y": 9,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
@@ -17,26 +18,34 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "42e5c226-6f27-45f4-88ed-c32caed6b070"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "3e787847-880c-4063-bd90-f9d966d80f0a"
+      "id": "d0496fa9-bc40-4719-af96-fddc824758e0"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Jem:\nMy stove. \nalthough magic",
-          "is better"
+          "Jem:\nports for the \ncomputer. And",
+          "a power button\npush"
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "4b0cc5ef-f9d5-494f-b026-8c30b01801f3"
+      "id": "0b7bddf8-1b36-4543-a15d-0913eb371fb2"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -44,7 +53,24 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "920e48d4-dcd8-4bcf-84bc-2a2d8952925e"
+      "id": "320d3106-baec-4b35-b162-b25084a81df1"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "8111587c-93d5-49e4-bf0e-10a1210dc0f0",
+        "x": {
+          "type": "number",
+          "value": 8
+        },
+        "y": {
+          "type": "number",
+          "value": 7
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "bbb8415f-5d33-4bb1-80da-67ba17a42f35"
     }
   ],
   "startScript": [],

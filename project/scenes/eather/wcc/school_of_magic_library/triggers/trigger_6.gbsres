@@ -12,6 +12,13 @@
   "prefabScriptOverrides": {},
   "script": [
     {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "b28672c3-e4d9-4765-97d7-50dbb20aa1f5"
+    },
+    {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
@@ -56,8 +63,8 @@
                 "before you feed \nanything to \nmonsters or",
                 "animals research \nif it is safe to\ndo so",
                 "monsters and \nanimals are not \nthe same. So don't",
-                "think that just \nbecause a monster\nwould be safe on",
-                "animals may not\ndo you want to\ncontinue reading."
+                "think that just \nbecause a monster\nwould be safe on\nanimals may not",
+                "do you want to\ncontinue reading."
               ],
               "avatarId": ""
             },
@@ -73,19 +80,41 @@
             "id": "7e335c38-e94e-4cb0-9017-9dca0a88d2c3"
           },
           {
-            "command": "EVENT_TEXT",
+            "command": "EVENT_IF",
             "args": {
-              "text": [
-                "Below is a list of\ntoxicity and \ncommon races.",
-                "Low to none: \nvampires,dwarfs,\nsaytr,skeleton",
-                "medium to high:\nhumanoids:canine,\nfeline,volpine",
-                "alpine,rabbit,\nphoenix,deer,\nhedgehog",
-                "fae creatures\n\ntoxic:",
-                "harpy,dragon\nbear,parrot\nand most animals."
-              ],
-              "avatarId": ""
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "L0"
+                },
+                "valueB": {
+                  "type": "true"
+                }
+              },
+              "__collapseElse": false
             },
-            "id": "23214673-c458-4ab6-8b33-1c479d916999"
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Below is a list of\ntoxicity and \ncommon races.",
+                      "Low to none: \nvampires,dwarfs,\nsaytr,skeleton",
+                      "medium to high:\nhumanoids:canine,\nfeline,volpine",
+                      "alpine,rabbit,\nphoenix,deer,\nhedgehog",
+                      "fae creatures\n\ntoxic:",
+                      "harpy,dragon\nbear,parrot\nand most animals."
+                    ],
+                    "avatarId": ""
+                  },
+                  "id": "23214673-c458-4ab6-8b33-1c479d916999"
+                }
+              ],
+              "false": []
+            },
+            "id": "bf94ac88-8ba9-4c25-9e6e-7c5a2a56cf1e"
           },
           {
             "command": "EVENT_TEXT",
@@ -112,6 +141,13 @@
         ]
       },
       "id": "6b33aa69-22b2-4101-a5b8-7513b8bf3f3c"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "4b227327-75a1-4c39-92d4-a25c99f1e8e7"
     }
   ],
   "leaveScript": []

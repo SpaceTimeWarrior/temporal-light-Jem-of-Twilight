@@ -2,15 +2,16 @@
   "_resourceType": "scene",
   "id": "8e99ca2c-64b0-48de-8ead-a1c973ac2caa",
   "_index": 143,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "luna/the intrepid flyer hanger maintnance bay",
   "symbol": "scene_147",
-  "x": 4879.935319527118,
-  "y": 3107.6105169064153,
+  "x": 4880,
+  "y": 3104,
   "width": 40,
   "height": 60,
   "backgroundId": "556f9fb3-3e21-4a23-955f-c6e5f383aa06",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "",
@@ -74,7 +75,8 @@
                 "value": 19
               },
               "moveType": "vertical",
-              "useCollisions": false
+              "useCollisions": false,
+              "collideWith": []
             },
             "id": "01b2f4e3-2c51-4173-bb24-b7f00d397064"
           },
@@ -91,7 +93,11 @@
                 "value": 30
               },
               "moveType": "horizontal",
-              "useCollisions": true
+              "useCollisions": true,
+              "collideWith": [
+                "walls",
+                "actors"
+              ]
             },
             "id": "0e415fe1-9e25-454c-a2a4-06bb951802bc"
           },
@@ -133,11 +139,38 @@
             "id": "c77f827b-7f2f-4372-8e14-f351abe707bf"
           },
           {
-            "command": "EVENT_MUSIC_PLAY",
+            "command": "EVENT_GROUP",
             "args": {
-              "musicId": "eadc8ba3-ccce-4afb-a82a-116ee0c68043"
+              "__collapse": false,
+              "__label": "music event group"
             },
-            "id": "7a29cd68-f73f-40e3-b5c4-7dea29ab07d0"
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "66",
+                    "value": {
+                      "type": "number",
+                      "value": 9
+                    }
+                  },
+                  "id": "3e85b99d-6572-49a5-81a3-8f70a86d5cac"
+                },
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+                    "$variable[V0]$": {
+                      "type": "variable",
+                      "value": "66"
+                    }
+                  },
+                  "id": "9ec07239-9af7-45e8-8341-af3e933940e8"
+                }
+              ]
+            },
+            "id": "2c5da60b-ec83-4570-b61f-163f8f8dabf8"
           },
           {
             "command": "EVENT_TEXT",
@@ -248,7 +281,8 @@
           "value": 5
         },
         "moveType": "horizontal",
-        "useCollisions": false
+        "useCollisions": false,
+        "collideWith": []
       },
       "id": "d4a550be-eb0d-4d3d-a5a1-7236d5a2ad9e"
     },
@@ -281,5 +315,5 @@
       "id": "ec3036eb-a0b2-43bd-b336-7f9418fd1696"
     }
   ],
-  "collisions": "0f16c+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f54+"
+  "collisions": "0f16c+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+005+15!002+19!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f!002+0f!0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+0f4+0017+0f8+005+16!0f2+1a!0017+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f8+0020+0f54+"
 }

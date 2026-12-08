@@ -22,11 +22,38 @@
   "autoFadeSpeed": 1,
   "script": [
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "95280d98-293e-45a1-b478-4b147c096dd5"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "c1d33555-08ff-48a5-b2f9-f83ee2f8eef4"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 12
+              }
+            },
+            "id": "80f160f6-9856-4b00-a958-7a2b96eac7c3"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "03bd82a2-736a-4d9f-bae0-4a0071097f99"
+          }
+        ]
+      },
+      "id": "f6b9f9d0-4afd-46a7-ad14-94e3c56153d3"
     },
     {
       "command": "EVENT_CALL_CUSTOM_EVENT",

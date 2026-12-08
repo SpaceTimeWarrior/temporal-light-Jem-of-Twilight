@@ -1,12 +1,13 @@
 {
   "_resourceType": "actor",
-  "id": "7e5efb96-beee-40ae-8ae7-a01f308293f6",
-  "_index": 1,
-  "symbol": "actor_424",
+  "id": "57a10307-7c4c-4b6c-80d5-9c9082664481",
+  "_index": 0,
+  "symbol": "actor_426",
   "prefabId": "",
   "name": "HP10",
-  "x": 2,
-  "y": 1,
+  "coordinateType": "tiles",
+  "x": 0,
+  "y": 17,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "46d001e2-75f4-4bfc-b3a1-426edcc97aa6",
@@ -17,6 +18,7 @@
   "isPinned": true,
   "persistent": true,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
   "script": [],
   "startScript": [],
@@ -27,18 +29,18 @@
         "variable": "L1",
         "value": {
           "type": "variable",
-          "value": "6"
+          "value": "38"
         }
       },
-      "id": "32ea1fd1-fbe6-4b19-9696-e28025f2517d"
+      "id": "85069cf5-3d91-4e88-af8e-777fa7e8672f"
     },
     {
       "command": "EVENT_VARIABLE_MATH_EVALUATE",
       "args": {
         "variable": "L1",
-        "expression": "$06$/10"
+        "expression": "$38$/10"
       },
-      "id": "be45eb0a-0951-4f0b-96f2-e185050937a5"
+      "id": "1b85ae60-0dee-48fa-a06a-ce4fb1d0e1e9"
     },
     {
       "command": "EVENT_ACTOR_SET_FRAME",
@@ -49,45 +51,7 @@
           "value": "L1"
         }
       },
-      "id": "b30a36f5-b9ea-46b0-9406-a7881daa99a2"
-    },
-    {
-      "command": "EVENT_IF",
-      "args": {
-        "variable": "50",
-        "__collapseElse": false,
-        "condition": {
-          "type": "eq",
-          "valueA": {
-            "type": "variable",
-            "value": "50"
-          },
-          "valueB": {
-            "type": "false"
-          }
-        }
-      },
-      "children": {
-        "true": [
-          {
-            "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
-            "args": {
-              "actorId": "$self$"
-            },
-            "id": "7dcd8e19-7709-414a-89ea-1917699b0ae5"
-          }
-        ],
-        "false": [
-          {
-            "command": "EVENT_ACTOR_COLLISIONS_ENABLE",
-            "args": {
-              "actorId": "$self$"
-            },
-            "id": "4d54699f-fc22-4d42-8a09-6927fdab9620"
-          }
-        ]
-      },
-      "id": "08f6413c-793a-4d5a-aaba-de76052efb9b"
+      "id": "470cb7ab-7e03-4e03-aa08-51aa3e4b1414"
     }
   ],
   "hit1Script": [],

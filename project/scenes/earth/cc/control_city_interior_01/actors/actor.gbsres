@@ -1,21 +1,35 @@
 {
   "_resourceType": "actor",
   "id": "a4cab519-b6de-4db2-b06d-aab69b8eef16",
+  "_index": 0,
+  "symbol": "actor_1001",
+  "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
+  "x": 14,
+  "y": 5,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
-  "prefabId": "",
+  "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "paletteId": "",
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "symbol": "actor_1001",
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "04a6c72e-9b31-4606-926d-ff5930ee0cc7"
+    },
     {
       "command": "EVENT_PALETTE_SET_UI",
       "args": {
@@ -50,14 +64,18 @@
         "closeDelayFrames": 30
       },
       "id": "d654aba4-7e6b-465e-9b4b-a09fd30cbe07"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "5d638db0-a1ee-447f-9f5d-adff26127f2d"
     }
   ],
   "startScript": [],
   "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
-  "hit3Script": [],
-  "x": 14,
-  "y": 5,
-  "_index": 0
+  "hit3Script": []
 }

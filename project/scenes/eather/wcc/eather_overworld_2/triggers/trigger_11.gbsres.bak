@@ -1,0 +1,85 @@
+{
+  "_resourceType": "trigger",
+  "id": "cd7dd188-834c-47d6-af33-c4ed8b2f8c2e",
+  "name": "",
+  "prefabId": "",
+  "x": 29,
+  "y": 55,
+  "symbol": "trigger_528",
+  "prefabScriptOverrides": {},
+  "width": 4,
+  "height": 4,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+                  "args": {
+                    "actorId": "player",
+                    "speed": 255
+                  },
+                  "id": "17cab118-b28a-492d-8fc4-71b443385cfa"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "For directions \nlook on both sides\nof the road"
+                    ],
+                    "avatarId": ""
+                  },
+                  "id": "071af92e-5459-4758-9fa8-2f1bed15da55"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+                  "args": {
+                    "actorId": "player",
+                    "speed": 255
+                  },
+                  "id": "0721e9d0-9712-4b04-8468-d79df94273f8"
+                }
+              ]
+            },
+            "id": "e50d9b72-2c17-4766-bd35-c019b8421f99"
+          }
+        ]
+      },
+      "id": "6186ae12-8705-47b6-be77-db226e7aaaa9"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ]
+      },
+      "id": "13ac313a-4fdf-40ad-a832-d05b27bfb0ac"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
+      },
+      "id": "6707742c-795d-4e9d-9c66-2b9e4417c450"
+    }
+  ],
+  "_index": 10
+}

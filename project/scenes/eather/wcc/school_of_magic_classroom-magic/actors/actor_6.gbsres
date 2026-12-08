@@ -1,24 +1,35 @@
 {
   "_resourceType": "actor",
-  "id": "576c61ea-757e-42eb-a65c-781243cb7798",
-  "_index": 7,
-  "symbol": "actor_295",
-  "prefabId": "",
+  "id": "4f645b54-3109-49ff-b5c4-7898aedeaa9b",
   "name": "",
-  "x": 21,
-  "y": 24,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
-  "paletteId": "",
+  "prefabId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
+  "paletteId": "",
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
+  "_index": 6,
+  "symbol": "actor_118",
+  "coordinateType": "tiles",
+  "x": 13,
+  "y": 24,
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "ad43d5fe-f90f-4395-9384-90d9ed9f9fd5"
+    },
     {
       "command": "EVENT_TEXT",
       "args": {
@@ -27,7 +38,14 @@
         ],
         "avatarId": ""
       },
-      "id": "f8b623a6-15fa-49d9-9ec5-d508da9ccdc8"
+      "id": "39207d79-aba0-473e-85c4-3b35feb0e7b4"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "336b27f8-a45c-436e-a5f0-fa4ee7693d3d"
     }
   ],
   "startScript": [],

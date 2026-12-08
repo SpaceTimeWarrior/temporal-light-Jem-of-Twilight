@@ -1,33 +1,51 @@
 {
   "_resourceType": "actor",
-  "id": "5b8dd7c2-7121-418d-ad3e-f60cb46ba3dc",
-  "_index": 6,
-  "symbol": "actor_453",
-  "prefabId": "",
+  "id": "da4d5e7e-76af-4887-b0f3-3af5d6781fdc",
   "name": "",
-  "x": 10,
-  "y": 5,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
-  "paletteId": "",
+  "prefabId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
+  "paletteId": "",
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
+  "_index": 5,
+  "symbol": "actor_23",
+  "coordinateType": "tiles",
+  "x": 37,
+  "y": 5,
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "efed6c55-a5db-4ae0-a71a-cdc6ed307073"
+    },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Jem:An industrial\nrefrigerator"
+          "Jem:An average\nsink"
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "212e04e0-429f-4baa-83e0-7f74555cb9ce"
+      "id": "d96d6e22-2a49-44b3-b8b0-d60cd3a69896"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "179539a0-9827-4e71-9153-70c8ab90152e"
     }
   ],
   "startScript": [],

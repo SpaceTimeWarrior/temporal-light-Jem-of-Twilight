@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "e7a4789f-8396-43cb-827b-f73492d09ce4",
   "_index": 155,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cc/Lightbringer palace room access",
   "symbol": "scene_159",
   "x": 1152,
@@ -11,10 +11,23 @@
   "height": 60,
   "backgroundId": "d8643b1e-73db-4f0b-8a1e-8f77dbef38f6",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [],
   "autoFadeSpeed": 1,
-  "script": [],
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "49",
+        "value": {
+          "type": "number",
+          "value": 205
+        }
+      },
+      "id": "f9381660-56bf-423a-98c9-c9a1910d2e8b"
+    }
+  ],
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],

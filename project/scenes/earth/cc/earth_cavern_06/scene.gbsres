@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "e10cfa0b-c94e-4bb9-a39b-513689ac7bfd",
   "_index": 194,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cc/Earth cavern 06",
   "symbol": "scene_195",
   "x": 3416,
@@ -11,6 +11,7 @@
   "height": 40,
   "backgroundId": "b334b9bc-6ac0-47ad-8241-76800de2c640",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "6edf6d2c-4c6c-4775-b858-2c466d267f04",
     "e9762a21-0f64-4322-820e-c8c0c53403bd",
@@ -33,6 +34,23 @@
         "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
       },
       "id": "46f6c45a-65d6-4a84-b56f-cea5d407809a"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "false"
+        }
+      },
+      "id": "1454a769-aa63-4f3a-a513-7dcec76dd717"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "b6593641-db4e-42f5-8cba-9bd9877fc1e1"
     }
   ],
   "playerHit1Script": [

@@ -60,7 +60,51 @@
       "id": "1a64f564-1ccd-4221-ba69-5b9dd515b651"
     }
   ],
-  "startScript": [],
+  "startScript": [
+    {
+      "command": "EVENT_IF_FLAGS_COMPARE",
+      "args": {
+        "variable": "51",
+        "flag": 6,
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF_FLAGS_COMPARE",
+            "args": {
+              "variable": "51",
+              "flag": 10,
+              "__collapseElse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_DEACTIVATE",
+                  "args": {
+                    "actorId": "$self$"
+                  },
+                  "id": "fafa8df2-0546-482d-89eb-719963993c12"
+                }
+              ],
+              "false": []
+            },
+            "id": "224d1860-1305-4dd9-8ddb-4771b852f627"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "8f3eca66-a937-4d2c-aaf6-3fea0d4691b1"
+          }
+        ]
+      },
+      "id": "a6471b05-2146-460e-a54b-c90b3b4600ca"
+    }
+  ],
   "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],

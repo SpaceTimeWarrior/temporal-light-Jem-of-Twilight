@@ -1,14 +1,14 @@
 {
   "_resourceType": "trigger",
-  "id": "f60ba5e8-8f4d-45b2-8d37-ce150f249a94",
+  "id": "df95c825-1d13-45a7-a66e-8a6e41748df2",
   "_index": 13,
-  "symbol": "trigger_119",
+  "symbol": "trigger_442",
   "prefabId": "",
   "name": "",
-  "x": 16,
-  "y": 78,
-  "width": 2,
-  "height": 24,
+  "x": 18,
+  "y": 106,
+  "width": 28,
+  "height": 1,
   "prefabScriptOverrides": {},
   "script": [
     {
@@ -17,7 +17,7 @@
         "variable": "27",
         "operator": "==",
         "comparator": "0",
-        "__collapseElse": false,
+        "__collapseElse": true,
         "__collapse": false,
         "condition": {
           "type": "eq",
@@ -34,6 +34,16 @@
       "children": {
         "true": [
           {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "there is a \ninvisible \nelectric field"
+              ],
+              "avatarId": ""
+            },
+            "id": "2e3667c2-3546-4432-841e-4137fbcf2deb"
+          },
+          {
             "command": "EVENT_SOUND_PLAY_EFFECT",
             "args": {
               "type": "267a5aeb-c890-40b1-8c48-2f9b94200578",
@@ -44,14 +54,14 @@
               "wait": true,
               "effect": 0
             },
-            "id": "c1c5cf3c-2919-4b88-9edb-f20c64364aec"
+            "id": "7801c063-ceed-412a-9080-c84e8b4e87cd"
           },
           {
             "command": "EVENT_CALL_CUSTOM_EVENT",
             "args": {
               "customEventId": "be5c3d4c-567f-4b11-8fee-9bae8fc5a08f"
             },
-            "id": "2c981eee-28d8-47bb-a65e-42176f91953a"
+            "id": "2914e09a-5530-415c-a616-fa4d0ede4dbb"
           },
           {
             "command": "EVENT_IF_ACTOR_DIRECTION",
@@ -79,7 +89,7 @@
                       "value": 0
                     }
                   },
-                  "id": "df381eb0-5437-4171-be00-e1d7da47ef44"
+                  "id": "ca7b4006-5493-4a3e-85f0-7f7c0c6c7f49"
                 }
               ],
               "false": [
@@ -110,7 +120,7 @@
                           },
                           "__collapse": true
                         },
-                        "id": "e81c05fa-4296-44c7-b40d-1cd8603d7791"
+                        "id": "75b56c7b-7861-4e79-a6ce-4f6fdd513fc4"
                       }
                     ],
                     "false": [
@@ -140,7 +150,7 @@
                                   "value": 1
                                 }
                               },
-                              "id": "c69259a8-28f3-465a-9997-c251b4347c48"
+                              "id": "1de3746d-bf5f-45e6-8eba-4a3f43e5fc7e"
                             }
                           ],
                           "false": [
@@ -169,29 +179,29 @@
                                         "value": -1
                                       }
                                     },
-                                    "id": "c16329e0-c52b-4cf6-8cc5-933fd1f7a575"
+                                    "id": "06e89c12-755a-4569-a8bb-b3f3477e627e"
                                   }
                                 ],
                                 "false": []
                               },
-                              "id": "d176cc6d-0887-43d7-ab47-09fc5062611c"
+                              "id": "cdd6f717-46ca-49b4-9bc4-3fc27742e521"
                             }
                           ]
                         },
-                        "id": "3fff07b9-5b22-4b22-b8dc-5fa9de3e3e87"
+                        "id": "7227ccf6-4620-4073-9843-00a48a44bd64"
                       }
                     ]
                   },
-                  "id": "106872a4-59d4-49ad-92b9-5aff21f4e319"
+                  "id": "7a6e0437-d7fd-42a6-99b5-8f9db1b1e9e7"
                 }
               ]
             },
-            "id": "c31bcf59-f4f5-4ffc-a863-a9be397d3e13"
+            "id": "60cc3414-2777-46b4-a073-6db572604c3c"
           }
         ],
         "false": []
       },
-      "id": "fb3828ab-0ec7-4048-b1d4-3af2b77fcce4"
+      "id": "22f21a7b-ff66-4a1c-bddb-400a4341e89c"
     }
   ],
   "leaveScript": []

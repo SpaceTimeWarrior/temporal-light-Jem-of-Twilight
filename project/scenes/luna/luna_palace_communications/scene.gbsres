@@ -2,15 +2,16 @@
   "_resourceType": "scene",
   "id": "3fa6bbf7-1a91-4b16-beab-14320da1aed8",
   "_index": 108,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "luna/luna palace Communications",
   "symbol": "scene_109",
   "x": 4217.317555147059,
   "y": 5640.688419117647,
   "width": 40,
-  "height": 18,
+  "height": 20,
   "backgroundId": "4248f3cd-21dc-4289-bf37-5d040c3f78e8",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "",
@@ -83,11 +84,19 @@
       "children": {
         "true": [
           {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+            },
+            "id": "83727326-04ed-465a-9816-33e68e502650"
+          },
+          {
             "command": "EVENT_IF_FLAGS_COMPARE",
             "args": {
               "variable": "46",
               "flag": 5,
-              "__collapseElse": false
+              "__collapseElse": false,
+              "__collapse": true
             },
             "children": {
               "true": [
@@ -425,8 +434,14 @@
                       {
                         "command": "EVENT_WAIT",
                         "args": {
-                          "time": 0.5,
-                          "frames": 30
+                          "time": {
+                            "type": "number",
+                            "value": 0.5
+                          },
+                          "frames": {
+                            "type": "number",
+                            "value": 30
+                          }
                         },
                         "id": "acac4fbb-e7bb-412a-bae9-34e2ff63dbe0"
                       },
@@ -998,8 +1013,14 @@
                       {
                         "command": "EVENT_WAIT",
                         "args": {
-                          "time": 0.5,
-                          "frames": 30
+                          "time": {
+                            "type": "number",
+                            "value": 0.5
+                          },
+                          "frames": {
+                            "type": "number",
+                            "value": 30
+                          }
                         },
                         "id": "c9734d8b-c19a-46e5-8942-89997c8f6563"
                       },
@@ -1238,6 +1259,13 @@
               ]
             },
             "id": "99f43e21-e2cf-4849-a70c-6bf5a278a77b"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+            },
+            "id": "f35ade85-105b-46a6-9554-172aef3a1b15"
           }
         ],
         "false": []
@@ -1248,5 +1276,5 @@
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "0f4+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+00c+0fe+004+0fa+001e+0fa+001e+0fa+001e+0fa+001e+0fa+001e+0fa+001e+0fa+001e+0fa6+"
+  "collisions": "0f4+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+006+0f22+00c+0fe+004+0fa+001e+0fa+001e+0fa+001e+0fa+001e+0fa+001e+0fa+001e+0fa+001e+0fa6+0050+"
 }

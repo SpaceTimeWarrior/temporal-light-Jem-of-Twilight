@@ -1,159 +1,88 @@
 {
   "_resourceType": "actor",
-  "id": "f3485a26-f8b8-4359-b5fe-4e2178c1f1d7",
-  "_index": 4,
-  "symbol": "actor_483",
-  "prefabId": "288db8e3-3f70-44d7-b719-59b74d347497",
+  "id": "21901031-aef0-4e12-96fb-dfa2f9d36fe3",
+  "_index": 3,
+  "symbol": "actor_474",
+  "prefabId": "",
   "name": "",
-  "x": 0,
-  "y": 3,
+  "coordinateType": "tiles",
+  "x": 26,
+  "y": 46,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+  "spriteSheetId": "6ccbb461-2b3f-41d6-9570-00d07e7132af",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "isPinned": true,
-  "persistent": true,
-  "collisionGroup": "",
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "2",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "script": [],
-  "startScript": [
+  "script": [
     {
-      "command": "EVENT_ACTOR_SET_STATE",
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
-        "actorId": "$self$",
-        "spriteStateId": "UI"
+        "actorId": "player",
+        "speed": 255
       },
-      "id": "0648bf18-1283-4678-b000-75c77c41424a"
+      "id": "01fbe3de-5bc6-4c7a-821a-cb0d6faec804"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "area locked"
+        ],
+        "avatarId": ""
+      },
+      "id": "9df23e54-c05e-42a4-82dd-f0bb4b55606f"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 15
+      },
+      "id": "4553dc7e-dcf2-4dcd-b6d3-946e6ae1d654"
     }
   ],
-  "updateScript": [
+  "startScript": [
     {
-      "command": "EVENT_IF",
+      "command": "EVENT_IF_FLAGS_COMPARE",
       "args": {
-        "variable": "17",
-        "operator": "==",
-        "comparator": "0",
-        "__collapseElse": false,
-        "condition": {
-          "type": "eq",
-          "valueA": {
-            "type": "variable",
-            "value": "17"
-          },
-          "valueB": {
-            "type": "number",
-            "value": 0
-          }
-        }
+        "variable": "51",
+        "flag": 0,
+        "__collapseElse": true
       },
       "children": {
         "true": [
           {
-            "command": "EVENT_ACTOR_SET_SPRITE",
+            "command": "EVENT_ACTOR_DEACTIVATE",
             "args": {
-              "actorId": "$self$",
-              "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77"
+              "actorId": "$self$"
             },
-            "id": "7b6a0844-1165-408d-8018-4da7cd0d98fa"
+            "id": "436d42e8-d0bc-4998-ae79-306fa6075a67"
           }
         ],
-        "false": [
-          {
-            "command": "EVENT_IF",
-            "args": {
-              "variable": "17",
-              "operator": "==",
-              "comparator": 1,
-              "__collapseElse": false,
-              "__collapse": false,
-              "condition": {
-                "type": "eq",
-                "valueA": {
-                  "type": "variable",
-                  "value": "17"
-                },
-                "valueB": {
-                  "type": "number",
-                  "value": 1
-                }
-              }
-            },
-            "children": {
-              "true": [
-                {
-                  "command": "EVENT_ACTOR_SET_SPRITE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020"
-                  },
-                  "id": "022b5541-403f-4eb5-bd7e-07b6f025cc85"
-                },
-                {
-                  "command": "EVENT_ACTOR_SET_STATE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteStateId": "UI"
-                  },
-                  "id": "3aeedf05-6674-47cb-8a24-d16c00eefa4a"
-                }
-              ],
-              "false": [
-                {
-                  "command": "EVENT_IF",
-                  "args": {
-                    "variable": "17",
-                    "operator": "==",
-                    "comparator": 2,
-                    "__collapseElse": false,
-                    "condition": {
-                      "type": "eq",
-                      "valueA": {
-                        "type": "variable",
-                        "value": "17"
-                      },
-                      "valueB": {
-                        "type": "number",
-                        "value": 2
-                      }
-                    }
-                  },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "a89863c8-1b3c-49ca-96d5-b97394907de6"
-                        },
-                        "id": "bac1fb33-8038-4d5a-a0d7-dc9bb0fe5c52"
-                      }
-                    ],
-                    "false": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "46d001e2-75f4-4bfc-b3a1-426edcc97aa6"
-                        },
-                        "id": "9a07f923-2680-4433-a0cc-d31076d124e6"
-                      }
-                    ]
-                  },
-                  "id": "37e23f6a-2306-4053-ba32-413c25e86009"
-                }
-              ]
-            },
-            "id": "53129107-2c27-4df2-ac15-126589bfda1b"
-          }
-        ]
+        "false": []
       },
-      "id": "6213cc00-1077-4716-be73-c393112e6c7d"
+      "id": "6637573d-4e35-4f48-b462-e3dfc40ee13c"
     }
   ],
+  "updateScript": [],
   "hit1Script": [],
-  "hit2Script": [],
+  "hit2Script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "f4ca08e1-a222-4818-9604-3745555ecc58"
+    }
+  ],
   "hit3Script": []
 }

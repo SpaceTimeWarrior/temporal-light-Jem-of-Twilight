@@ -9,8 +9,9 @@
   "y": 1385.8655462184875,
   "width": 135,
   "height": 18,
-  "backgroundId": "074aab26-d7b4-4867-9ed1-2d5ea3b50226",
+  "backgroundId": "45021678-5939-49e9-b9f9-85307d1ef2cf",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "",
@@ -37,17 +38,66 @@
   "playerSpriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
   "script": [
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "musicId": "6bc014a7-e7a7-4c91-b359-51fedd130f7b"
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
       },
-      "id": "6efd99cf-9644-49ee-8f59-9f93a2cfb54c"
+      "id": "f8bc8996-60d2-441a-95f8-3627da7500a8"
+    },
+    {
+      "command": "EVENT_PREP_MENU",
+      "args": {
+        "xnoverlay": 0,
+        "ynoverlay": 13,
+        "color": "black",
+        "xoverlay": 0,
+        "yoverlay": 0,
+        "overlayw": 20,
+        "overlayh": 5,
+        "xsource": 115,
+        "ysource": 13
+      },
+      "id": "09b0205f-d807-46ea-a313-d44879c65de5"
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {
+        "__collapse": false,
+        "__label": "music event group"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            },
+            "id": "8f820cd1-cc14-4e72-9cac-d91ce28fea22"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "519868a6-fe9d-4026-b2b8-5ec13a2bf391"
+          }
+        ]
+      },
+      "id": "146287f1-15d9-45f2-88fa-c76e80621816"
     },
     {
       "command": "EVENT_SET_TIMER_SCRIPT",
       "args": {
         "duration": 0.1,
-        "frames": 4,
+        "frames": 0.125,
         "__scriptTabs": "end",
         "units": "frames",
         "timer": 1
@@ -60,14 +110,15 @@
               "actorId": "$self$",
               "x": {
                 "type": "number",
-                "value": 10
+                "value": 1
               },
               "y": {
                 "type": "number",
                 "value": 0
               },
               "moveType": "horizontal",
-              "useCollisions": false
+              "useCollisions": false,
+              "collideWith": []
             },
             "id": "6fc5fe3b-26dd-49cb-a34c-00add0c8f590"
           }

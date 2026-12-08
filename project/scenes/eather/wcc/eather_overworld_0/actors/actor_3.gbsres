@@ -1,91 +1,119 @@
 {
   "_resourceType": "actor",
-  "id": "45037305-b510-4ab7-8ac4-6107f83199b4",
-  "_index": 4,
-  "symbol": "actor_177",
-  "prefabId": "",
+  "id": "46b95711-6878-470a-8616-6d9ee898dbcf",
   "name": "",
-  "x": 54,
-  "y": 37,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
-  "paletteId": "",
+  "prefabId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
+  "paletteId": "",
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
+  "symbol": "actor_1142",
   "script": [
     {
-      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "player",
-        "speed": 255
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
       },
-      "id": "c6583375-41ac-4b0b-adc0-b0d80b49db40"
+      "id": "38d3d684-38fe-4b94-a5d1-8f46474694e9"
     },
     {
-      "command": "EVENT_TEXT",
+      "command": "EVENT_GROUP",
       "args": {
-        "text": [
-          "Rug store >"
-        ],
-        "avatarId": ""
-      },
-      "id": "2ea14f89-dbdd-4630-949a-bd2a49a8dc0f"
-    },
-    {
-      "command": "EVENT_IF",
-      "args": {
-        "variable": "14",
-        "operator": "!=",
-        "comparator": 1,
-        "__collapseElse": true,
-        "condition": {
-          "type": "ne",
-          "valueA": {
-            "type": "variable",
-            "value": "14"
-          },
-          "valueB": {
-            "type": "number",
-            "value": 1
-          }
-        }
+        "__collapse": true
       },
       "children": {
         "true": [
           {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 255
+            },
+            "id": "89b51f9d-9394-4eac-bc53-852ecfcffec0"
+          },
+          {
             "command": "EVENT_TEXT",
             "args": {
               "text": [
-                "Jem: hopefully \nthe floors can\nbe covered up",
-                "with these"
+                "Rug store >"
               ],
-              "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+              "avatarId": ""
             },
-            "id": "738dfcec-0031-4a6a-ab03-4c3a8ca41aca"
+            "id": "3a6088bd-2bec-41a9-a518-74aaac7ad36c"
+          },
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "variable": "14",
+              "operator": "!=",
+              "comparator": 1,
+              "__collapseElse": true,
+              "condition": {
+                "type": "ne",
+                "valueA": {
+                  "type": "variable",
+                  "value": "14"
+                },
+                "valueB": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Jem: hopefully \nthe floors can\nbe covered up",
+                      "with these"
+                    ],
+                    "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+                  },
+                  "id": "524ad510-12ee-4d3d-8e22-ab8a2efbbe13"
+                }
+              ],
+              "false": []
+            },
+            "id": "f525df55-ab72-4f3b-9c32-5bf21f6912a5"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 15
+            },
+            "id": "1269c015-e836-4bd0-a6ad-be7558b2368f"
           }
-        ],
-        "false": []
+        ]
       },
-      "id": "c76f5c22-8b83-4833-b45d-294c7da131e7"
+      "id": "ff2a1116-d22b-4009-93e2-62de8453566f"
     },
     {
-      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "player",
-        "speed": 15
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
       },
-      "id": "c51d59de-94fc-4301-b9cf-778bc07627b2"
+      "id": "26b05831-12cb-4904-bc65-5dd02a459f3a"
     }
   ],
   "startScript": [],
   "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
-  "hit3Script": []
+  "hit3Script": [],
+  "coordinateType": "tiles",
+  "x": 54,
+  "y": 41,
+  "_index": 3
 }

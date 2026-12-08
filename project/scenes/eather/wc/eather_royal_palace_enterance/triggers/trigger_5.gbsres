@@ -1,0 +1,74 @@
+{
+  "_resourceType": "trigger",
+  "id": "df580df2-4da7-46b2-9124-3c6eb775a76d",
+  "name": "",
+  "prefabId": "",
+  "x": 44,
+  "y": 44,
+  "symbol": "trigger_525",
+  "prefabScriptOverrides": {},
+  "width": 4,
+  "height": 4,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 255
+            },
+            "id": "565478ef-c6cc-41d5-a23d-012b114b8249"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Magic school ^\nWolfsbane Palace <\nSpaceport *"
+              ],
+              "avatarId": ""
+            },
+            "id": "524a1461-3a96-4860-a724-0c755d287346"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 15
+            },
+            "id": "ae2ee05c-6a57-4f29-b07c-eac5ee94f510"
+          }
+        ]
+      },
+      "id": "7cf0d643-d335-4c0b-a509-3da88f267e8a"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ]
+      },
+      "id": "83bd03f6-8533-47d1-a342-30ac858cc51c"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
+      },
+      "id": "86613616-0bdb-4df5-86cc-50ad7da282c8"
+    }
+  ],
+  "_index": 4
+}

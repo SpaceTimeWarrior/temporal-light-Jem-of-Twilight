@@ -1,15 +1,16 @@
 {
   "_resourceType": "actor",
-  "id": "998fdaa8-2eae-48f8-a870-9a78e1cd7973",
+  "id": "f134a702-ae2f-4e29-b70b-593212f2254d",
   "_index": 0,
-  "symbol": "actor_552",
+  "symbol": "actor_555",
   "prefabId": "",
   "name": "Save point",
-  "x": 10,
+  "coordinateType": "tiles",
+  "x": 9,
   "y": 11,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
+  "spriteSheetId": "aac0f085-d37b-4dc4-9403-363a5acbb7fa",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
@@ -17,15 +18,23 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "85fc4f48-f73c-45c6-9a61-ce345f76c79b"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "012e7185-d880-4192-9c8c-3dd7e81c8e96"
+      "id": "f9a9fc3e-ea6e-4918-83c6-5cced1d1ca03"
     },
     {
       "command": "EVENT_TEXT",
@@ -35,7 +44,7 @@
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "9431248b-f929-4ba4-bbfe-043de06465db"
+      "id": "0bad0997-8721-40de-8d72-79bc538cab46"
     },
     {
       "command": "EVENT_TEXT",
@@ -45,7 +54,7 @@
         ],
         "avatarId": ""
       },
-      "id": "2c980fa2-3f41-4665-a047-254f53abd3d6"
+      "id": "ba8762b9-16fc-4e16-99f3-993e9094c7fe"
     },
     {
       "command": "EVENT_CHOICE",
@@ -54,7 +63,7 @@
         "trueText": "sleep and save",
         "falseText": "don't sleep"
       },
-      "id": "96c58307-0868-4a58-b00d-03e763139de1"
+      "id": "8576afa6-ff36-440b-ad5e-64cc42a30527"
     },
     {
       "command": "EVENT_SET_VALUE",
@@ -65,7 +74,7 @@
           "value": 20
         }
       },
-      "id": "ef967da7-2169-4d9d-af9a-c3abeaadc32c"
+      "id": "7bf691b4-468e-43e2-8d59-ca8d96a53dca"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -73,7 +82,7 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "d4a3daa5-f741-410b-a4bf-c0a16f465c15"
+      "id": "a5dfb128-78a4-4da6-ae41-695ed4e1b7bd"
     },
     {
       "command": "EVENT_IF",
@@ -105,24 +114,31 @@
                       "value": "33"
                     }
                   },
-                  "id": "fdd5108f-3c96-49b6-9220-7047c9202b5e"
+                  "id": "d0d82947-2edc-414c-bbb5-bf817e12abfe"
                 }
               ],
               "false": []
             },
-            "id": "704af11b-48ed-4f9d-a80a-b3fdfdccd2c7"
+            "id": "bc094f3e-5e75-473c-9482-cfae28e1f291"
           },
           {
             "command": "EVENT_CALL_CUSTOM_EVENT",
             "args": {
               "customEventId": "0f86c7d5-dd4c-4dae-9a01-a984c776f373"
             },
-            "id": "1397bca5-2e36-4db4-9842-97fc59fd8128"
+            "id": "4bbf92b2-8ed9-4dd4-a294-fbef5fe8b8f9"
           }
         ],
         "false": []
       },
-      "id": "088d5d67-af29-4411-b5fb-d831ec9e32a3"
+      "id": "c62d5790-332d-4c50-9f4e-85d43c367c12"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "f0a2ea34-05f9-4965-ac60-beb121ac382b"
     }
   ],
   "startScript": [],

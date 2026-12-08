@@ -5,6 +5,7 @@
   "symbol": "actor_467",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 9,
   "y": 11,
   "frame": 0,
@@ -17,6 +18,9 @@
   "isPinned": false,
   "persistent": true,
   "collisionGroup": "1",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [],
   "startScript": [
@@ -226,7 +230,11 @@
                 "value": "43"
               },
               "moveType": "horizontal",
-              "useCollisions": true
+              "useCollisions": true,
+              "collideWith": [
+                "walls",
+                "actors"
+              ]
             },
             "id": "46e682a3-27a8-4df3-85d1-2726621ff107"
           }
@@ -345,30 +353,51 @@
                               "id": "e7b52faf-140b-45d2-9c11-2f091a7527be"
                             },
                             {
-                              "command": "EVENT_LAUNCH_PROJECTILE",
-                              "args": {
-                                "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
-                                "spriteStateId": "",
-                                "actorId": "$self$",
-                                "x": 0,
-                                "y": 0,
-                                "otherActorId": "$self$",
-                                "direction": "right",
-                                "angle": 0,
-                                "angleVariable": "L0",
-                                "directionType": "actor",
-                                "initialOffset": 16,
-                                "speed": 2,
-                                "animSpeed": 15,
-                                "lifeTime": 1,
-                                "loopAnim": true,
-                                "destroyOnHit": true,
-                                "collisionGroup": "2",
-                                "collisionMask": [
-                                  "player"
+                              "command": "EVENT_GROUP",
+                              "args": {},
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_LOAD_PROJECTILE_SLOT",
+                                    "args": {
+                                      "__section": "projectile",
+                                      "slot": 1,
+                                      "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+                                      "spriteStateId": "",
+                                      "speed": 2,
+                                      "animSpeed": 15,
+                                      "lifeTime": 1,
+                                      "initialOffset": 16,
+                                      "loopAnim": true,
+                                      "destroyOnHit": true,
+                                      "collisionGroup": "2",
+                                      "collisionMask": [
+                                        "1",
+                                        "player"
+                                      ]
+                                    },
+                                    "id": "b98310e5-02a8-407c-836d-7d8910343b17"
+                                  },
+                                  {
+                                    "command": "EVENT_LAUNCH_PROJECTILE_SLOT",
+                                    "args": {
+                                      "__section": "source",
+                                      "actorId": "$self$",
+                                      "x": 0,
+                                      "y": 0,
+                                      "directionType": "actor",
+                                      "otherActorId": "$self$",
+                                      "direction": "right",
+                                      "angle": 0,
+                                      "angleVariable": "L0",
+                                      "targetActorId": "$self$",
+                                      "slot": 1
+                                    },
+                                    "id": "fd47097f-3928-4a35-b5b3-27b65edec555"
+                                  }
                                 ]
                               },
-                              "id": "57ee8b3d-62a9-4d53-a605-db1308ffd22a"
+                              "id": "f08fa5fc-4c96-4392-9e75-a25354779f13"
                             }
                           ],
                           "false": [
@@ -397,30 +426,51 @@
                               "id": "f2f169e7-655c-446a-9984-70c01472a31d"
                             },
                             {
-                              "command": "EVENT_LAUNCH_PROJECTILE",
-                              "args": {
-                                "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
-                                "spriteStateId": "",
-                                "actorId": "$self$",
-                                "x": 0,
-                                "y": 0,
-                                "otherActorId": "$self$",
-                                "direction": "right",
-                                "angle": 0,
-                                "angleVariable": "L0",
-                                "directionType": "actor",
-                                "initialOffset": 16,
-                                "speed": 2,
-                                "animSpeed": 15,
-                                "lifeTime": 0.1,
-                                "loopAnim": true,
-                                "destroyOnHit": true,
-                                "collisionGroup": "2",
-                                "collisionMask": [
-                                  "player"
+                              "command": "EVENT_GROUP",
+                              "args": {},
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_LOAD_PROJECTILE_SLOT",
+                                    "args": {
+                                      "__section": "projectile",
+                                      "slot": 1,
+                                      "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+                                      "spriteStateId": "",
+                                      "speed": 2,
+                                      "animSpeed": 15,
+                                      "lifeTime": 1,
+                                      "initialOffset": 16,
+                                      "loopAnim": true,
+                                      "destroyOnHit": true,
+                                      "collisionGroup": "2",
+                                      "collisionMask": [
+                                        "1",
+                                        "player"
+                                      ]
+                                    },
+                                    "id": "5ff6ea6e-9030-47e4-8849-65b31d1618b4"
+                                  },
+                                  {
+                                    "command": "EVENT_LAUNCH_PROJECTILE_SLOT",
+                                    "args": {
+                                      "__section": "source",
+                                      "actorId": "$self$",
+                                      "x": 0,
+                                      "y": 0,
+                                      "directionType": "actor",
+                                      "otherActorId": "$self$",
+                                      "direction": "right",
+                                      "angle": 0,
+                                      "angleVariable": "L0",
+                                      "targetActorId": "$self$",
+                                      "slot": 1
+                                    },
+                                    "id": "ec667f07-1bf2-4b3b-a3f0-87e77bd6a0c7"
+                                  }
                                 ]
                               },
-                              "id": "de23f07c-89ea-4ecc-8064-b2a87148d93d"
+                              "id": "1d4cb1cd-8511-4b43-9a74-5b1f84e589c2"
                             }
                           ]
                         },
@@ -444,7 +494,11 @@
                       "value": "43"
                     },
                     "moveType": "horizontal",
-                    "useCollisions": true
+                    "useCollisions": true,
+                    "collideWith": [
+                      "walls",
+                      "actors"
+                    ]
                   },
                   "id": "f3e03864-0265-41bc-b654-809a60a3c5f6"
                 }

@@ -33,6 +33,40 @@
       "id": "28c29141-fd24-48ed-9de0-088236945000"
     },
     {
+      "command": "EVENT_GROUP",
+      "args": {
+        "__collapse": false,
+        "__label": "music event group"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 15
+              }
+            },
+            "id": "42e93d52-5aaf-49ca-af3e-325c73ff65fb"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "84245bde-12fe-4e2b-aec4-a066e79986ac"
+          }
+        ]
+      },
+      "id": "d18ec1e2-1095-4d99-ac2d-23a68391ad4f"
+    },
+    {
       "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
         "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"

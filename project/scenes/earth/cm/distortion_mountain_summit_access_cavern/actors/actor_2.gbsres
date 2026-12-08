@@ -5,6 +5,7 @@
   "symbol": "actor_814",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 18,
   "y": 1,
   "frame": 0,
@@ -17,6 +18,9 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [],
   "startScript": [],
@@ -77,8 +81,14 @@
     {
       "command": "EVENT_WAIT",
       "args": {
-        "time": 0.5,
-        "frames": 30
+        "time": {
+          "type": "number",
+          "value": 0.5
+        },
+        "frames": {
+          "type": "number",
+          "value": 30
+        }
       },
       "id": "612bb89b-3a37-4596-8263-a72703976a0b"
     }

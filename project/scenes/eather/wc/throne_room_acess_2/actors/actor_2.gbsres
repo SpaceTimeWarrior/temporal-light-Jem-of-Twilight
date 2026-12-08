@@ -5,6 +5,7 @@
   "symbol": "actor_111",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 6,
   "y": 10,
   "frame": 0,
@@ -17,8 +18,18 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "f2c95365-5a5b-421a-9a2c-840d83522706"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
@@ -49,8 +60,7 @@
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "their internal \nvoice: did I say \nsomething to",
-          "anger her"
+          "their internal \nvoice: did I say \nsomething to\nanger her"
         ],
         "avatarId": ""
       },
@@ -81,6 +91,13 @@
         "speed": 15
       },
       "id": "6e1fda6c-7ba5-43d3-9e1f-22ef2b831aff"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "737ecdfc-752b-439c-a228-b21555199843"
     }
   ],
   "startScript": [

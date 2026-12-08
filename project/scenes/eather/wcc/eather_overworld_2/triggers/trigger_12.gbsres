@@ -1,0 +1,85 @@
+{
+  "_resourceType": "trigger",
+  "id": "d35d8a1a-4439-4c79-a61a-4d6783956754",
+  "name": "",
+  "prefabId": "",
+  "x": 7,
+  "y": 60,
+  "symbol": "trigger_529",
+  "prefabScriptOverrides": {},
+  "width": 4,
+  "height": 4,
+  "script": [
+    {
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "override": false,
+        "__scriptTabs": "press"
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_GROUP",
+            "args": {
+              "__collapse": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+                  "args": {
+                    "actorId": "player",
+                    "speed": 255
+                  },
+                  "id": "7a7320bf-3fd7-4e17-a526-054822cf06a9"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Wolfsbane palace ^\nMagic school ^\nSpaceport * "
+                    ],
+                    "avatarId": ""
+                  },
+                  "id": "8e7dc443-9bf0-4fcd-b058-1fe3dbf4d573"
+                },
+                {
+                  "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+                  "args": {
+                    "actorId": "player",
+                    "speed": 15
+                  },
+                  "id": "ebd530d3-3f29-4643-9c87-ea6df15afd68"
+                }
+              ]
+            },
+            "id": "abd682f0-9ce5-49db-b859-0cca5f2c5e1f"
+          }
+        ]
+      },
+      "id": "e869525a-a180-4f77-887e-c3e9103b7008"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_REMOVE_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ]
+      },
+      "id": "29f59918-aeb6-489b-bc3d-c7236a3e1647"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
+      },
+      "id": "b80e387a-244a-4587-8c80-ca9036a52bd0"
+    }
+  ],
+  "_index": 11
+}

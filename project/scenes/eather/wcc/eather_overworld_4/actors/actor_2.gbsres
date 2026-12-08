@@ -5,6 +5,7 @@
   "symbol": "actor_470",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 31,
   "y": 13,
   "frame": 0,
@@ -17,6 +18,9 @@
   "isPinned": false,
   "persistent": true,
   "collisionGroup": "1",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [],
   "startScript": [
@@ -226,7 +230,11 @@
                 "value": "43"
               },
               "moveType": "horizontal",
-              "useCollisions": true
+              "useCollisions": true,
+              "collideWith": [
+                "walls",
+                "actors"
+              ]
             },
             "id": "d1ba1abc-a34b-42d1-8f40-c5ccf41d0118"
           }
@@ -444,7 +452,11 @@
                       "value": "43"
                     },
                     "moveType": "horizontal",
-                    "useCollisions": true
+                    "useCollisions": true,
+                    "collideWith": [
+                      "walls",
+                      "actors"
+                    ]
                   },
                   "id": "9015225a-a75e-425b-b51c-2355172a1b35"
                 }

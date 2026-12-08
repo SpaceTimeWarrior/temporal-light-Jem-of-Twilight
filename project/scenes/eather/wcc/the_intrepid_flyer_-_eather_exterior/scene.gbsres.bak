@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "13740fd3-3c85-4523-87d1-fc6e690f075e",
   "_index": 49,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "eather/wcc/the intrepid flyer - Eather exterior",
   "symbol": "scene_50",
   "x": 2529.561872209821,
@@ -11,16 +11,44 @@
   "height": 48,
   "backgroundId": "c21c6f48-d16f-43d7-869d-8d7eb433e03e",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [],
   "autoFadeSpeed": 1,
   "script": [
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "ae3f61af-8ae4-4e4b-8e34-f9744fccfa54"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "05c13590-0c93-4472-b312-761295d48a33"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 13
+              }
+            },
+            "id": "bead182b-10c6-4f1a-bad0-58f0f2be3bdd"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "6cc7b566-b62d-48cf-a554-c7cf402eaf40"
+          }
+        ]
+      },
+      "id": "3a6b07b2-5230-49bc-9754-0d8eb00cbc5c"
     },
     {
       "command": "EVENT_SET_VALUE",

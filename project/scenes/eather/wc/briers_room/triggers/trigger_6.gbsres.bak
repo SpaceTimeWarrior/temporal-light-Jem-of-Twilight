@@ -1,0 +1,287 @@
+{
+  "_resourceType": "trigger",
+  "id": "3d7b4107-0bf2-4495-bdf6-a09d0f78ab16",
+  "name": "",
+  "prefabId": "",
+  "x": 7,
+  "y": 25,
+  "symbol": "trigger_523",
+  "prefabScriptOverrides": {},
+  "width": 4,
+  "height": 5,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "not",
+          "value": {
+            "type": "variable",
+            "value": "33"
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_INPUT_SCRIPT",
+            "args": {
+              "input": [
+                "a"
+              ],
+              "override": true,
+              "__scriptTabs": "press"
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_DIRECTION",
+                  "args": {
+                    "actorId": "b2ba4a3b-2726-4afc-9212-75a425dd97e8",
+                    "direction": {
+                      "type": "direction",
+                      "value": "up"
+                    }
+                  },
+                  "id": "c2aa9a20-b25a-4edc-950d-cbb56a347420"
+                },
+                {
+                  "command": "EVENT_ACTOR_EMOTE",
+                  "args": {
+                    "actorId": "b2ba4a3b-2726-4afc-9212-75a425dd97e8",
+                    "emoteId": "2d4b251d-0241-40eb-98e1-e396b236772c"
+                  },
+                  "id": "20bae567-edf1-4783-8436-f0d6340bc55b"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": "dmg"
+                  },
+                  "id": "34c8d82a-4b45-446d-9d34-1a700780d41f"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Brier:\nZZZZZZ\nZZZZZZ"
+                    ],
+                    "avatarId": "50351711-ea34-408d-babe-fe4c34ad8912"
+                  },
+                  "id": "16e1698a-d449-4a81-93c3-51fc9b7cd401"
+                },
+                {
+                  "command": "EVENT_IF_FLAGS_COMPARE",
+                  "args": {
+                    "variable": "23",
+                    "flag": 12,
+                    "__collapseElse": false,
+                    "__collapse": true
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_PALETTE_SET_UI",
+                        "args": {
+                          "palette": ""
+                        },
+                        "id": "d356a673-fe77-49bd-b9b6-684070308500"
+                      },
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "Jem:still \nsleeping as \nusual."
+                          ],
+                          "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+                        },
+                        "id": "fc1d703b-66df-408b-b25e-4e875d1fc23a"
+                      },
+                      {
+                        "command": "EVENT_PALETTE_SET_UI",
+                        "args": {
+                          "palette": "dmg"
+                        },
+                        "id": "76788d91-4240-4881-9de6-688a5228a0b7"
+                      },
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "Brier:\nZZZZZZ\nZZZZZZ"
+                          ],
+                          "avatarId": ""
+                        },
+                        "id": "9c622bdb-381e-49b0-94d6-a8e67c6ce557"
+                      },
+                      {
+                        "command": "EVENT_PALETTE_SET_UI",
+                        "args": {
+                          "palette": ""
+                        },
+                        "id": "b57be510-f88c-4bb8-a3ed-a3fe9d2f071e"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "Jem:I will leave a\nsurprise for her \nwhen she wakes."
+                          ],
+                          "avatarId": ""
+                        },
+                        "id": "cc606fc4-fe4a-4581-abeb-c24e35d29138"
+                      }
+                    ]
+                  },
+                  "id": "1db6aba1-a915-4c5b-9f8b-3b8b3b8d3894"
+                },
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "variable": "33",
+                    "__collapseElse": false,
+                    "condition": {
+                      "type": "variable",
+                      "value": "33"
+                    },
+                    "__collapse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_PALETTE_SET_UI",
+                        "args": {
+                          "palette": "dmg",
+                          "__collapse": true
+                        },
+                        "id": "d800985d-bbca-4981-aad6-4ee2ac6ee77d"
+                      },
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "Brier: I \nwouldn't trust \nhim if I where",
+                            "you... you will\ncall this off."
+                          ],
+                          "avatarId": "50351711-ea34-408d-babe-fe4c34ad8912",
+                          "__collapse": true
+                        },
+                        "id": "4d800a1b-a55a-4b25-92c9-37392c1a0957"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_EMOTE",
+                        "args": {
+                          "actorId": "player",
+                          "emoteId": "9df5f63f-ea47-447e-9b14-cb2dbafb697d",
+                          "__collapse": true
+                        },
+                        "id": "e9541da1-2687-4cab-9b0b-56be84d47966"
+                      },
+                      {
+                        "command": "EVENT_PALETTE_SET_UI",
+                        "args": {
+                          "palette": "",
+                          "__collapse": true
+                        },
+                        "id": "81dfa577-614d-40c4-8e0e-41a08ee07c83"
+                      },
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "jem: first off\nthat is my \ndecision to make",
+                            "and stop using \nmind magic to \nforce me to make",
+                            "a decision."
+                          ],
+                          "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e",
+                          "__collapse": true
+                        },
+                        "id": "00579d2c-2099-4b90-9f7e-f77f78ff4f97"
+                      },
+                      {
+                        "command": "EVENT_ACTOR_EMOTE",
+                        "args": {
+                          "actorId": "$self$",
+                          "emoteId": "56423c9c-dca0-4f5b-ad92-28e9660d50f1",
+                          "__collapse": true
+                        },
+                        "id": "eed019e4-d0a0-4242-b21b-1fa2fdd68f73"
+                      },
+                      {
+                        "command": "EVENT_PALETTE_SET_UI",
+                        "args": {
+                          "palette": "dmg",
+                          "__collapse": true
+                        },
+                        "id": "4f9aef62-c798-4a4b-93cf-573bca242b21"
+                      },
+                      {
+                        "command": "EVENT_TEXT",
+                        "args": {
+                          "text": [
+                            "Brier: fine then\nare you going to\ngive up the",
+                            "crown so I may\nrule the world\nand You will",
+                            "have whomever\nyou want to \nmarry"
+                          ],
+                          "avatarId": "50351711-ea34-408d-babe-fe4c34ad8912",
+                          "__collapse": true
+                        },
+                        "id": "c44ad0a6-b657-42ac-988b-e0f2f99d7c78"
+                      }
+                    ],
+                    "false": []
+                  },
+                  "id": "397afa37-0c35-481e-93b4-fd81a980007c"
+                }
+              ]
+            },
+            "id": "2043d23e-cdf4-42a5-b8e6-bc84bca97914"
+          }
+        ],
+        "false": []
+      },
+      "id": "8510c848-1f06-4ffb-be41-8448f47cfafa"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "not",
+          "value": {
+            "type": "variable",
+            "value": "33"
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_REMOVE_INPUT_SCRIPT",
+            "args": {
+              "input": [
+                "a"
+              ]
+            },
+            "id": "66624c28-3660-4625-aca3-de0c7ab49f9f"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "f51ee92e-d312-48c3-a85f-d4a292789321"
+            },
+            "id": "a419424f-5af3-454f-afd4-8809369dbedd"
+          }
+        ],
+        "false": []
+      },
+      "id": "40740352-54bb-4e01-babf-703d13242e6c"
+    }
+  ],
+  "_index": 5
+}

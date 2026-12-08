@@ -1,12 +1,13 @@
 {
   "_resourceType": "actor",
-  "id": "81965c34-bfb4-44de-ae0b-b12047a5f833",
-  "_index": 5,
-  "symbol": "actor_108",
+  "id": "9f93b7db-523e-4bd4-a663-8e8cfbddd461",
+  "_index": 4,
+  "symbol": "actor_106",
   "prefabId": "",
   "name": "",
-  "x": 10,
-  "y": 30,
+  "coordinateType": "tiles",
+  "x": 9,
+  "y": 6,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
@@ -17,26 +18,36 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "cf4567ac-24d3-4106-9a05-366c8a18b44a"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "c5f8fcf4-ce8b-4139-b38c-e0c323a13b19"
+      "id": "11c5be5b-1cd2-484d-956f-11c08ff57f9c"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
           "Robot Guard:\nIdentity Princess \nJem Wolfsbane ",
-          "Audiance\nautomatically\ngranted"
+          "Audience\nautomatically\ngranted"
         ],
         "avatarId": ""
       },
-      "id": "fbd14fe4-5d6d-4a32-94c7-e1b09991e6a2"
+      "id": "38f29160-0e07-482e-ba01-98d6573f7d98"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -44,7 +55,14 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "4a50926e-f99e-4cc2-9e57-f6b12c3359f8"
+      "id": "9d7e0225-ed23-41d7-bd41-305294a26c92"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "0bde7262-02d9-4002-8c96-b18eef1f072d"
     }
   ],
   "startScript": [
@@ -53,7 +71,7 @@
       "args": {
         "actorId": "$self$"
       },
-      "id": "3b21cab3-4990-4188-9ef6-2b0641c30139"
+      "id": "19ec46b6-154c-4769-b4dc-632040092176"
     }
   ],
   "updateScript": [],

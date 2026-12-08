@@ -5,6 +5,7 @@
   "symbol": "actor_252",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 15,
   "y": 23,
   "frame": 0,
@@ -17,6 +18,9 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
@@ -91,7 +95,7 @@
                   "command": "EVENT_TEXT",
                   "args": {
                     "text": [
-                      "Ember:I have to \nmake funeral\npreperations.",
+                      "Ember:I have to \nmake funeral\npreparations.",
                       "sorry I can't \ntalk more right\nnow"
                     ],
                     "avatarId": "a9c9efc3-dd6d-48f9-b8cf-b31a40daa917"
@@ -207,7 +211,7 @@
                                   "Jem: When did it\nhappen."
                                 ],
                                 "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e",
-                                "__collapse": true
+                                "__collapse": false
                               },
                               "id": "86c0059e-ec43-4621-ac07-326789dc61a1"
                             },
@@ -227,7 +231,7 @@
                                   "be a female \nwolfcat with\ndark fur."
                                 ],
                                 "avatarId": "a9c9efc3-dd6d-48f9-b8cf-b31a40daa917",
-                                "__collapse": true
+                                "__collapse": false
                               },
                               "id": "833dd3ca-538e-4800-bec1-db6f4aca182a"
                             },
@@ -253,7 +257,7 @@
                                   "gift."
                                 ],
                                 "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e",
-                                "__collapse": true
+                                "__collapse": false
                               },
                               "id": "8e4e2ece-eab4-47f4-b1b7-e473448642a7"
                             },
@@ -281,14 +285,14 @@
                                   "Ember: That is\nhis......I\nunderstand....",
                                   "I have been \ntelling him to \nstay within the",
                                   "protection of\nthe solar \ncouncil guard",
-                                  "too be honest \nwith his \ndemenor I am",
-                                  "supprised he \nhadn't died \nearlier.",
+                                  "too be honest \nwith his \nDemeanor I am",
+                                  "surprised he \nhadn't died \nearlier.",
                                   "Well I guess our\nchild will hatch\nfatherless. Even",
                                   "Jem if you did I\nwill still \nprotect you just",
                                   "I won't agree \nwith it."
                                 ],
                                 "avatarId": "a9c9efc3-dd6d-48f9-b8cf-b31a40daa917",
-                                "__collapse": true
+                                "__collapse": false
                               },
                               "id": "e58bcc8c-5594-4b66-9b2b-df4491a8e86f"
                             },
@@ -319,7 +323,7 @@
                                 "operator": "==",
                                 "comparator": 2,
                                 "__collapseElse": false,
-                                "__collapse": true,
+                                "__collapse": false,
                                 "condition": {
                                   "type": "eq",
                                   "valueA": {
@@ -351,7 +355,7 @@
                                         "protec...."
                                       ],
                                       "avatarId": "a9c9efc3-dd6d-48f9-b8cf-b31a40daa917",
-                                      "__collapse": true
+                                      "__collapse": false
                                     },
                                     "id": "c65a1779-cab1-4ff4-b0b8-22922f6eb912"
                                   },
@@ -370,7 +374,7 @@
                                         "Jem: You talk\ntoo much....."
                                       ],
                                       "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e",
-                                      "__collapse": true
+                                      "__collapse": false
                                     },
                                     "id": "f371f343-910c-42d9-8de9-3be158497453"
                                   },
@@ -404,7 +408,7 @@
                                       "variable": "46",
                                       "flag": 1,
                                       "__collapseElse": false,
-                                      "__collapse": true
+                                      "__collapse": false
                                     },
                                     "children": {
                                       "true": [
@@ -481,7 +485,7 @@
                                                     }
                                                   },
                                                   "__collapseElse": false,
-                                                  "__collapse": true
+                                                  "__collapse": false
                                                 },
                                                 "children": {
                                                   "true": [
@@ -803,9 +807,9 @@
                                     "args": {
                                       "text": [
                                         "jem:Not to my\nknowledge. But\nhis insight",
-                                        "might of been\nhelpful.I did\nhear from ",
+                                        "might of been\nhelpful. I did\nhear from ",
                                         "Flare's father\nthat most of the\nworld leaders",
-                                        "hate him or at\nleast indiferent"
+                                        "hate him or at\nleast \nindifferent"
                                       ],
                                       "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e",
                                       "__collapse": false
@@ -864,7 +868,7 @@
                                             "option8": "",
                                             "cancelOnB": true,
                                             "layout": "dialogue",
-                                            "__collapse": true
+                                            "__collapse": false
                                           },
                                           "id": "8e9e4d90-7973-49a9-a776-81bf808c0559"
                                         },
@@ -1124,7 +1128,7 @@
                                               "you did not \nkill him"
                                             ],
                                             "avatarId": "a9c9efc3-dd6d-48f9-b8cf-b31a40daa917",
-                                            "__collapse": true
+                                            "__collapse": false
                                           },
                                           "id": "f54698f1-839c-4382-bde6-b51284b960b0"
                                         }
@@ -1183,7 +1187,7 @@
                                     "command": "EVENT_TEXT",
                                     "args": {
                                       "text": [
-                                        "Jem: Yes,but I \nmanaged to break\nfree of it. you",
+                                        "Jem: Yes, but I \nmanaged to break\nfree of it. you",
                                         "don't have the \nsame power do \nyou"
                                       ],
                                       "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
@@ -1232,11 +1236,11 @@
                                     "command": "EVENT_TEXT",
                                     "args": {
                                       "text": [
-                                        "Ember: I have a\nstrong fealing\nyou did the",
+                                        "Ember: I have a\nstrong feeling\nyou did the",
                                         "right thing. You\nstopped him\nbefore he",
                                         "screwed the \nwhole solar \ncouncil's",
-                                        "integrety. After\nresearching the\ncase he was on",
-                                        "he did do \ninnapropriate\nconduct for a ",
+                                        "integrity. After\nresearching the\ncase he was on",
+                                        "he did do \nInappropriate\nconduct for a ",
                                         "council member.\nI am sorry it\nhad to end like ",
                                         "this. but flare\nis now at the\nmercy of the ",
                                         "Earth's king"
@@ -1483,7 +1487,7 @@
                         "command": "EVENT_TEXT",
                         "args": {
                           "text": [
-                            "Jem: Sadly not\ngood. First he \nmoveed me out of",
+                            "Jem: Sadly not\ngood. First he \nmoved me out of",
                             "the tower. The\nfloor is trash\nin the new",
                             "building. Lastly\nI have to find \nsomeone of royal",
                             "birth that isn't\na prick. Or I am\ncut off."

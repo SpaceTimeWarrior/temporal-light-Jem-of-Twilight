@@ -1,149 +1,165 @@
 {
   "_resourceType": "actor",
-  "id": "0edd32ad-ea9f-4646-b631-559daa24d30e",
-  "_index": 3,
-  "symbol": "actor_281",
+  "id": "26181e47-9630-40b3-90ac-92c714ab2508",
+  "_index": 2,
+  "symbol": "actor_396",
   "prefabId": "",
   "name": "",
-  "x": 0,
-  "y": 3,
+  "coordinateType": "tiles",
+  "x": 20,
+  "y": 12,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+  "spriteSheetId": "b1e077a6-26a0-4c28-99d8-7633b415def8",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "isPinned": true,
-  "persistent": true,
+  "isPinned": false,
+  "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "script": [],
-  "startScript": [],
-  "updateScript": [
+  "script": [
     {
-      "command": "EVENT_IF",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "variable": "17",
-        "operator": "==",
-        "comparator": "0",
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "5b4574aa-7398-456e-b719-7a6185b6043d"
+    },
+    {
+      "command": "EVENT_IF_FLAGS_COMPARE",
+      "args": {
+        "variable": "46",
+        "flag": 2,
         "__collapseElse": false,
-        "condition": {
-          "type": "eq",
-          "valueA": {
-            "type": "variable",
-            "value": "17"
-          },
-          "valueB": {
-            "type": "number",
-            "value": 0
-          }
-        }
+        "__collapse": true
       },
       "children": {
         "true": [
           {
-            "command": "EVENT_ACTOR_SET_SPRITE",
+            "command": "EVENT_ACTOR_SET_DIRECTION",
             "args": {
               "actorId": "$self$",
-              "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77"
+              "direction": {
+                "type": "direction",
+                "value": "up"
+              }
             },
-            "id": "da8c0526-0ff6-4e5b-ad84-eaea8c543f3c"
+            "id": "7e5ff114-d4ad-420c-9e52-35d814b90a99"
           }
         ],
         "false": [
           {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "prof. wolfkiller\n:Stay back or I\nwill harm if ",
+                "necessary."
+              ],
+              "avatarId": "968ca5fb-698a-47d6-bef8-5aa576122405"
+            },
+            "id": "43b9211c-4e42-4c34-90d4-e02aeaafbcd1"
+          },
+          {
+            "command": "EVENT_CHOICE",
+            "args": {
+              "variable": "L0",
+              "trueText": "kill",
+              "falseText": "keep distance"
+            },
+            "id": "fad0f54f-8f34-412f-8855-196917089f9d"
+          },
+          {
             "command": "EVENT_IF",
             "args": {
-              "variable": "17",
-              "operator": "==",
-              "comparator": 1,
+              "variable": "L0",
               "__collapseElse": false,
-              "__collapse": false,
               "condition": {
-                "type": "eq",
-                "valueA": {
-                  "type": "variable",
-                  "value": "17"
-                },
-                "valueB": {
-                  "type": "number",
-                  "value": 1
-                }
+                "type": "variable",
+                "value": "L0"
               }
             },
             "children": {
               "true": [
                 {
-                  "command": "EVENT_ACTOR_SET_SPRITE",
+                  "command": "EVENT_ADD_FLAGS",
                   "args": {
-                    "actorId": "$self$",
-                    "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020"
+                    "variable": "46",
+                    "flag1": false,
+                    "flag2": false,
+                    "flag3": true,
+                    "flag4": false,
+                    "flag5": false,
+                    "flag6": false,
+                    "flag7": false,
+                    "flag8": false,
+                    "flag9": false,
+                    "flag10": false,
+                    "flag11": false,
+                    "flag12": false,
+                    "flag13": false,
+                    "flag14": false,
+                    "flag15": false,
+                    "flag16": false
                   },
-                  "id": "837940e6-4b10-43e7-8409-0330343ce212"
+                  "id": "fcac6318-aeac-466e-b84a-37dc573b65d1"
                 },
                 {
-                  "command": "EVENT_ACTOR_SET_STATE",
+                  "command": "EVENT_ACTOR_SET_DIRECTION",
                   "args": {
                     "actorId": "$self$",
-                    "spriteStateId": "UI"
-                  },
-                  "id": "4674e263-7005-426a-a835-66afbbecfe88"
-                }
-              ],
-              "false": [
-                {
-                  "command": "EVENT_IF",
-                  "args": {
-                    "variable": "17",
-                    "operator": "==",
-                    "comparator": 2,
-                    "__collapseElse": false,
-                    "condition": {
-                      "type": "eq",
-                      "valueA": {
-                        "type": "variable",
-                        "value": "17"
-                      },
-                      "valueB": {
-                        "type": "number",
-                        "value": 2
-                      }
+                    "direction": {
+                      "type": "direction",
+                      "value": "up"
                     }
                   },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "a89863c8-1b3c-49ca-96d5-b97394907de6"
-                        },
-                        "id": "8d698aa2-31b5-41ad-94bd-bbd9e68ce0cb"
-                      }
-                    ],
-                    "false": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "46d001e2-75f4-4bfc-b3a1-426edcc97aa6"
-                        },
-                        "id": "32987030-640a-45e6-a4c7-882fdc2ee0c2"
-                      }
-                    ]
-                  },
-                  "id": "94022702-0ac5-4901-8423-7845882d8b69"
+                  "id": "cf09e649-abef-49b0-be19-31ea56078039"
                 }
-              ]
+              ],
+              "false": []
             },
-            "id": "b05f0c9c-ae78-4c7f-b833-40ad0d6e166a"
+            "id": "83cf4e82-2a8e-45fd-b702-f90aaeb2b4d6"
           }
         ]
       },
-      "id": "3b525381-a9c6-4881-b11e-3c4b0dc28559"
+      "id": "00b7314e-5e74-4901-82d8-32450bf4b0e7"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "f2fab8ce-d5c2-4316-94d2-3e0094721a77"
     }
   ],
+  "startScript": [
+    {
+      "command": "EVENT_IF_FLAGS_COMPARE",
+      "args": {
+        "variable": "46",
+        "flag": 0,
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [],
+        "false": [
+          {
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            },
+            "id": "9a10b5d0-89fd-4876-ada3-5295203e393f"
+          }
+        ]
+      },
+      "id": "4496405e-4e64-45b5-9d70-3477da404fc2"
+    }
+  ],
+  "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
   "hit3Script": []

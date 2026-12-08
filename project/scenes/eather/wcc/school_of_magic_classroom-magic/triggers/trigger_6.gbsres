@@ -12,6 +12,13 @@
   "prefabScriptOverrides": {},
   "script": [
     {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "8ee83dc9-05c9-410f-8ed4-19ffa2f695f0"
+    },
+    {
       "command": "EVENT_IF_FLAGS_COMPARE",
       "args": {
         "variable": "23",
@@ -33,6 +40,27 @@
         ],
         "false": [
           {
+            "command": "EVENT_ACTOR_MOVE_TO",
+            "args": {
+              "__section": "movement",
+              "actorId": "$self$",
+              "x": {
+                "type": "number",
+                "value": 21
+              },
+              "y": {
+                "type": "number",
+                "value": 21
+              },
+              "collideWith": [
+                "walls"
+              ],
+              "lockDirection": [],
+              "moveType": "horizontal"
+            },
+            "id": "771cf4bc-b754-45c5-a130-c2092695d33c"
+          },
+          {
             "command": "EVENT_ACTOR_SET_DIRECTION",
             "args": {
               "actorId": "$self$",
@@ -49,7 +77,9 @@
             "args": {
               "text": [
                 "Today's video \nlecture is on",
-                "electricity \nmagic ..."
+                "electricity \nmagic. For those \nwho don't already ",
+                "know due to the \nrise of crime in \nthe area only ",
+                "select few are \ngoing to be at the\nbuilding"
               ],
               "avatarId": "",
               "__collapse": false
@@ -57,20 +87,67 @@
             "id": "b31dbfbd-94cd-4dfa-a8a7-98a66fb8e4cf"
           },
           {
-            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "command": "EVENT_TEXT",
             "args": {
-              "customEventId": "37dfa877-2cd9-400a-bc33-73eb38153833",
-              "$variable[V0]$": {
-                "type": "number",
-                "value": 0
-              }
+              "text": [
+                "Jem:I am the \nonly one in ",
+                "this class that \nis at school"
+              ],
+              "__section": "text",
+              "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
             },
-            "id": "a0a0dfa0-e09c-4a57-a698-4c029c5da33c"
+            "id": "d88db38f-4a0f-4534-9356-24fc5358f987"
           },
           {
             "command": "EVENT_TEXT",
             "args": {
               "text": [
+                "sadly I have to do\nthe full lecture\nA purple fox or\nwas it a bunny",
+                "called hair crap\nannoyed the \nsuperintendent to",
+                "add these lectures\ntoday. anyways...",
+                "Electricity magic \nwill require too \nmuch magic for \nmost...",
+                "in fact I think \nJem might be the \nonly one to be \nable to use it",
+                "In order to use \nelectricity magic \nthink of your most\nshocking event as ",
+                "well as combine \nearth, fire, and \nlight magic \ntogether"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "bfebd589-367e-406e-beef-e1e4711d26c1"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "since we can't \npractice this\nadvanced magic...",
                 "And that concludes\ntoday's lecture"
               ],
               "avatarId": "",
@@ -113,6 +190,13 @@
         ]
       },
       "id": "894c1dd7-2a62-4da1-829c-32e0f6c0e013"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "c6f0552d-a385-43aa-a04e-b18b82bb1941"
     }
   ],
   "leaveScript": []

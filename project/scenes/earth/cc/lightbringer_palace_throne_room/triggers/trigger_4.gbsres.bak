@@ -15,14 +15,155 @@
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Jem:Long hairs\nand positioning\nlikely means",
+          "Jem: Long hairs\nand positioning\nlikely means",
           "this is the \nqueen's throne\nthis throne is",
-          "definately booby\ntraped. though\nI don't think",
+          "Definitely booby\ntrapped. though\nI don't think",
           "it is safe to \nsit in any of\nthese."
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
       "id": "0224ec74-836b-4eae-b706-588011a8c30e"
+    },
+    {
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF_ACTOR_DIRECTION",
+            "args": {
+              "actorId": "$self$",
+              "direction": {
+                "type": "direction",
+                "value": "up"
+              },
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION_RELATIVE",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "ebcf8edb-62ae-44a0-bd60-0dc4c965dc9c"
+                }
+              ],
+              "false": []
+            },
+            "id": "9dd16b78-2806-48af-a6c4-493af141b278"
+          },
+          {
+            "command": "EVENT_IF_ACTOR_DIRECTION",
+            "args": {
+              "actorId": "$self$",
+              "direction": {
+                "type": "direction",
+                "value": "down"
+              },
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION_RELATIVE",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": -1
+                    },
+                    "__collapse": true
+                  },
+                  "id": "86201c9e-2721-4878-be03-c0d1bb3fdfa6"
+                }
+              ],
+              "false": []
+            },
+            "id": "8554e7a3-98e0-4e13-ad8b-b1c06d95942a"
+          },
+          {
+            "command": "EVENT_IF_ACTOR_DIRECTION",
+            "args": {
+              "actorId": "$self$",
+              "direction": {
+                "type": "direction",
+                "value": "left"
+              },
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION_RELATIVE",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": 1
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": false
+                  },
+                  "id": "47c5afc1-9cb2-41ae-9060-0937ec4fed15"
+                }
+              ],
+              "false": []
+            },
+            "id": "f90714b3-d1cf-4d43-8398-955b3fb6c314"
+          },
+          {
+            "command": "EVENT_IF_ACTOR_DIRECTION",
+            "args": {
+              "actorId": "$self$",
+              "direction": {
+                "type": "direction",
+                "value": "right"
+              },
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_POSITION_RELATIVE",
+                  "args": {
+                    "actorId": "$self$",
+                    "x": {
+                      "type": "number",
+                      "value": -1
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 0
+                    },
+                    "__collapse": false
+                  },
+                  "id": "c2d53689-5f7e-4462-bc1d-24f9dbde5267"
+                }
+              ],
+              "false": []
+            },
+            "id": "2af5af20-09e2-49f9-8835-a936c1a90d74"
+          }
+        ]
+      },
+      "id": "b1deac05-21e5-4f82-8ba7-c9844023a388"
     }
   ],
   "leaveScript": []

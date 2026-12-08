@@ -209,8 +209,14 @@
                                   {
                                     "command": "EVENT_WAIT",
                                     "args": {
-                                      "time": 0.5,
-                                      "frames": 30
+                                      "time": {
+                                        "type": "number",
+                                        "value": 0.5
+                                      },
+                                      "frames": {
+                                        "type": "number",
+                                        "value": 30
+                                      }
                                     },
                                     "id": "f246ded7-91ed-47e8-bbba-9706af6ff447"
                                   },
@@ -508,8 +514,14 @@
                             {
                               "command": "EVENT_WAIT",
                               "args": {
-                                "time": 0.5,
-                                "frames": 30
+                                "time": {
+                                  "type": "number",
+                                  "value": 0.5
+                                },
+                                "frames": {
+                                  "type": "number",
+                                  "value": 30
+                                }
                               },
                               "id": "78fd4be2-b127-4dfe-9445-2200c6b1a302"
                             },
@@ -716,7 +728,8 @@
                       "value": 20
                     },
                     "moveType": "diagonal",
-                    "useCollisions": false
+                    "useCollisions": false,
+                    "collideWith": []
                   },
                   "id": "23d1de44-9999-4be8-a935-85493d0be34d"
                 }
@@ -929,11 +942,11 @@
               "text": [
                 "blair: if I am\nnot mistaken\nsune gave you a",
                 "time crystal\nessence. having\none",
-                "theoretically\nmitigates the \nnegitive effects",
+                "theoretically\nmitigates the \nnegative effects",
                 "of other \nuniverses.",
                 "you asked why \nyou this \nuniverse's time",
                 "crystal stated \nyou are part of\nthe prophecy.",
-                "you are to setup\nthe resitance \nagainst a dark",
+                "you are to setup\nthe resistance\nagainst a dark",
                 "being that has \nreawakened. a \nbeing that if it",
                 "isn't stopped \nwill destroy the\nmultiverse which",
                 "includes this \none. I am not \ncertain but ",
@@ -962,7 +975,7 @@
               "text": [
                 "sune: for the \nprophecy what \nwould happen if",
                 "the main \nprotagonist \nwhere to \ndisappear",
-                "before the \nclimax of a\nvideo game.and",
+                "before the \nclimax of a\nvideo game. and",
                 "as for the \nlanguage it is a\nlong dead",
                 "language of \njapanese. if you\ncould get a",
                 "digital storage \ndevice or a \nempty book I can",
@@ -980,7 +993,7 @@
                 "daughter's power\nI know monsters\nused to be much",
                 "more powerful in\nthe past and \nmight know ",
                 "better ways of \nteaching magic\ncontrol",
-                "jem wispering:\nI prefer not to \ndie doing it"
+                "jem whispering:\nI prefer not to \ndie doing it"
               ],
               "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
             },
@@ -1107,7 +1120,8 @@
                 "value": 20
               },
               "moveType": "diagonal",
-              "useCollisions": false
+              "useCollisions": false,
+              "collideWith": []
             },
             "id": "dd477694-3c91-4663-b4fd-3e003ca0d697"
           }

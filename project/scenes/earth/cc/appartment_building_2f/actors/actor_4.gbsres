@@ -1,26 +1,40 @@
 {
   "_resourceType": "actor",
-  "id": "f22d9f77-6e2f-4dd7-b103-e2d121a69579",
+  "id": "16a96fdb-aba9-4db9-9ceb-9107b917f6f4",
+  "_index": 4,
+  "symbol": "actor_1047",
+  "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
+  "x": 25,
+  "y": 11,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "aac0f085-d37b-4dc4-9403-363a5acbb7fa",
-  "prefabId": "",
+  "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "paletteId": "",
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "symbol": "actor_1046",
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "39c5f5ee-b3d2-4057-901b-0e8039073b3c"
+    },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "ovens for cooking\nfood"
+          "double set of \nsinks"
         ],
         "__section": "text",
         "avatarId": "",
@@ -39,15 +53,19 @@
         "closeDelayTime": 0.5,
         "closeDelayFrames": 30
       },
-      "id": "4b0bdd8d-7e4d-4866-9071-6cc6ba5463ed"
+      "id": "15743ca1-4f25-467f-9aa8-386934a2b098"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "ceab7ffb-8efa-462a-8022-6fb6b9f7d040"
     }
   ],
   "startScript": [],
   "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
-  "hit3Script": [],
-  "x": 17,
-  "y": 11,
-  "_index": 9
+  "hit3Script": []
 }

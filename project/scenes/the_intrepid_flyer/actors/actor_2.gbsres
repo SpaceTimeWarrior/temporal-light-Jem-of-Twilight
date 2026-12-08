@@ -1,410 +1,385 @@
 {
   "_resourceType": "actor",
-  "id": "b1234342-622a-475f-a455-5ce1f0b2a566",
-  "_index": 4,
-  "symbol": "actor_208",
-  "prefabId": "e8d8b393-47d8-4488-9590-fcabee7ee6d7",
+  "id": "a619103d-5f69-4b8f-ace5-cf87114fd960",
+  "_index": 3,
+  "symbol": "actor_392",
+  "prefabId": "",
   "name": "",
-  "x": 4,
-  "y": 1,
+  "coordinateType": "tiles",
+  "x": 32,
+  "y": 27,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "46d001e2-75f4-4bfc-b3a1-426edcc97aa6",
+  "spriteSheetId": "70f2ad84-d64a-421e-84aa-3d6ea26a8c5c",
   "paletteId": "",
-  "direction": "down",
+  "direction": "right",
   "moveSpeed": 1,
-  "animSpeed": 255,
-  "isPinned": true,
-  "persistent": true,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [],
-  "startScript": [],
-  "updateScript": [
+  "startScript": [
     {
-      "command": "EVENT_IF",
+      "command": "EVENT_IF_FLAGS_COMPARE",
       "args": {
-        "variable": "31",
-        "operator": "==",
-        "comparator": 1,
-        "__collapseElse": true,
-        "condition": {
-          "type": "eq",
-          "valueA": {
-            "type": "variable",
-            "value": "31"
-          },
-          "valueB": {
-            "type": "number",
-            "value": 1
-          }
-        }
+        "variable": "23",
+        "flag": 12,
+        "__collapseElse": false
       },
       "children": {
         "true": [
           {
-            "command": "EVENT_ACTOR_GET_POSITION",
+            "command": "EVENT_ACTOR_DEACTIVATE",
             "args": {
-              "actorId": "player",
-              "vectorX": "L0",
-              "vectorY": "L1",
-              "units": "pixels"
+              "actorId": "$self$"
             },
-            "id": "3af00080-c871-440c-b10e-6944966b429e"
+            "id": "451be939-7a0a-4657-8bac-044858c99c73"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+            },
+            "id": "55f4d72d-d3fb-4183-8c33-e6cf61f5718c"
           },
           {
-            "command": "EVENT_VARIABLE_MATH_EVALUATE",
+            "command": "EVENT_IF_FLAGS_COMPARE",
             "args": {
-              "variable": "L0",
-              "expression": "$L0$%8",
-              "__collapse": false
-            },
-            "id": "875b031e-dcc6-4796-8896-af299231c4bf"
-          },
-          {
-            "command": "EVENT_VARIABLE_MATH_EVALUATE",
-            "args": {
-              "variable": "L1",
-              "expression": "$L1$%8"
-            },
-            "id": "21c51978-1e05-4a9f-91b6-d034d6b7e29d"
-          },
-          {
-            "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-            "args": {
-              "actorId": "player",
-              "speed": 1.5
-            },
-            "id": "213270b7-a18f-41a6-a1f6-a4f2d4767983"
-          },
-          {
-            "command": "EVENT_IF_ACTOR_DIRECTION",
-            "args": {
-              "actorId": "player",
-              "direction": {
-                "type": "direction",
-                "value": "up"
-              },
-              "__collapseElse": false
+              "variable": "23",
+              "flag": 11,
+              "__collapseElse": true,
+              "__collapse": true
             },
             "children": {
               "true": [
                 {
-                  "command": "EVENT_IF",
+                  "command": "EVENT_MUSIC_PLAY",
                   "args": {
-                    "variable": "L1",
-                    "operator": "==",
-                    "comparator": "0",
-                    "__collapseElse": false,
-                    "__collapse": false,
-                    "condition": {
-                      "type": "eq",
-                      "valueA": {
-                        "type": "variable",
-                        "value": "L1"
-                      },
-                      "valueB": {
-                        "type": "number",
-                        "value": 0
-                      }
-                    }
+                    "musicId": "354db435-4564-4ca1-a1d0-02c2c5119626"
                   },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_IF",
-                        "args": {
-                          "variable": "8",
-                          "__collapseElse": false,
-                          "__collapse": false,
-                          "condition": {
-                            "type": "variable",
-                            "value": "8"
-                          }
-                        },
-                        "children": {
-                          "true": [
-                            {
-                              "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                              "args": {
-                                "actorId": "player",
-                                "speed": 2
-                              },
-                              "id": "c4845147-454c-4927-8f53-8d2069ba7aa9"
-                            },
-                            {
-                              "command": "EVENT_SET_VALUE",
-                              "args": {
-                                "variable": "31",
-                                "value": {
-                                  "type": "number",
-                                  "value": 0
-                                }
-                              },
-                              "id": "05c444d2-6dbf-4807-892f-8470711d38e0"
-                            }
-                          ],
-                          "false": [
-                            {
-                              "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                              "args": {
-                                "actorId": "player",
-                                "speed": 1
-                              },
-                              "id": "9c19e21b-65e6-4fda-858d-e2d14e170ce8"
-                            },
-                            {
-                              "command": "EVENT_SET_VALUE",
-                              "args": {
-                                "variable": "31",
-                                "value": {
-                                  "type": "number",
-                                  "value": 0
-                                }
-                              },
-                              "id": "2000b3e4-e440-41a6-8db2-4d3c33704a67"
-                            }
-                          ]
-                        },
-                        "id": "3ef03006-bea0-4b43-9a42-07b8eeb0f230"
-                      }
-                    ],
-                    "false": []
-                  },
-                  "id": "5bd84b79-00fe-41c8-ae8c-cb48c70fcce9"
-                }
-              ],
-              "false": [
+                  "id": "3adf0a15-454e-4fb4-8b79-4faf967a2b9f"
+                },
                 {
-                  "command": "EVENT_IF_ACTOR_DIRECTION",
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": "58dbb041-8cdc-4b9c-bb50-efb7d518ce65"
+                  },
+                  "id": "6f0fc731-b28e-4e71-b408-50fa53341387"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Ember: why do\nyou want to know\nabout him"
+                    ],
+                    "avatarId": "a9c9efc3-dd6d-48f9-b8cf-b31a40daa917"
+                  },
+                  "id": "a2acd791-436a-4578-8fa4-34447ee48cfb"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": ""
+                  },
+                  "id": "97fb51c8-b272-4b7a-b24b-44341fb7eb94"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Jem:I may of \nfallen in love\nwith him."
+                    ],
+                    "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+                  },
+                  "id": "e9f55db1-664a-4157-af80-b75a08e64bce"
+                },
+                {
+                  "command": "EVENT_ACTOR_EMOTE",
+                  "args": {
+                    "actorId": "$self$",
+                    "emoteId": "3c769dca-51f3-426c-942f-71c4d3af6202"
+                  },
+                  "id": "4cb34379-5e99-4788-a29f-38e8d3573d96"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": "58dbb041-8cdc-4b9c-bb50-efb7d518ce65"
+                  },
+                  "id": "a60065c3-61a2-4545-9bb1-12aed0d086a4"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Ember: that is \nwhat I was afraid\nof.",
+                      "he is currently a \nmob boss started\nfrom a murder",
+                      "case my husband \ninvestigated. he\nis bad news",
+                      "and you should\nnot involve\nyourself with him",
+                      "But even though\nI don't agree\nI still respect",
+                      "your decision...\nwait a second\nfrom what I was",
+                      "told he should\nbe in his late\n80's."
+                    ],
+                    "avatarId": "a9c9efc3-dd6d-48f9-b8cf-b31a40daa917"
+                  },
+                  "id": "1e92475e-9b00-41fb-bdca-44b571f45745"
+                },
+                {
+                  "command": "EVENT_ACTOR_EMOTE",
                   "args": {
                     "actorId": "player",
-                    "direction": {
-                      "type": "direction",
-                      "value": "down"
-                    },
-                    "__collapseElse": false,
-                    "variable": "L1",
-                    "operator": "==",
-                    "comparator": "0",
-                    "__collapse": false
+                    "emoteId": "70a4ce25-1fe4-4ab1-aee9-21255e70fb76"
                   },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_IF",
-                        "args": {
-                          "variable": "L1",
-                          "operator": "==",
-                          "comparator": "0",
-                          "__collapseElse": false,
-                          "__collapse": true,
-                          "condition": {
-                            "type": "eq",
-                            "valueA": {
-                              "type": "variable",
-                              "value": "L1"
-                            },
-                            "valueB": {
-                              "type": "number",
-                              "value": 0
-                            }
-                          }
-                        },
-                        "children": {
-                          "true": [
-                            {
-                              "command": "EVENT_IF",
-                              "args": {
-                                "variable": "8",
-                                "__collapseElse": true,
-                                "__collapse": true,
-                                "condition": {
-                                  "type": "variable",
-                                  "value": "8"
-                                }
-                              },
-                              "children": {
-                                "true": [
-                                  {
-                                    "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                                    "args": {
-                                      "actorId": "player",
-                                      "speed": 2
-                                    },
-                                    "id": "22880c15-fe84-4b44-8aed-cc734419d388"
-                                  },
-                                  {
-                                    "command": "EVENT_SET_VALUE",
-                                    "args": {
-                                      "variable": "31",
-                                      "value": {
-                                        "type": "number",
-                                        "value": 0
-                                      }
-                                    },
-                                    "id": "f1963270-a472-4bd3-a412-3198c91b9daa"
-                                  }
-                                ],
-                                "false": [
-                                  {
-                                    "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                                    "args": {
-                                      "actorId": "player",
-                                      "speed": 1
-                                    },
-                                    "id": "8bb3f8e4-2b73-4bbb-9e06-90080765a94a"
-                                  },
-                                  {
-                                    "command": "EVENT_SET_VALUE",
-                                    "args": {
-                                      "variable": "31",
-                                      "value": {
-                                        "type": "number",
-                                        "value": 0
-                                      }
-                                    },
-                                    "id": "f04a5809-ddfc-4859-8154-1dca0f91cef6"
-                                  }
-                                ]
-                              },
-                              "id": "0040659d-ad4e-4840-95c7-09cb3ca649c5"
-                            }
-                          ],
-                          "false": []
-                        },
-                        "id": "54da23ab-b015-4da5-a095-94f9ac06a170"
-                      }
+                  "id": "3031f35d-1613-4e4f-babc-4e8d90006026"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": ""
+                  },
+                  "id": "5582fe73-3b42-47ac-9248-945345caf3ba"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Jem: he doesn't\nlook a day over\n30. I was told ",
+                      "that one person\ninvestigating \nwas corrupt",
+                      "and likely lied\nabout his age. "
                     ],
-                    "false": [
-                      {
-                        "command": "EVENT_IF",
-                        "args": {
-                          "variable": "L0",
-                          "operator": "==",
-                          "comparator": "0",
-                          "__collapseElse": false,
-                          "__collapse": false,
-                          "condition": {
-                            "type": "eq",
-                            "valueA": {
-                              "type": "variable",
-                              "value": "L0"
-                            },
-                            "valueB": {
-                              "type": "number",
-                              "value": 0
-                            }
-                          }
-                        },
-                        "children": {
-                          "true": [
-                            {
-                              "command": "EVENT_IF",
-                              "args": {
-                                "variable": "8",
-                                "__collapseElse": false,
-                                "__collapse": false,
-                                "condition": {
-                                  "type": "variable",
-                                  "value": "8"
-                                }
-                              },
-                              "children": {
-                                "true": [
-                                  {
-                                    "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                                    "args": {
-                                      "actorId": "player",
-                                      "speed": 2
-                                    },
-                                    "id": "715001d5-e67d-46ed-ba22-e363bec4c029"
-                                  },
-                                  {
-                                    "command": "EVENT_SET_VALUE",
-                                    "args": {
-                                      "variable": "31",
-                                      "value": {
-                                        "type": "number",
-                                        "value": 0
-                                      }
-                                    },
-                                    "id": "74db22fc-ffe8-41df-a937-3a8bff88456c"
-                                  }
-                                ],
-                                "false": [
-                                  {
-                                    "command": "EVENT_ACTOR_SET_MOVEMENT_SPEED",
-                                    "args": {
-                                      "actorId": "player",
-                                      "speed": 1
-                                    },
-                                    "id": "29511437-38e0-49a6-ab0c-a695c6eb859b"
-                                  },
-                                  {
-                                    "command": "EVENT_SET_VALUE",
-                                    "args": {
-                                      "variable": "31",
-                                      "value": {
-                                        "type": "number",
-                                        "value": 0
-                                      }
-                                    },
-                                    "id": "a607a368-3d48-469d-ab56-743a66c5d883"
-                                  }
-                                ]
-                              },
-                              "id": "f374ac67-0380-423d-a37b-df3fda413281"
-                            }
-                          ],
-                          "false": []
-                        },
-                        "id": "e5e731bf-1c7b-49e3-a220-a68a04cd9671"
-                      }
-                    ]
+                    "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
                   },
-                  "id": "50a3f01e-31cc-4a7e-aafd-5cf6fefa8ca6"
+                  "id": "b06d72fb-ea5a-420a-914e-edd1704786d1"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": "58dbb041-8cdc-4b9c-bb50-efb7d518ce65"
+                  },
+                  "id": "1e08b544-59c1-446f-9946-1993b27797ec"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Ember:I will go\nask my husband.I\ndoubt I will get",
+                      "much... if what\nyou say is true\nwe may of ",
+                      "started an \ninnocent to a\nlife of crime."
+                    ],
+                    "avatarId": "a9c9efc3-dd6d-48f9-b8cf-b31a40daa917"
+                  },
+                  "id": "4ccbe6e2-dfe0-449d-9704-0b620d72d048"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": ""
+                  },
+                  "id": "59f53d62-63f2-4737-b03f-95ce56d4ee75"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Jem: Regardless\nI did sense some\ngood in him"
+                    ],
+                    "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+                  },
+                  "id": "5656c625-15ae-4943-a238-e6073f89ff4a"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": "58dbb041-8cdc-4b9c-bb50-efb7d518ce65"
+                  },
+                  "id": "dd76ac39-b236-4b23-8322-c53872c03471"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Ember: I do have\nto ask where did\nyou go for ",
+                      "2 weeks. did you\ndo something...\nInappropriate."
+                    ],
+                    "avatarId": "a9c9efc3-dd6d-48f9-b8cf-b31a40daa917"
+                  },
+                  "id": "e50f641e-a288-4a97-a43a-48fe3277f128"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": ""
+                  },
+                  "id": "c295bccc-9b26-4560-82cf-8f5041672aae"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Jem: not to my\nknowledge...",
+                      "flare's second\nin command went\ncrazy and  ",
+                      "locked him up and\nkidnapped me. I\nmade sure he ",
+                      "won't do it again\non his own accord\ncome back same",
+                      "time tomorrow"
+                    ],
+                    "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+                  },
+                  "id": "98a9566a-f56f-45ce-a592-99a157f61e2f"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": "58dbb041-8cdc-4b9c-bb50-efb7d518ce65"
+                  },
+                  "id": "1e4a222a-b948-4f24-a752-9020e9392963"
+                },
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "37dfa877-2cd9-400a-bc33-73eb38153833",
+                    "$variable[V0]$": {
+                      "type": "number",
+                      "value": 0
+                    }
+                  },
+                  "id": "7314b65f-04ca-4572-b4e4-1cc284dccfdf"
+                },
+                {
+                  "command": "EVENT_ACTOR_EMOTE",
+                  "args": {
+                    "actorId": "$self$",
+                    "emoteId": "3c769dca-51f3-426c-942f-71c4d3af6202"
+                  },
+                  "id": "9ac7e94c-8bb0-4fa8-9962-9070e85a377a"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Ember:my husband\ndoubled down on\nwhat he told ma",
+                      "when he first\ntold me 12 years\nago.but it seems",
+                      "like he was\nhiding something",
+                      "cumulo's \npunishment was \nvery odd normally",
+                      "it would be \nprison for 20% of\naverage life for",
+                      "their race but \nit was permanent\nbanishment",
+                      "have you told\nyour father \nabout any of this"
+                    ],
+                    "avatarId": "a9c9efc3-dd6d-48f9-b8cf-b31a40daa917"
+                  },
+                  "id": "e0938f2a-7d86-4aa0-a6b8-2c8be38c8ad6"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": ""
+                  },
+                  "id": "87a2ffb7-b4a5-430d-a803-c83e0b67eebe"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Jem:only that I\nmay of found\nsomeone that",
+                      "matches his \nrequirements\nwhich was whoever",
+                      "I fall in love\nwith must be of\nroyal birth."
+                    ],
+                    "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+                  },
+                  "id": "e269b4f4-9100-414b-b92f-0e042161fbb6"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": "58dbb041-8cdc-4b9c-bb50-efb7d518ce65"
+                  },
+                  "id": "188a6135-756c-4ef5-ba27-a9bfc29edba0"
+                },
+                {
+                  "command": "EVENT_ACTOR_EMOTE",
+                  "args": {
+                    "actorId": "$self$",
+                    "emoteId": "56423c9c-dca0-4f5b-ad92-28e9660d50f1"
+                  },
+                  "id": "7178da8a-546e-464f-9559-c294d0fa4c5e"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Ember: oh... ...\n... ... .... ...\nI am going to",
+                      "have to tell \nyour father.I am\nsorry."
+                    ],
+                    "avatarId": "a9c9efc3-dd6d-48f9-b8cf-b31a40daa917"
+                  },
+                  "id": "6537c742-2881-4738-9077-398ad7afed9d"
+                },
+                {
+                  "command": "EVENT_PALETTE_SET_UI",
+                  "args": {
+                    "palette": ""
+                  },
+                  "id": "560f1df6-7a2d-4abd-a515-13537ab49ecf"
+                },
+                {
+                  "command": "EVENT_ACTOR_EMOTE",
+                  "args": {
+                    "actorId": "player",
+                    "emoteId": "9df5f63f-ea47-447e-9b14-cb2dbafb697d"
+                  },
+                  "id": "1736cfff-f88b-4c6b-a868-8f007ffeaed9"
+                },
+                {
+                  "command": "EVENT_TEXT",
+                  "args": {
+                    "text": [
+                      "Jem: I \nunderstand"
+                    ],
+                    "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
+                  },
+                  "id": "593b0931-843b-46c0-8c51-79aeb9a09bc9"
+                },
+                {
+                  "command": "EVENT_MUSIC_PLAY",
+                  "args": {
+                    "musicId": "31a64200-061c-44e8-b062-ddedb7c76a95"
+                  },
+                  "id": "13238a41-e9c8-4329-be63-90449f852baf"
+                },
+                {
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "25e7c707-4f0c-4f83-a5ab-f9922afc8716",
+                    "x": {
+                      "type": "number",
+                      "value": 10
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 9
+                    },
+                    "direction": "up",
+                    "fadeSpeed": "2"
+                  },
+                  "id": "086ebfe6-1ed1-4c4d-ad52-75b5d59fb349"
                 }
-              ]
+              ],
+              "false": []
             },
-            "id": "23ce5dbd-51fc-49ef-a28a-80535093dde5"
+            "id": "972e1544-5c0d-47c1-9081-3ab243494059"
           }
-        ],
-        "false": []
+        ]
       },
-      "id": "f9960780-0854-4c68-965d-91bc86ba0d0a"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "L0",
-        "value": {
-          "type": "variable",
-          "value": "6"
-        }
-      },
-      "id": "164d4196-e529-4bc9-85c7-9f4c57d0ebd3"
-    },
-    {
-      "command": "EVENT_VARIABLE_MATH_EVALUATE",
-      "args": {
-        "variable": "L0",
-        "expression": "$06$%10"
-      },
-      "id": "fd779db5-9356-4fee-ad91-e1d94718b699"
-    },
-    {
-      "command": "EVENT_ACTOR_SET_FRAME",
-      "args": {
-        "actorId": "$self$",
-        "frame": {
-          "type": "variable",
-          "value": "L0"
-        }
-      },
-      "id": "ebd1928f-f981-4274-8b94-82a4c432ec37"
+      "id": "66f0bbd3-3214-4ba8-9062-1107b79146be"
     }
   ],
+  "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
   "hit3Script": []

@@ -1,26 +1,39 @@
 {
   "_resourceType": "trigger",
-  "id": "a58adc9e-d797-433b-a059-70f8a8c4add0",
+  "id": "bfec878e-2348-4d24-bd77-1a7251335b3b",
   "_index": 3,
-  "symbol": "trigger_251",
+  "symbol": "trigger_253",
   "prefabId": "",
   "name": "",
-  "x": 8,
-  "y": 16,
-  "width": 4,
+  "x": 5,
+  "y": 8,
+  "width": 2,
   "height": 1,
   "prefabScriptOverrides": {},
   "script": [
     {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "0d1f89a8-0b06-4c52-a6e7-40becee5095b"
+    },
+    {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Jem:a restroom\nstall. don't",
-          "feel like using \nit"
+          "Jem: A restroom\nsink."
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "53d0fd16-b209-4416-bb01-c63b04a61e89"
+      "id": "af285c46-5a93-467a-8dd3-441bc5803a31"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "f99d2484-8783-4f3e-88f5-3411c95a180b"
     }
   ],
   "leaveScript": []

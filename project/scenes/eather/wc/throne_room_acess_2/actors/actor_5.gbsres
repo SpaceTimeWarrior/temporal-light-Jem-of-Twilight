@@ -5,6 +5,7 @@
   "symbol": "actor_114",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 18,
   "y": 16,
   "frame": 0,
@@ -17,8 +18,18 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "427c34c0-a719-404a-9283-4fc4c9c9fa08"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
@@ -49,8 +60,7 @@
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Bunny guard's \nthoughts: crap how\ndid you find this",
-          "out"
+          "Bunny guard's \nthoughts: crap how\ndid you find this\nout"
         ],
         "avatarId": ""
       },
@@ -76,6 +86,13 @@
         "speed": 15
       },
       "id": "e6a7a1e4-3f79-4232-b854-26df251e453b"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "94173326-b401-422c-a7f2-d216ae910138"
     }
   ],
   "startScript": [

@@ -5,12 +5,13 @@
   "type": "TOPDOWN",
   "name": "menu/title",
   "symbol": "scene_2",
-  "x": 526.434782608696,
-  "y": 44.4548494983278,
+  "x": 528,
+  "y": 48,
   "width": 20,
   "height": 18,
   "backgroundId": "8375967a-6178-4141-8bc6-b946f9e86d93",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "aa2379be-b18d-4964-b202-b8316dd758cc",
     "",
@@ -28,7 +29,7 @@
     {
       "command": "EVENT_GROUP",
       "args": {
-        "__collapse": false,
+        "__collapse": true,
         "__label": "music event group"
       },
       "children": {
@@ -203,21 +204,122 @@
                         "id": "0274f7fe-fbe9-4834-8d2e-d3627a37fab1"
                       },
                       {
-                        "command": "EVENT_SWITCH_SCENE",
+                        "command": "EVENT_CHOICE",
                         "args": {
-                          "sceneId": "a2a8d013-e3d5-47a1-ad09-5e14f20fb64a",
-                          "x": {
-                            "type": "number",
-                            "value": 0
-                          },
-                          "y": {
-                            "type": "number",
-                            "value": 0
-                          },
-                          "direction": "right",
-                          "fadeSpeed": 3
+                          "variable": "L0",
+                          "trueText": "play intro",
+                          "falseText": "skip intro"
                         },
-                        "id": "b5483721-8c0b-4a6f-bb56-0fd3f2c864d1"
+                        "id": "a22a0ba8-5cce-473e-afbd-5a9c866efe60"
+                      },
+                      {
+                        "command": "EVENT_SOUND_PLAY_EFFECT",
+                        "args": {
+                          "type": "168ac53b-0509-417a-bd93-0f7769ae50ed",
+                          "priority": "medium",
+                          "pitch": 4,
+                          "frequency": 200,
+                          "duration": 0.5,
+                          "wait": true,
+                          "effect": 0
+                        },
+                        "id": "1ae50756-d54c-4649-8c1e-234a58c04064"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "variable",
+                            "value": "L0"
+                          },
+                          "__collapseElse": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SWITCH_SCENE",
+                              "args": {
+                                "sceneId": "a2a8d013-e3d5-47a1-ad09-5e14f20fb64a",
+                                "x": {
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                "y": {
+                                  "type": "number",
+                                  "value": 0
+                                },
+                                "direction": "right",
+                                "fadeSpeed": 3
+                              },
+                              "id": "b5483721-8c0b-4a6f-bb56-0fd3f2c864d1"
+                            }
+                          ],
+                          "false": [
+                            {
+                              "command": "EVENT_IF",
+                              "args": {
+                                "variable": "14",
+                                "operator": "==",
+                                "comparator": 1,
+                                "__collapseElse": false,
+                                "condition": {
+                                  "type": "eq",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "14"
+                                  },
+                                  "valueB": {
+                                    "type": "number",
+                                    "value": 1
+                                  }
+                                },
+                                "__collapse": true
+                              },
+                              "children": {
+                                "true": [
+                                  {
+                                    "command": "EVENT_SWITCH_SCENE",
+                                    "args": {
+                                      "sceneId": "9c7d84df-b335-4352-aa2f-1658505d9ceb",
+                                      "x": {
+                                        "type": "number",
+                                        "value": 21
+                                      },
+                                      "y": {
+                                        "type": "number",
+                                        "value": 28
+                                      },
+                                      "direction": "",
+                                      "fadeSpeed": "2"
+                                    },
+                                    "id": "87d77a50-f8f1-4e74-9c23-f048458c4da5"
+                                  }
+                                ],
+                                "false": [
+                                  {
+                                    "command": "EVENT_SWITCH_SCENE",
+                                    "args": {
+                                      "sceneId": "e2f36ac4-e1e9-49f1-aff6-e1277d9f8da5",
+                                      "x": {
+                                        "type": "number",
+                                        "value": 21
+                                      },
+                                      "y": {
+                                        "type": "number",
+                                        "value": 28
+                                      },
+                                      "direction": "",
+                                      "fadeSpeed": "2"
+                                    },
+                                    "id": "987ea044-aeb6-4035-97ca-eb98755ea512"
+                                  }
+                                ]
+                              },
+                              "id": "b1a5c9f5-e39e-46d7-944c-51f3203645a9"
+                            }
+                          ]
+                        },
+                        "id": "151b9799-2af1-4b98-b5ff-ed5d7fa08833"
                       }
                     ],
                     "false": [

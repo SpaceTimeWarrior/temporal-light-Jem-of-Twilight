@@ -5,12 +5,13 @@
   "type": "TOPDOWN",
   "name": "cut/intro cutscene 0",
   "symbol": "scene_43",
-  "x": 2848.5714285714284,
-  "y": 791.1071428571429,
+  "x": 2848,
+  "y": 792,
   "width": 20,
   "height": 18,
   "backgroundId": "ed778729-0963-4c0f-b911-fe84c1d262d9",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "",
     "c60488b7-32ee-4cae-a3a0-1c6237910fa2",
@@ -28,11 +29,38 @@
   "autoFadeSpeed": 1,
   "script": [
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "fd70ac26-78c4-4b49-8b5a-0ce69a1718f5"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "519dbed5-6cdc-48f0-9ac0-8206b99e04e5"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
+            },
+            "id": "b4fb7939-5077-4207-b427-05897d0ace85"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "c8499a53-7ba9-41d5-82e6-86a9f42253c6"
+          }
+        ]
+      },
+      "id": "e918619e-cc68-47fc-8049-00c70c42158b"
     },
     {
       "command": "EVENT_ACTOR_DEACTIVATE",

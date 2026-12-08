@@ -1,159 +1,80 @@
 {
   "_resourceType": "actor",
-  "id": "ccd7c90f-9a63-4bf2-b695-a4e2d4c96b04",
+  "id": "c087a196-7aa8-4590-aaf1-c0542058b576",
   "_index": 6,
-  "symbol": "actor_147",
+  "symbol": "actor_136",
   "prefabId": "",
   "name": "",
-  "x": 0,
-  "y": 3,
+  "coordinateType": "tiles",
+  "x": 18,
+  "y": 39,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+  "spriteSheetId": "6ccbb461-2b3f-41d6-9570-00d07e7132af",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "isPinned": true,
-  "persistent": true,
+  "isPinned": false,
+  "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "script": [],
-  "startScript": [
+  "script": [
     {
-      "command": "EVENT_ACTOR_SET_STATE",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "$self$",
-        "spriteStateId": "UI"
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
       },
-      "id": "93de60e4-57e4-4862-9918-de004356a581"
-    }
-  ],
-  "updateScript": [
+      "id": "216cda65-43de-45c6-a33d-9eab44f0188e"
+    },
     {
-      "command": "EVENT_IF",
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
-        "variable": "17",
-        "operator": "==",
-        "comparator": "0",
-        "__collapseElse": false,
-        "condition": {
-          "type": "eq",
-          "valueA": {
-            "type": "variable",
-            "value": "17"
-          },
-          "valueB": {
-            "type": "number",
-            "value": 0
-          }
-        }
+        "actorId": "player",
+        "speed": 255
       },
-      "children": {
-        "true": [
-          {
-            "command": "EVENT_ACTOR_SET_SPRITE",
-            "args": {
-              "actorId": "$self$",
-              "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77"
-            },
-            "id": "cb0ee03b-6ad1-49bd-b264-a0256afaf2ef"
-          }
+      "id": "f72f5168-128d-4c35-bedb-a05dac16d707"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "area unavailable \nin gb/gbc"
         ],
-        "false": [
-          {
-            "command": "EVENT_IF",
-            "args": {
-              "variable": "17",
-              "operator": "==",
-              "comparator": 1,
-              "__collapseElse": false,
-              "__collapse": false,
-              "condition": {
-                "type": "eq",
-                "valueA": {
-                  "type": "variable",
-                  "value": "17"
-                },
-                "valueB": {
-                  "type": "number",
-                  "value": 1
-                }
-              }
-            },
-            "children": {
-              "true": [
-                {
-                  "command": "EVENT_ACTOR_SET_SPRITE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020"
-                  },
-                  "id": "974d78c2-88e0-4cb4-b967-ea3fc6cf3154"
-                },
-                {
-                  "command": "EVENT_ACTOR_SET_STATE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteStateId": "UI"
-                  },
-                  "id": "56056216-ca77-494b-922c-33e397a0c95d"
-                }
-              ],
-              "false": [
-                {
-                  "command": "EVENT_IF",
-                  "args": {
-                    "variable": "17",
-                    "operator": "==",
-                    "comparator": 2,
-                    "__collapseElse": false,
-                    "condition": {
-                      "type": "eq",
-                      "valueA": {
-                        "type": "variable",
-                        "value": "17"
-                      },
-                      "valueB": {
-                        "type": "number",
-                        "value": 2
-                      }
-                    }
-                  },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "a89863c8-1b3c-49ca-96d5-b97394907de6"
-                        },
-                        "id": "c2546dd5-0758-488d-91c2-77b963a84361"
-                      }
-                    ],
-                    "false": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "46d001e2-75f4-4bfc-b3a1-426edcc97aa6"
-                        },
-                        "id": "e2f5a777-049e-4af3-a111-7b36813f9f41"
-                      }
-                    ]
-                  },
-                  "id": "8b27b37e-c9e9-4f3f-a084-6b963b2289dd"
-                }
-              ]
-            },
-            "id": "a2d97b69-d7c5-41bb-b97e-ec6adbd972e0"
-          }
-        ]
+        "avatarId": ""
       },
-      "id": "ed143bb9-c52f-46cb-b1ad-eef6cbdcddf8"
+      "id": "59abdc3f-4588-41a2-ac50-d297642598ba"
+    },
+    {
+      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "args": {
+        "actorId": "player",
+        "speed": 15
+      },
+      "id": "dd463031-c8d8-4d4a-b6fa-7b1a0645dc46"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "0ce9f85b-5ddc-4d70-b022-ad2af8b9051e"
     }
   ],
+  "startScript": [],
+  "updateScript": [],
   "hit1Script": [],
-  "hit2Script": [],
+  "hit2Script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "9c0654a8-3174-4b14-acd3-449914e4e17e"
+    }
+  ],
   "hit3Script": []
 }

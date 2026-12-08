@@ -11,6 +11,7 @@
   "height": 60,
   "backgroundId": "fcc243eb-ca79-48c3-9e71-41a7365c83cc",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "6edf6d2c-4c6c-4775-b858-2c466d267f04",
     "e9762a21-0f64-4322-820e-c8c0c53403bd",
@@ -27,7 +28,19 @@
     "bde394b9-4d41-4a96-98a8-4993fdad98e0"
   ],
   "autoFadeSpeed": 1,
-  "script": [],
+  "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "49",
+        "value": {
+          "type": "number",
+          "value": 223
+        }
+      },
+      "id": "6693c40f-2ad7-4dc8-b444-b7f99cb0f4d4"
+    }
+  ],
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],

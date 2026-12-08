@@ -1,26 +1,39 @@
 {
   "_resourceType": "trigger",
-  "id": "6b8ea08b-5cd2-423c-897c-e44866eecf9f",
+  "id": "f1155a6d-83ac-4a4f-9637-5c9798e128ef",
   "_index": 6,
-  "symbol": "trigger_257",
+  "symbol": "trigger_260",
   "prefabId": "",
   "name": "",
-  "x": 38,
-  "y": 37,
+  "x": 0,
+  "y": 34,
   "width": 1,
-  "height": 4,
+  "height": 6,
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "67d1b209-6046-4ee8-a9db-9f932002db39"
+    },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Jem:the door is\nlocked the door\nseems offly",
-          "thick. I don't\nthink I could\nforce it open"
+          "Locked that is a\nhuge padlock"
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "20efb0f4-e027-4aa8-8f7c-a9b31a720d0f"
+      "id": "b0e7fa27-cea6-4443-b365-a4f735bede47"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "da589247-5ffc-41be-8eed-4782c3609cd4"
     }
   ],
   "leaveScript": []

@@ -1,27 +1,71 @@
 {
   "_resourceType": "actor",
-  "id": "93741798-21f2-4908-b63b-2375305dcfa6",
+  "id": "3d0f34c2-6fa5-4b52-97c7-ac2d1e040b38",
+  "_index": 2,
+  "symbol": "actor_1031",
+  "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
+  "x": 35,
+  "y": 28,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "581d34d0-9591-4e6e-a609-1d94f203b0cd",
-  "prefabId": "30bfc88a-c79f-4c25-bdae-771ed8506670",
+  "spriteSheetId": "8ca97570-9b4e-47d0-8c13-2bdd76d7161f",
+  "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "paletteId": "",
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "symbol": "actor_1010",
-  "script": [],
+  "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "5898d870-40ba-458c-8346-f5c9bb37bf9e"
+    },
+    {
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "looks like \napartment\napplications"
+        ],
+        "__section": "text",
+        "avatarId": "",
+        "minHeight": 4,
+        "maxHeight": 7,
+        "textX": 1,
+        "textY": 1,
+        "textHeight": 5,
+        "position": "bottom",
+        "clearPrevious": true,
+        "showFrame": "true",
+        "speedIn": -1,
+        "speedOut": -1,
+        "closeWhen": "key",
+        "closeButton": "a",
+        "closeDelayTime": 0.5,
+        "closeDelayFrames": 30
+      },
+      "id": "289137da-065f-40af-9376-10f2a49ef00b"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "6a9f1ecc-d9a6-4e25-9488-b355df4f9618"
+    }
+  ],
   "startScript": [],
   "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
-  "hit3Script": [],
-  "x": 2,
-  "y": 1,
-  "_index": 1
+  "hit3Script": []
 }

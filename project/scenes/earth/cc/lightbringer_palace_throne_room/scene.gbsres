@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "bffe77b0-c024-4a31-b2f8-c9282a8bf820",
   "_index": 99,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cc/Lightbringer palace throne room",
   "symbol": "scene_100",
   "x": 60,
@@ -11,6 +11,7 @@
   "height": 53,
   "backgroundId": "c6715f83-5a03-44c5-bf63-a18e31b8e062",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [],
   "spritePaletteIds": [
     "default-bg-2",
@@ -60,6 +61,13 @@
             "children": {
               "true": [
                 {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+                  },
+                  "id": "c4b63a44-375c-4915-ac37-77cca95fa3a7"
+                },
+                {
                   "command": "EVENT_SET_FLAGS",
                   "args": {
                     "variable": "51",
@@ -104,7 +112,8 @@
                     },
                     "moveType": "vertical",
                     "useCollisions": false,
-                    "__collapse": true
+                    "__collapse": true,
+                    "collideWith": []
                   },
                   "id": "08db9a53-ff2f-41c0-bfa1-5fe83f10599e"
                 },
@@ -194,6 +203,13 @@
                     "avatarId": "968ca5fb-698a-47d6-bef8-5aa576122405"
                   },
                   "id": "645ae307-9042-47ce-b816-bdd4186f1f9d"
+                },
+                {
+                  "command": "EVENT_CALL_CUSTOM_EVENT",
+                  "args": {
+                    "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+                  },
+                  "id": "fe71bf3f-cc4e-4732-a78e-4f9ea1f0e6c5"
                 }
               ],
               "false": [
@@ -207,10 +223,23 @@
                   "children": {
                     "true": [
                       {
+                        "command": "EVENT_CALL_CUSTOM_EVENT",
+                        "args": {
+                          "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+                        },
+                        "id": "b5e4ca49-a84a-486c-8f54-966b78c17891"
+                      },
+                      {
                         "command": "EVENT_WAIT",
                         "args": {
-                          "time": 0.5,
-                          "frames": 30
+                          "time": {
+                            "type": "number",
+                            "value": 0.5
+                          },
+                          "frames": {
+                            "type": "number",
+                            "value": 30
+                          }
                         },
                         "id": "999bbd6f-c1cc-4ea9-8238-b4e7868c1cca"
                       },
@@ -234,7 +263,8 @@
                             "value": 50
                           },
                           "moveType": "vertical",
-                          "useCollisions": false
+                          "useCollisions": false,
+                          "collideWith": []
                         },
                         "id": "b97facdf-12ba-4989-ad5a-fb8782c20d71"
                       },
@@ -360,6 +390,13 @@
                         "id": "292dd91f-a7ab-43f1-88a6-d1110113e2f2"
                       },
                       {
+                        "command": "EVENT_CALL_CUSTOM_EVENT",
+                        "args": {
+                          "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+                        },
+                        "id": "4b6aca36-8170-4ed6-9642-00e901cf15c1"
+                      },
+                      {
                         "command": "EVENT_SWITCH_SCENE",
                         "args": {
                           "sceneId": "c8944a13-b7b3-420b-b788-7321477d65fd",
@@ -400,5 +437,5 @@
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": "007a+0fd+002+0f19+002+0f19+002+0f2+0015+0f2+002+0f2+0015+0f2+002+0f2+0014+0f2+003+0f2+0014+0f2+003+0f2+0014+0f2+003+0f2+0014+0f2+003+0f2+0014+0f2+003+0f2+0014+0f2+003+0f2+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0012+0f4+002+0f7+00e+0f4+002+0f7+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f6+006+0f6+009+0f6+006+0f6+00d+0f2+006+0f2+0011+0f2+006+0f2+0011+0f2+006+0f2+007+"
+  "collisions": "007a+0fd+002+0f19+002+0f19+002+0f4+002+0f2+002+0f2+002+0f2+002+0f2+002+0f3+002+0f2+16!1a!002+16!1a!002+16!1a!002+16!1a!002+16!1a!002+16!1a!0f!002+0f2+0014+0f2+003+0f2+0014+0f2+003+0f2+0014+0f2+003+0f2+0014+0f2+003+0f2+0014+0f2+003+0f2+0014+0f2+003+0f2+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0014+0f2+002+0f3+0012+0f4+002+0f7+00e+0f4+002+0f7+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f2+00e+0f2+009+0f6+006+0f6+009+0f6+006+0f6+00d+0f2+006+0f2+0011+0f2+006+0f2+0011+0f2+006+0f2+007+"
 }

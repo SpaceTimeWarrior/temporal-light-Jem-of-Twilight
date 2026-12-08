@@ -1,12 +1,13 @@
 {
   "_resourceType": "actor",
-  "id": "0d1055f2-0079-4757-bfa0-65e909a7b15d",
+  "id": "9bfeb25d-b925-4fb0-a351-10a8510a762c",
   "_index": 2,
-  "symbol": "actor_548",
+  "symbol": "actor_551",
   "prefabId": "",
   "name": "",
-  "x": 8,
-  "y": 9,
+  "coordinateType": "tiles",
+  "x": 13,
+  "y": 8,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
@@ -17,17 +18,32 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "034a8aac-ee39-427e-a870-39962ef77cc0"
+    },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Flare's bed\n..."
+          "an empty \nnightstand"
         ],
         "avatarId": ""
       },
-      "id": "988bb65c-1980-4e39-a74e-3c9ce7cfc93a"
+      "id": "73262dc5-2acb-4371-9db9-c297262111da"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "a4c08fc5-d3cf-4e5c-90b0-76f48c552019"
     }
   ],
   "startScript": [],

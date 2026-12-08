@@ -5,8 +5,9 @@
   "symbol": "actor_284",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 30,
-  "y": 35,
+  "y": 39,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
@@ -17,33 +18,61 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
-      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "player",
-        "speed": 255
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
       },
-      "id": "d3ad4374-3180-4276-8eab-1f2219db3007"
+      "id": "e2c41d16-5d3a-4f30-b720-24c03ad9cd91"
     },
     {
-      "command": "EVENT_TEXT",
+      "command": "EVENT_GROUP",
       "args": {
-        "text": [
-          "For directions \nlook on both sides\nof the road"
-        ],
-        "avatarId": ""
+        "__collapse": true
       },
-      "id": "4f8f8e5d-850e-4a42-8b84-3fb9236225ca"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 255
+            },
+            "id": "d3ad4374-3180-4276-8eab-1f2219db3007"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "For directions \nlook on both sides\nof the road"
+              ],
+              "avatarId": ""
+            },
+            "id": "4f8f8e5d-850e-4a42-8b84-3fb9236225ca"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "player",
+              "speed": 255
+            },
+            "id": "4495834b-2af1-4a57-8591-b506216b817c"
+          }
+        ]
+      },
+      "id": "99677ca2-891d-41f1-88b8-d28ef53c6be0"
     },
     {
-      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {
-        "actorId": "player",
-        "speed": 255
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
       },
-      "id": "4495834b-2af1-4a57-8591-b506216b817c"
+      "id": "3f6bd1fe-f17f-41c1-8d05-c5da30fe2084"
     }
   ],
   "startScript": [],

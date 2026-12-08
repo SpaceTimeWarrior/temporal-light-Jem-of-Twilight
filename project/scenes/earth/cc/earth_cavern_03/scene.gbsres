@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "f83439bd-b919-4fe0-b95f-452317ac09fb",
   "_index": 169,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "earth/cc/Earth cavern 03",
   "symbol": "scene_173",
   "x": 2544,
@@ -11,6 +11,7 @@
   "height": 40,
   "backgroundId": "78b65bdb-d42f-4ead-8cac-45235454e082",
   "tilesetId": "",
+  "colorModeOverride": "none",
   "paletteIds": [
     "6edf6d2c-4c6c-4775-b858-2c466d267f04",
     "e9762a21-0f64-4322-820e-c8c0c53403bd",
@@ -28,6 +29,23 @@
   ],
   "autoFadeSpeed": 1,
   "script": [
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "78",
+        "value": {
+          "type": "false"
+        }
+      },
+      "id": "b3601c9b-8baa-4191-a137-9308e359314e"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "72802faf-d0c5-4be4-ae8a-a4aa4c889a14"
+    },
     {
       "command": "EVENT_CALL_CUSTOM_EVENT",
       "args": {

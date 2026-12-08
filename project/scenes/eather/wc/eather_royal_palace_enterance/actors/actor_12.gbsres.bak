@@ -1,31 +1,42 @@
 {
   "_resourceType": "actor",
-  "id": "50e9a111-eecf-43e5-8d6e-82da23bca04b",
-  "_index": 13,
-  "symbol": "actor_139",
-  "prefabId": "",
+  "id": "8ff41d1e-7c83-45fd-bfe2-aab479aff937",
   "name": "",
-  "x": 26,
-  "y": 9,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "6ccbb461-2b3f-41d6-9570-00d07e7132af",
-  "paletteId": "",
+  "prefabId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
+  "paletteId": "",
   "isPinned": false,
   "persistent": false,
-  "collisionGroup": "2",
+  "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
+  "_index": 12,
+  "symbol": "actor_89",
+  "coordinateType": "tiles",
+  "x": 18,
+  "y": 41,
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "3839408d-2755-4d8c-bf69-c259071956a0"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "player",
         "speed": 255
       },
-      "id": "47718760-5782-4bae-b050-f46668e1272a"
+      "id": "3061e2ee-2fbc-42f6-93a7-a3eeb6ab2d76"
     },
     {
       "command": "EVENT_TEXT",
@@ -35,7 +46,7 @@
         ],
         "avatarId": ""
       },
-      "id": "5fd7aa1c-e6d2-4c14-9048-65dc8e8be5d7"
+      "id": "41963845-a416-4adf-9c3c-d6d86a391f19"
     },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
@@ -43,7 +54,14 @@
         "actorId": "player",
         "speed": 15
       },
-      "id": "494d8c07-eb12-428d-8052-5cac4be42601"
+      "id": "01b6c0cb-4235-4850-bc1f-812906556dbf"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "0f6e47db-6d23-48cc-b1b9-bf67bd4008e1"
     }
   ],
   "startScript": [],
@@ -55,7 +73,7 @@
       "args": {
         "actorId": "$self$"
       },
-      "id": "a865dc19-bb9d-4e88-9ca6-fad3fe795793"
+      "id": "dff665b1-3cf9-41fa-acba-d8d906077d72"
     }
   ],
   "hit3Script": []

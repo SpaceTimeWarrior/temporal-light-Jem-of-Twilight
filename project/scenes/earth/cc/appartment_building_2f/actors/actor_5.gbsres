@@ -1,29 +1,43 @@
 {
   "_resourceType": "actor",
-  "id": "16a96fdb-aba9-4db9-9ceb-9107b917f6f4",
+  "id": "3906bf08-1ea7-4f13-84fb-f621a3789a2a",
+  "_index": 5,
+  "symbol": "actor_1048",
+  "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
+  "x": 3,
+  "y": 8,
   "frame": 0,
   "animate": false,
   "spriteSheetId": "aac0f085-d37b-4dc4-9403-363a5acbb7fa",
-  "prefabId": "",
+  "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
-  "paletteId": "",
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
-  "symbol": "actor_1047",
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "e580839e-cb01-488e-b638-a8a1f0f16be4"
+    },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "double set of \nsinks"
+          "jem: A fridge\nfull of food...\nI shouldn't take\nsome"
         ],
         "__section": "text",
-        "avatarId": "",
+        "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e",
         "minHeight": 4,
         "maxHeight": 7,
         "textX": 1,
@@ -39,15 +53,19 @@
         "closeDelayTime": 0.5,
         "closeDelayFrames": 30
       },
-      "id": "15743ca1-4f25-467f-9aa8-386934a2b098"
+      "id": "d7e6bf7e-7236-4fed-ba8a-45f8f0e37d42"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "5b423d48-92c8-403f-8d50-aab5c148295f"
     }
   ],
   "startScript": [],
   "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
-  "hit3Script": [],
-  "x": 25,
-  "y": 11,
-  "_index": 10
+  "hit3Script": []
 }

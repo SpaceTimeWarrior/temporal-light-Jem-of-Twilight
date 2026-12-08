@@ -1,151 +1,43 @@
 {
   "_resourceType": "actor",
-  "id": "99204bfc-ba23-412c-9a11-5d08e2072772",
-  "_index": 4,
-  "symbol": "actor_367",
+  "id": "5601136b-03b8-4b88-9854-326d5505af8d",
+  "_index": 3,
+  "symbol": "actor_452",
   "prefabId": "",
   "name": "",
-  "x": 0,
-  "y": 0,
+  "coordinateType": "tiles",
+  "x": 16,
+  "y": 5,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "4d4a2368-e6e9-4039-9e6b-fce51a04ffc0",
+  "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
   "isPinned": false,
-  "persistent": true,
-  "collisionGroup": "1",
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
-      "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+      "command": "EVENT_TEXT",
       "args": {
-        "actorId": "$self$"
+        "text": [
+          "Jem:A stovetop\nand oven combo\nweird the upper",
+          "limit on the \noven is 10000°F\n...",
+          "this could be\nuseful in not \njust cooking."
+        ],
+        "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "4d7b8abc-d8e6-43a2-99ee-10a821463b97"
+      "id": "0e5f74f8-fc2e-4719-8723-6b3711b3ff84"
     }
   ],
   "startScript": [],
-  "updateScript": [
-    {
-      "command": "EVENT_IF_FLAGS_COMPARE",
-      "args": {
-        "variable": "23",
-        "flag": 7,
-        "__collapseElse": true,
-        "__collapse": false
-      },
-      "children": {
-        "true": [
-          {
-            "command": "EVENT_IF_ACTOR_AT_POSITION",
-            "args": {
-              "actorId": "$self$",
-              "x": {
-                "type": "number",
-                "value": 0
-              },
-              "y": {
-                "type": "number",
-                "value": 0
-              },
-              "__collapseElse": false
-            },
-            "children": {
-              "true": [
-                {
-                  "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
-                  "args": {
-                    "actorId": "$self$"
-                  },
-                  "id": "658c4107-18d3-4957-99d9-a0074d42f3d4"
-                },
-                {
-                  "command": "EVENT_ACTOR_SET_POSITION",
-                  "args": {
-                    "actorId": "$self$",
-                    "x": {
-                      "type": "property",
-                      "target": "player",
-                      "property": "xpos"
-                    },
-                    "y": {
-                      "type": "property",
-                      "target": "player",
-                      "property": "ypos"
-                    }
-                  },
-                  "id": "5a10a4ae-f62e-4ef2-950a-eaaf3a2b5b91"
-                }
-              ],
-              "false": [
-                {
-                  "command": "EVENT_IF_ACTOR_DISTANCE_FROM_ACTOR",
-                  "args": {
-                    "actorId": "player",
-                    "operator": ">",
-                    "distance": {
-                      "type": "number",
-                      "value": 0
-                    },
-                    "otherActorId": "$self$",
-                    "__collapseElse": true,
-                    "__collapse": false
-                  },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_ACTOR_COLLISIONS_ENABLE",
-                        "args": {
-                          "actorId": "$self$"
-                        },
-                        "id": "cd136e39-e380-41fa-9de7-0a2b401b3ae3"
-                      },
-                      {
-                        "command": "EVENT_WAIT",
-                        "args": {
-                          "time": 0.1,
-                          "frames": 30,
-                          "__collapse": false
-                        },
-                        "id": "bbf20bb7-1db1-42c5-8fef-e205b5fcce52"
-                      },
-                      {
-                        "command": "EVENT_ACTOR_MOVE_TO",
-                        "args": {
-                          "actorId": "$self$",
-                          "x": {
-                            "type": "property",
-                            "target": "player",
-                            "property": "xpos"
-                          },
-                          "y": {
-                            "type": "property",
-                            "target": "player",
-                            "property": "ypos"
-                          },
-                          "moveType": "horizontal",
-                          "useCollisions": true
-                        },
-                        "id": "a309e70c-1c6f-48cc-8f29-1436d6b2984a"
-                      }
-                    ],
-                    "false": []
-                  },
-                  "id": "fe773a8e-4bbf-4b93-a747-b3f08f2a05c0"
-                }
-              ]
-            },
-            "id": "48a2bc58-dc3d-4197-ab81-5399ec167154"
-          }
-        ],
-        "false": []
-      },
-      "id": "6d5f1698-3aed-4e96-9732-fdd07bb4c1c9"
-    }
-  ],
+  "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
   "hit3Script": []

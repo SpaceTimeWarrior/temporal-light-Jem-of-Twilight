@@ -1,10 +1,11 @@
 {
   "_resourceType": "actor",
   "id": "926c5210-42e7-4376-a79c-ffc0f019e9c9",
-  "_index": 2,
+  "_index": 0,
   "symbol": "actor_59",
   "prefabId": "",
   "name": "",
+  "coordinateType": "tiles",
   "x": 9,
   "y": 11,
   "frame": 0,
@@ -17,8 +18,18 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "6d957425-2e58-48a3-a9a8-3d4810413bbb"
+    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
@@ -31,8 +42,7 @@
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Jem:\nMy stove. \nalthough magic",
-          "is better"
+          "Jem:\nMy stove. \nalthough magic\nis better"
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
@@ -45,6 +55,13 @@
         "speed": 15
       },
       "id": "00305eea-7129-499a-9d77-195091ac2cc2"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "7c623430-1790-473e-bcd4-e87c16a8037c"
     }
   ],
   "startScript": [],

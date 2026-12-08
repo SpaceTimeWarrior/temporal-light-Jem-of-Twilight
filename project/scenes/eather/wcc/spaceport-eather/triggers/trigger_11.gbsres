@@ -1,25 +1,40 @@
 {
   "_resourceType": "trigger",
-  "id": "ee7dc562-150e-4811-b868-f34fe811137d",
-  "_index": 10,
-  "symbol": "trigger_261",
-  "prefabId": "",
+  "id": "3c003c9c-8181-41f0-8840-792c7d816f93",
   "name": "",
-  "x": 2,
-  "y": 47,
-  "width": 7,
-  "height": 1,
+  "prefabId": "",
+  "_index": 10,
+  "symbol": "trigger_259",
+  "x": 47,
+  "y": 37,
+  "width": 1,
+  "height": 4,
   "prefabScriptOverrides": {},
   "script": [
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "00741d0b-9e46-4e52-8640-bf7525103f35"
+    },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Locked...I\ndon't see a\nhandle to open"
+          "Jem:the door is\nlocked the door\nseems offly",
+          "thick. I don't\nthink I could\nforce it open"
         ],
         "avatarId": "5d1a25ac-6d4f-40b5-9065-c9e137ae5c0e"
       },
-      "id": "000bfa51-2026-483c-a8bb-508d50379c72"
+      "id": "01a5e496-4614-4b32-9f36-13408333f701"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "290a9257-5e88-414b-a124-3ab22e2d7f66"
     }
   ],
   "leaveScript": []

@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "1addb6c9-7a03-4a34-a5d1-e5592c73f6e8",
   "_index": 58,
-  "type": "TOPDOWN",
+  "type": "ADVENTURE",
   "name": "luna/Luna palace Throne room access aplha",
   "symbol": "scene_59",
   "x": 4117.448674391631,
@@ -11,16 +11,50 @@
   "height": 40,
   "backgroundId": "24e81a87-209d-4a9a-8c5d-b75f0e45804d",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [],
-  "spritePaletteIds": [],
+  "spritePaletteIds": [
+    null,
+    null,
+    null,
+    null,
+    "6d06d8ec-17cb-4d09-a4b2-b95c60d6e535"
+  ],
   "autoFadeSpeed": 1,
   "script": [
     {
-      "command": "EVENT_MUSIC_PLAY",
+      "command": "EVENT_GROUP",
       "args": {
-        "musicId": "441424b7-df6d-42fa-8378-efa1ca89f2dc"
+        "__collapse": false,
+        "__label": "music event group"
       },
-      "id": "6a45ff55-f598-40c1-815c-69cee4c09688"
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "66",
+              "value": {
+                "type": "number",
+                "value": 10
+              }
+            },
+            "id": "4d1d22b8-2c7b-4b14-8c2d-cf3e8226887f"
+          },
+          {
+            "command": "EVENT_CALL_CUSTOM_EVENT",
+            "args": {
+              "customEventId": "080afb89-b806-4257-bd9d-e6eab0c2fc30",
+              "$variable[V0]$": {
+                "type": "variable",
+                "value": "66"
+              }
+            },
+            "id": "d45e944e-aa9a-488c-a1a5-78fddd0aa1f4"
+          }
+        ]
+      },
+      "id": "d5a54b59-c5ca-4e00-ab4b-5b82250f63a7"
     },
     {
       "command": "EVENT_SET_VALUE",

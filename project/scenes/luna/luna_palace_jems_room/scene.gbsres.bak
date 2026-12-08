@@ -11,11 +11,18 @@
   "height": 18,
   "backgroundId": "5684c392-9d63-4a47-8e98-bd963d4dc3e2",
   "tilesetId": "5a913523-a879-415d-a590-a878661b8131",
+  "colorModeOverride": "none",
   "paletteIds": [
     "",
     "4a5a6f2e-10f5-4342-8e30-eac8cb0fa350"
   ],
-  "spritePaletteIds": [],
+  "spritePaletteIds": [
+    "",
+    "",
+    "",
+    "",
+    "6d06d8ec-17cb-4d09-a4b2-b95c60d6e535"
+  ],
   "autoFadeSpeed": 1,
   "script": [
     {
@@ -303,7 +310,7 @@
             "command": "EVENT_TEXT",
             "args": {
               "text": [
-                "Jem: how about\nthis. I will\nscedule an ",
+                "Jem: how about\nthis. I will\nschedule an ",
                 "appointment \ntomorrow with\nthe instructions",
                 "that if crystal\nis showing any \npain they are to",
                 "stop immediately\nalso mom and dad\nwouldn't mind ",
@@ -349,7 +356,11 @@
                 "value": 17
               },
               "moveType": "horizontal",
-              "useCollisions": true
+              "useCollisions": true,
+              "collideWith": [
+                "walls",
+                "actors"
+              ]
             },
             "id": "dc556cb8-5830-4aec-939e-a0322abada09"
           },
@@ -363,8 +374,14 @@
           {
             "command": "EVENT_WAIT",
             "args": {
-              "time": 0.1,
-              "frames": 30
+              "time": {
+                "type": "number",
+                "value": 0.1
+              },
+              "frames": {
+                "type": "number",
+                "value": 30
+              }
             },
             "id": "272f3011-d47f-494c-a4a9-e91a51b1457d"
           },
@@ -537,7 +554,8 @@
                 "value": 11
               },
               "moveType": "horizontal",
-              "useCollisions": false
+              "useCollisions": false,
+              "collideWith": []
             },
             "id": "56950eb4-a004-4661-9162-9e7907aae0f9"
           },

@@ -1,158 +1,62 @@
 {
   "_resourceType": "actor",
-  "id": "f3485a26-f8b8-4359-b5fe-4e2178c1f1d7",
-  "_index": 4,
-  "symbol": "actor_483",
+  "id": "0a3fbf26-d71c-4c24-9082-a4485a39a625",
+  "_index": 3,
+  "symbol": "actor_498",
   "prefabId": "",
   "name": "",
-  "x": 0,
-  "y": 3,
+  "coordinateType": "tiles",
+  "x": 14,
+  "y": 1,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020",
+  "spriteSheetId": "d93a9223-6cd6-43c7-b040-0dd88951ddb8",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
   "animSpeed": 15,
   "isPinned": true,
-  "persistent": true,
+  "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [],
   "prefabScriptOverrides": {},
   "script": [],
   "startScript": [
     {
-      "command": "EVENT_ACTOR_SET_STATE",
-      "args": {
-        "actorId": "$self$",
-        "spriteStateId": "UI"
-      },
-      "id": "0648bf18-1283-4678-b000-75c77c41424a"
-    }
-  ],
-  "updateScript": [
-    {
       "command": "EVENT_IF",
       "args": {
-        "variable": "17",
-        "operator": "==",
-        "comparator": "0",
+        "variable": "44",
+        "operator": "!=",
+        "comparator": 1,
         "__collapseElse": false,
         "condition": {
-          "type": "eq",
+          "type": "ne",
           "valueA": {
             "type": "variable",
-            "value": "17"
+            "value": "44"
           },
           "valueB": {
             "type": "number",
-            "value": 0
+            "value": 1
           }
         }
       },
       "children": {
         "true": [
           {
-            "command": "EVENT_ACTOR_SET_SPRITE",
+            "command": "EVENT_ACTOR_DEACTIVATE",
             "args": {
-              "actorId": "$self$",
-              "spriteSheetId": "5185f121-2209-4d56-9735-68befd151d77"
+              "actorId": "$self$"
             },
-            "id": "7b6a0844-1165-408d-8018-4da7cd0d98fa"
+            "id": "cd43a12c-c526-467a-a536-3e8ec13f8353"
           }
         ],
-        "false": [
-          {
-            "command": "EVENT_IF",
-            "args": {
-              "variable": "17",
-              "operator": "==",
-              "comparator": 1,
-              "__collapseElse": false,
-              "__collapse": false,
-              "condition": {
-                "type": "eq",
-                "valueA": {
-                  "type": "variable",
-                  "value": "17"
-                },
-                "valueB": {
-                  "type": "number",
-                  "value": 1
-                }
-              }
-            },
-            "children": {
-              "true": [
-                {
-                  "command": "EVENT_ACTOR_SET_SPRITE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteSheetId": "e7176261-0c53-4c7f-b8f6-11fb77c8b020"
-                  },
-                  "id": "022b5541-403f-4eb5-bd7e-07b6f025cc85"
-                },
-                {
-                  "command": "EVENT_ACTOR_SET_STATE",
-                  "args": {
-                    "actorId": "$self$",
-                    "spriteStateId": "UI"
-                  },
-                  "id": "3aeedf05-6674-47cb-8a24-d16c00eefa4a"
-                }
-              ],
-              "false": [
-                {
-                  "command": "EVENT_IF",
-                  "args": {
-                    "variable": "17",
-                    "operator": "==",
-                    "comparator": 2,
-                    "__collapseElse": false,
-                    "condition": {
-                      "type": "eq",
-                      "valueA": {
-                        "type": "variable",
-                        "value": "17"
-                      },
-                      "valueB": {
-                        "type": "number",
-                        "value": 2
-                      }
-                    }
-                  },
-                  "children": {
-                    "true": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "a89863c8-1b3c-49ca-96d5-b97394907de6"
-                        },
-                        "id": "bac1fb33-8038-4d5a-a0d7-dc9bb0fe5c52"
-                      }
-                    ],
-                    "false": [
-                      {
-                        "command": "EVENT_ACTOR_SET_SPRITE",
-                        "args": {
-                          "actorId": "$self$",
-                          "spriteSheetId": "46d001e2-75f4-4bfc-b3a1-426edcc97aa6"
-                        },
-                        "id": "9a07f923-2680-4433-a0cc-d31076d124e6"
-                      }
-                    ]
-                  },
-                  "id": "37e23f6a-2306-4053-ba32-413c25e86009"
-                }
-              ]
-            },
-            "id": "53129107-2c27-4df2-ac15-126589bfda1b"
-          }
-        ]
+        "false": []
       },
-      "id": "6213cc00-1077-4716-be73-c393112e6c7d"
+      "id": "34ba5ce4-1e4c-42d0-8b19-321c4a3699ef"
     }
   ],
+  "updateScript": [],
   "hit1Script": [],
   "hit2Script": [],
   "hit3Script": []

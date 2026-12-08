@@ -1,15 +1,16 @@
 {
   "_resourceType": "actor",
-  "id": "6a2b5dc0-9160-4274-b5d2-6f4e5fb91c04",
-  "_index": 9,
-  "symbol": "actor_437",
+  "id": "0da4066f-34f0-4907-b02a-94f0ec7debae",
+  "_index": 8,
+  "symbol": "actor_438",
   "prefabId": "",
   "name": "",
-  "x": 14,
-  "y": 6,
+  "coordinateType": "tiles",
+  "x": 6,
+  "y": 7,
   "frame": 0,
   "animate": false,
-  "spriteSheetId": "c9a21619-c6e0-4e79-b5d8-44f21d986a2a",
+  "spriteSheetId": "6b9c0f17-989c-442f-803e-bd00b38cf860",
   "paletteId": "",
   "direction": "down",
   "moveSpeed": 1,
@@ -17,28 +18,50 @@
   "isPinned": false,
   "persistent": false,
   "collisionGroup": "",
+  "collisionExtraFlags": [
+    "solid"
+  ],
   "prefabScriptOverrides": {},
   "script": [
     {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "d213c1c1-7606-46f7-90fb-88d566aa981b"
+      },
+      "id": "b57b7aae-f658-4756-ba59-fd97486cbd2e"
+    },
+    {
       "command": "EVENT_PALETTE_SET_UI",
       "args": {
-        "palette": "default-sprite"
+        "palette": "dmg"
       },
-      "id": "99b62dd5-a77f-4646-bf46-b13d14103b9e"
+      "id": "db340b81-9273-47b4-9b2d-7941874cc417"
     },
     {
       "command": "EVENT_TEXT",
       "args": {
         "text": [
-          "Garnet: you \nheard what I\nsaid do your",
-          "task or\n(he takes a \nfinger across",
-          "his throat)\nsince you may of\nforgotten.",
-          "the task is to \nbeat the boss in\na simulator in ",
-          "your room"
+          "Pearlite \nwhispering: I \nwill not let him",
+          "kill you... it \nis best you try \nto pacify him ",
+          "while my magic \ntakes effect."
         ],
-        "avatarId": "6300e3a1-a026-49fa-9f9d-75c2e198bfb9"
+        "avatarId": "50351711-ea34-408d-babe-fe4c34ad8912"
       },
-      "id": "0625633f-07db-4c27-9d0b-dc661df7dd95"
+      "id": "b29b1daa-471a-481f-b828-ecd676a27edd"
+    },
+    {
+      "command": "EVENT_PALETTE_SET_UI",
+      "args": {
+        "palette": ""
+      },
+      "id": "3748f778-1c74-4251-a166-d45881e8b2a2"
+    },
+    {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "0ace2b36-3610-4d38-95c9-e62efd7707e4"
+      },
+      "id": "4df6c3e3-c66a-4ea0-b2f4-f178bd6d344a"
     }
   ],
   "startScript": [
@@ -57,11 +80,11 @@
             "args": {
               "actorId": "$self$"
             },
-            "id": "1456c3d5-069c-41c1-b700-a1d9262e7ec7"
+            "id": "5da6b5eb-e55f-4967-bd9f-f9350909d8a2"
           }
         ]
       },
-      "id": "5e3dff21-1762-4093-a990-69f70f0be707"
+      "id": "ada2d86f-0b92-42c8-b0ae-e351bd9e6877"
     }
   ],
   "updateScript": [],
